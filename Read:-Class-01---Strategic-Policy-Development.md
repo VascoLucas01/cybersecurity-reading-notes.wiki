@@ -13,11 +13,16 @@ SOC 2, or Service Organization Control 2, is an auditing process that evaluates 
 ![imagem](https://user-images.githubusercontent.com/110473841/230910662-9b20e797-02ac-497f-b201-a9f9b58f820e.png)
 
 > **Trust Principles:**
-**Security.** The foundational security principle, common to all audits.
-**Confidentiality.** Protection from unauthorized disclosure of sensitive data.
-**Availability.** Protection that systems or data will be available as agreed or required.
-**Integrity.** Protection that systems or data are not changed in an unauthorized manner.
-**Privacy.** The use, collection, retention, disclosure, and disposal of personal information is protected.
+
+> **Security.** The foundational security principle, common to all audits.
+
+> **Confidentiality.** Protection from unauthorized disclosure of sensitive data.
+
+> **Availability.** Protection that systems or data will be available as agreed or required.
+
+> **Integrity.** Protection that systems or data are not changed in an unauthorized manner.
+
+> **Privacy.** The use, collection, retention, disclosure, and disposal of personal information is protected.
 
 The SOC 2 report is a valuable tool for demonstrating to customers, stakeholders, and regulators that an organization has implemented effective security controls and is committed to protecting sensitive information. The report provides an overview of the organization's controls and procedures, along with the auditor's assessment of their effectiveness.
 
