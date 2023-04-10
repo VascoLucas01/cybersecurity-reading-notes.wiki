@@ -53,8 +53,50 @@ SOC 2 Type I is an audit conducted against the Trust Services Criteria standard 
 Although SOC 2 Type I reports are quicker to prepare for, it is recommended to work directly toward the Type II report as it emphasizes immediate action taken towards improving security, and there are long-term financial savings as Type II convers Type I.
 
 
-**Why SOC 2 compliance?**
+# **Why SOC 2 compliance?**
 
 SOC 2 compliance is important for companies of all sizes as it helps establish a higher level of trust with customers, prospects, and partners by ensuring that their data is protected. Failure to protect data can result in significant financial losses, brand damage, and reputational harm. The SOC 2 report and Trust Services framework provide external validation that an organization is managing risk appropriately, although there is no guarantee of absolute security.
 
 This validation can help companies retain customers, attract new one, and secure funding.
+
+# **Four good reasons to pursue SOC 2 compliance**
+
+It is important to start SOC 2 preparation early, even if there are no immediate requests for it. This preparation helps improve security by mitigating potential attacks, building a strong security process, and establishing sustainable programs. It also helps bolster company culture by implementing new security controls, providing documentation, and enabling better internal communication and consistency. Finally, preparing for a SOC 2 audit helps with risk management by providing a framework for acknowledging and mitigating risks in a timely manner.
+
+# **The SOC 2 pyramid**
+
+![imagem](https://user-images.githubusercontent.com/110473841/230922748-22afb335-3cf9-4897-8341-092ad3eb7f55.png)
+
+The SOC 2 Pyramid consists of three levels:
+
+* **Policies**
+* **Procedures**
+* **Proof**
+
+Policies document what the company does to meet security requirements, procedures show how policies are operationalized, and proof provides documentation that demonstrates adherence to policies and procedures. 
+
+All SOC 2 examinations require policies related to information security, access control, password, change management, risk assessment and mitigation, incident response, logging and monitoring, vendor management, data classification, acceptable use, information, software and system backup, and business continuity and disaster recovery plan.
+
+Procedures should be meticulously written to describe how the business adheres to policies, and proof requires consistent documentation of day-to-day implementation of key policies.
+
+# **Questions**
+
+**How would you convince your future company to pursue SOC2 compliance?**
+
+In fact, convincing a company to pursue SOC 2 compliance can be approached from several directions. First of all, it is crucial to highlight the benefits or the four good reasons list above of SOC 2 compliance, such as improving overall security, bolstering company culture, providing documentation, and aiding with risk management. These benefits can lead to increased trust from customers and partners, which can result in new business opportunities and improved competitiveness. 
+
+Additionally, complying with SOC 2 requirements can prevent costly data breaches and regulatory penalties. It is also important to note that SOC 2 compliance is becoming increasingly important in many industries and may even be required to do business with certain clients. To ensure success, it is recommended to stat SOC 2 preparation early and utilize the SOC 2 Pyramid as a guide.
+
+**What are the five SOC2 Trust Principles?**
+
+The five SOC2 Trust Principles are listed above in  **What is SOC 2?**'s section.
+
+**How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?**
+
+The SOC 2 Pyramid can be explained using the analogy of a football game. Policies can be thought of as the plan/preparation for the weekend game, outlining the strenghts and the weaknesses of the other team in order to exploit them. Procedures are like the players doing what it was planned to ensure that everything is done correctly. Finally, proof is like the end of the game, providing evidence that everything it was planned was achieved with success.
+
+Without a solid foundation of policies, the structure of procedures can't be built, and without the structure of procedures, there can be no proof that everything is in compliance.
+
+# **References**
+
+https://www.vendr.com/blog/soc-2-compliance-guide
