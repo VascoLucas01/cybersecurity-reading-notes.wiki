@@ -6,13 +6,20 @@ Effective strategic policy development is critical for organizations to stay com
 
 In today's day-to-day, stategic policy development is especially important for businesses and governments that are facing new challenges and opportunities arising from globalization, technological advances, climate change, and other complex issues. It requires a deep understanding of the business landscape and the ability to anticipate future trends and needs.
 
+# **History of SOC 2**
+
+Before talking about SOC 2 itself, it is important to understand a little about its history.
+
+Before the introduction of SOC 2, service organizations were audited using the SAS 70, or Statement of Auditing Standards No. 70, reporting standard. SAS 70 audits were performed by Certified Public Accountants (CPAs) and focused primarily on reporting the effectiveness of internal financial controls. However, over time, SAS 70 audits began to be used to evaluate an organization's controls around information security more broadly.
+
+In 2010, the American Institute of Certified Public Accountants (AICPA) introduced SOC 1 and SOC 2 reports to address the growing need for external validation and communication of an organization security posture. While SOC 1 reports still focus on controls impacting financial reports, SOC 2 reports are based on audits against the Trust Services Criteria (TSC) standard, which assesses an organization's controls over security, availability, processing integrity, confidentiality, and privacy. SOC 2 compliance is ideal for organizations looking to improve their maturity around business processes and security simultaneously.
+
+
 # **What is SOC 2?**
 
 SOC 2, or Service Organization Control 2, is an auditing process that evaluates an organization's ability to securely manage and protect sensitive customer data. It is quite relevant to SaaS businesses, but also to many others who store their customers's data. The SOC 2 framework was developed by the American Institute of Certified Public Accountants (AICPA) and outlines the criteria for assessing an organization's controls over security, availability, processing integrity, confidentiality, and privacy.
 
 ![imagem](https://user-images.githubusercontent.com/110473841/230910662-9b20e797-02ac-497f-b201-a9f9b58f820e.png)
-
-> **Trust Principles:**
 
 > **Security.** The foundational security principle, common to all audits.
 
@@ -24,9 +31,30 @@ SOC 2, or Service Organization Control 2, is an auditing process that evaluates 
 
 > **Privacy.** The use, collection, retention, disclosure, and disposal of personal information is protected.
 
+SOC audits are organized around these five "Trust Principles" listed above. 
+
 The SOC 2 report is a valuable tool for demonstrating to customers, stakeholders, and regulators that an organization has implemented effective security controls and is committed to protecting sensitive information. The report provides an overview of the organization's controls and procedures, along with the auditor's assessment of their effectiveness.
 
 It is particularly important for service providers that store or process sensitive customer data, such as cloud computing providers, SaaS companies, and data centers. Achieving SOC 2 compliance helps organizations establish trust with customers and demonstrate their commitment to security and data protection. 
 
-# **
+# **SOC 2 common criteria**
 
+SOC 2 common criteria are the set of requirements that an organization must meet to achieve compliance with the SOC 2 framework. 
+
+![imagem](https://user-images.githubusercontent.com/110473841/230919278-2cd239f3-2dce-4743-b106-4b412000c769.png)
+
+
+# **SOC 2 Timeline**
+
+![imagem](https://user-images.githubusercontent.com/110473841/230919425-54bae4d8-d882-42cd-9efe-fcf0f5607339.png)
+
+SOC 2 Type I is an audit conducted against the Trust Services Criteria standard at a specific point in time to evaluate the design of the security controls in place. On the other hand, SOC 2 Type II is an audit conducted over a period of time, usually six month or a year, to assess the effectiveness of the security controls. SOC 2 Type II reports are more valuable to customers, prospects, partners, and other stakeholders because they provide a comprehensive evaluation of an organization's security posture over a period of time.
+
+Although SOC 2 Type I reports are quicker to prepare for, it is recommended to work directly toward the Type II report as it emphasizes immediate action taken towards improving security, and there are long-term financial savings as Type II convers Type I.
+
+
+**Why SOC 2 compliance?**
+
+SOC 2 compliance is important for companies of all sizes as it helps establish a higher level of trust with customers, prospects, and partners by ensuring that their data is protected. Failure to protect data can result in significant financial losses, brand damage, and reputational harm. The SOC 2 report and Trust Services framework provide external validation that an organization is managing risk appropriately, although there is no guarantee of absolute security.
+
+This validation can help companies retain customers, attract new one, and secure funding.
