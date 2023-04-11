@@ -1,6 +1,6 @@
 # **Introduction**
 
-For this **Introduction to SQL** I decided to use SQLBolt, which is an interactive learning platform designed to teach SQL to both technical and non-technical users. 
+For this **Introduction to SQL** I decided to use [SQLBolt](https://sqlbolt.com/), which is an interactive learning platform designed to teach SQL to both technical and non-technical users. 
 
 Before starting the lessons that this platform offers, it is important to make a brief introduction about SQL.
 
