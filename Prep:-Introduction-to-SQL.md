@@ -131,3 +131,16 @@ Different databases support different data types, but the most common ones inclu
 Table constraints are additional constraints that you can add to each column to limit the values that can be inserted into that column. 
 
 ![imagem](https://user-images.githubusercontent.com/110473841/231308674-1f5970f0-fa62-493b-9d0f-ca7539889e1f.png)
+
+# **[SQL Lesson 17](https://sqlbolt.com/lesson/altering_tables) - Altering tables**
+
+The ALTER TABLE statement in SQL provides the ability to modify tables and database schemas to accommodate changes to data over time. One way to use ALTER TABLE is to add new columns to an existing table. The syntax for adding columns is similar to creating new rows in the CREATE TABLE statement. 
+
+![imagem](https://user-images.githubusercontent.com/110473841/231310050-6d1a2e27-2d3c-45fd-973b-9f1165cbe48e.png)
+
+It's important to specify the data type of the column along with any constraints or default values that should be applied to both existing and new rows. Some databases, like MySQL, also allow you to specify where to insert the new column using FIRST or AFTER clauses.
+
+Another way to modify tables using ALTER TABLE is to remove columns. This is done by specifying the column to drop. However, it's important to note that not all databases support this feature. In some cases, creating a new table and migrating the data over may be necessary.
+
+
+Finally, if you need to rename a table itself, you can do that using the RENAME TO clause of the ALTER TABLE statement. It's important to check the specific syntax and options for your particular database implementation, as different databases may have different methods of modifying tables.
