@@ -40,5 +40,9 @@ The lesson also notes that strings must be quoted in SQL queries. While database
 
 # **Lesson 4 - Filtering and sorting Query results**
 
-In SQL, the DISTINCT keyword can be used to discard duplicate rows with the same column value. The ORDER BY clause can be used to sort the results of a query by a given column in ascending or descending order, and the LIMIT and OFFSET clauses can be used to specify a subset of the results to return. These clauses can improve query performance by processing and returning only the requested content. 
+In SQL, the DISTINCT keyword can be used to discard duplicate rows with the same column value. 
+
+The ORDER BY clause can be used to sort the results of a query by a given column in ascending or descending order, and the LIMIT and OFFSET clauses can be used to specify a subset of the results to return. 
+
+These clauses can improve query performance by processing and returning only the requested content. 
 
