@@ -46,3 +46,30 @@ The ORDER BY clause can be used to sort the results of a query by a given column
 
 These clauses can improve query performance by processing and returning only the requested content. 
 
+# **SQL Review: Simple SELECT Queries**
+
+This **SQL Review** was design to practice a bit more SQL queries.
+
+# **Lesson 6 - Multi-table queries with JOINs**
+
+The lesson discuss the concept of database normalization, which involves breaking down entity data into multiple tables to minimize duplicate data and allow for independent growth. Multi-table queries are needed to retrieve information about an entity that is stored across multiple tables. 
+
+Tables that share information about a single entity should have a primary key that identifies that entity uniquely across the database. 
+
+The lesson also introduces the INNER JOIN clause, which matches rows from two separate tables that have the same key to create a result row with combined columns from both tables. The other clauses we learned previously are then applied to the joined tables. The term "INNER JOIN" and "JOIN" can be used interchangeably, but the former is used to make queries easier to read when other types of joins are introduced.
+
+# **Lesson 13 - Inserting rows**
+
+In this lesson, it was talked about SQL schemas and how they describe the structure of each table in a database, including the data types that each column of the table can contain. The fixed structure of the schema allows the database to be efficient and consistent despite storing millions or even billions of rows.
+
+When adding new data to a database, we need to use an INSERT statement, which declares which table to write into, the columns of data that we are filling, and one or more rows of data to insert. Each row of data we insert should contain values for every corresponding column in the table. We can insert multiple rows at a time by listing them sequentially. We can also insert rows with only the columns of data we have by specifying them explicitly, but the number of values must match the number of columns specified.
+
+Furthermore, we can use mathematical and string expressions with the values that we are inserting, which can be useful to ensure that all data inserted is formatted in a certain way. Using INSERT statements in this way is forward compatible, which means that if we add a new column to the table with a default value, no hardcoded INSERT statements will have to change to accommodate that change.
+
+# **SQL Lesson 14: Updating rows**
+
+In this lesson, it was talked about updating rows in a SQL database. The UPDATE statement is used to modify existing data, and it requires us to specify the table, columns, and rows that we want to update. The values that we update have to match the data type of the columns in the table schema.
+
+The UPDATE statement works by taking multiple column/value pairs and applying those changes to each and every row that satisfies the constraint in the WHERE clause. It's important to be careful when constructing UPDATE statements because mistakes can cause unintended changes to the database.
+
+One helpful tip is to always write the constraint first and test it in a SELECT query to make sure we are updating the right rows, and only then writing the column/value pairs to update. This can prevent mistakes such as updating the wrong set of rows in a production database or accidentally leaving out the WHERE clause, which would cause the update to apply to all rows.
