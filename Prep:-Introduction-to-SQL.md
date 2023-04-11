@@ -41,6 +41,8 @@ By using clauses to constrain the set of rows returned, the results become more 
 
 This lesson covers the different operators that can be used in WHERE clauses with text data in SQL. These operators include case-sensitive and case-insensitive string comparisons, string inequality comparisons, and wildcard pattern matching. 
 
+![imagem](https://user-images.githubusercontent.com/110473841/231309322-584a54fa-c3dc-43dd-9178-79692ef863cc.png)
+
 The lesson also notes that strings must be quoted in SQL queries. While database implementations can efficiently use these operators, full-text search is better handled by dedicated libraries such as Apache Lucene or Sphinx.
 
 ![imagem](https://user-images.githubusercontent.com/110473841/231277248-a05d66b3-ed5e-4233-a2b4-c96e506ee8d8.png)
@@ -49,7 +51,12 @@ The lesson also notes that strings must be quoted in SQL queries. While database
 
 In SQL, the DISTINCT keyword can be used to discard duplicate rows with the same column value. 
 
+![imagem](https://user-images.githubusercontent.com/110473841/231309424-6f3955d2-3201-497c-8dd1-1ffe25b30109.png)
+
 The ORDER BY clause can be used to sort the results of a query by a given column in ascending or descending order, and the LIMIT and OFFSET clauses can be used to specify a subset of the results to return. 
+
+![imagem](https://user-images.githubusercontent.com/110473841/231309453-fc834226-f79f-4531-97e4-5423970abae6.png)
+
 
 These clauses can improve query performance by processing and returning only the requested content. 
 
@@ -65,17 +72,30 @@ Tables that share information about a single entity should have a primary key th
 
 The lesson also introduces the INNER JOIN clause, which matches rows from two separate tables that have the same key to create a result row with combined columns from both tables. The other clauses we learned previously are then applied to the joined tables. The term "INNER JOIN" and "JOIN" can be used interchangeably, but the former is used to make queries easier to read when other types of joins are introduced.
 
+![imagem](https://user-images.githubusercontent.com/110473841/231309520-75d1a2fb-58ff-4198-acff-d2468a400b7a.png)
+
+
 # **[SQL Lesson 13](https://sqlbolt.com/lesson/inserting_rows) - Inserting rows**
 
 In this lesson, it was talked about SQL schemas and how they describe the structure of each table in a database, including the data types that each column of the table can contain. The fixed structure of the schema allows the database to be efficient and consistent despite storing millions or even billions of rows.
 
-When adding new data to a database, we need to use an INSERT statement, which declares which table to write into, the columns of data that we are filling, and one or more rows of data to insert. Each row of data we insert should contain values for every corresponding column in the table. We can insert multiple rows at a time by listing them sequentially. We can also insert rows with only the columns of data we have by specifying them explicitly, but the number of values must match the number of columns specified.
+When adding new data to a database, we need to use an INSERT statement, which declares which table to write into, the columns of data that we are filling, and one or more rows of data to insert. Each row of data we insert should contain values for every corresponding column in the table. We can insert multiple rows at a time by listing them sequentially. 
+
+![imagem](https://user-images.githubusercontent.com/110473841/231309602-8307cd53-2c2e-4d2a-b013-e57be69b6e0c.png)
+
+We can also insert rows with only the columns of data we have by specifying them explicitly, but the number of values must match the number of columns specified.
+
+![imagem](https://user-images.githubusercontent.com/110473841/231309633-8ca3db74-6fca-4362-ab52-278a45d5cc84.png)
+
 
 Furthermore, we can use mathematical and string expressions with the values that we are inserting, which can be useful to ensure that all data inserted is formatted in a certain way. Using INSERT statements in this way is forward compatible, which means that if we add a new column to the table with a default value, no hardcoded INSERT statements will have to change to accommodate that change.
 
 # **[SQL Lesson 14](https://sqlbolt.com/lesson/updating_rows): Updating rows**
 
 In this lesson, it was talked about updating rows in a SQL database. The UPDATE statement is used to modify existing data, and it requires us to specify the table, columns, and rows that we want to update. The values that we update have to match the data type of the columns in the table schema.
+
+![imagem](https://user-images.githubusercontent.com/110473841/231309671-948d50e6-ee4e-472b-b889-d5a778255f42.png)
+
 
 The UPDATE statement works by taking multiple column/value pairs and applying those changes to each and every row that satisfies the constraint in the WHERE clause. It's important to be careful when constructing UPDATE statements because mistakes can cause unintended changes to the database.
 
@@ -84,6 +104,8 @@ One helpful tip is to always write the constraint first and test it in a SELECT 
 # **[SQL Lesson 15](https://sqlbolt.com/lesson/deleting_rows): Deleting rows**
 
 In this lesson, you learn about deleting data from a database using the DELETE statement. The DELETE statement is used to delete one or more rows from a table based on a specified condition.
+
+![imagem](https://user-images.githubusercontent.com/110473841/231309714-d3a6bbfe-840b-4a37-a3a2-b35194e428bc.png)
 
 To delete data from a table, you need to specify the name of the table and the condition that specifies which rows to delete. If you omit the WHERE clause, then all rows in the table are deleted.
 
