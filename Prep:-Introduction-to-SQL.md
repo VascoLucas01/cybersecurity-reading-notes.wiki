@@ -142,5 +142,22 @@ It's important to specify the data type of the column along with any constraints
 
 Another way to modify tables using ALTER TABLE is to remove columns. This is done by specifying the column to drop. However, it's important to note that not all databases support this feature. In some cases, creating a new table and migrating the data over may be necessary.
 
+![imagem](https://user-images.githubusercontent.com/110473841/231310157-ccffc2d3-8ead-49df-bc10-ec6a6e69aa8f.png)
 
 Finally, if you need to rename a table itself, you can do that using the RENAME TO clause of the ALTER TABLE statement. It's important to check the specific syntax and options for your particular database implementation, as different databases may have different methods of modifying tables.
+
+![imagem](https://user-images.githubusercontent.com/110473841/231310195-771efc88-136e-4514-9796-b6d60b9def20.png)
+
+# **[SQL Lesson 18]() - Dropping tables**
+
+The lesson is about dropping tables in SQL. If you want to remove an entire table along with its data and metadata, you can use the DROP TABLE statement. This statement removes the table schema from the database entirely. 
+
+![imagem](https://user-images.githubusercontent.com/110473841/231310708-6aadc56b-8635-4413-8a7f-dccfadecd442.png)
+
+Here, "mytable" is the name of the table that you want to drop. The IF EXISTS clause is used to suppress the error that occurs when the specified table does not exist. If you have another table that is dependent on columns in the table you are removing (for example, with a FOREIGN KEY dependency), you will have to either update all dependent tables first to remove the dependent rows or remove those tables entirely.
+
+It is important to note that dropping a table removes all of its data and schema, so you should be careful when using this statement. It is also recommended to consult the database documentation before proceeding, as different databases may have their own syntax and rules for dropping tables.
+
+# **Conclusion**
+
+In fact, not all the classes on **Introduction to SQL** were taken, but these were considered the most important for those who are starting to learn SQL. 
