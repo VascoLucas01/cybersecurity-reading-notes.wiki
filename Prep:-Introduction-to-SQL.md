@@ -14,10 +14,18 @@ At my university, I already developed a project where I implemented an informati
 
 After this introduction let's move into the Lesson 1.
 
-# **Lesson 1**
+# **Lesson 1 - SELECT queries 101**
 
 This lesson explains the basics of writing SQL SELECT statements or queries to retrieve data from a SQL database. It describes a query as a statement that specifies the data to be retrieved, the location of the data in the database, and any transformations to be applied before returning the data. It also introduces the concept of a table in SQL, which is considered a type of entity, with each row in the table being an instance of that entity. The columns in the table represent the common properties shared by all instances of the entity.
 
 Additionally, it then illustrates the use of SELECT statements with some examples. 
 
 It was introduced the use of the "*" shorthand, which is particularly useful for inspecting a table by returning all the data at once. An example as provided of this type of query as well.
+
+# **Lesson 2 - Queries with constraints (Pt. 1)**
+
+The lesson explains how to filter specific results from a SQL database table by using a WHERE clause in the SELECT statement. The WHERE clause applies to each row of data by checking specific column values to determine whether it should be included in the results or not. The lesson also provides examples of useful operators that can be used for numerical data, such as the standard numerical operators (=, !=, <, <=, >, >=) and the BETWEEN, NOT BETWEEN, IN, and NOT IN operators.
+
+![imagem](https://user-images.githubusercontent.com/110473841/231274462-66f871ec-54f9-4fcc-8cdf-ec4913628710.png)
+
+By using clauses to constrain the set of rows returned, the results become more manageable to understand, and the query runs faster due to the reduction in unnecessary data being returned. Additionally, while SQL doesn't require keywords to be capitalized, doing so is a convention that helps distinguish SQL keywords from column and table names, making queries easier to read.
