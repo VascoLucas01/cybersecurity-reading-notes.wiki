@@ -22,9 +22,16 @@ Additionally, it then illustrates the use of SELECT statements with some example
 
 It was introduced the use of the "*" shorthand, which is particularly useful for inspecting a table by returning all the data at once. An example as provided of this type of query as well.
 
+![imagem](https://user-images.githubusercontent.com/110473841/231309165-2f27d0b0-ccf9-4fb1-ba39-1dd03549de18.png)
+
+
 # **[SQL Lesson 2](https://sqlbolt.com/lesson/select_queries_with_constraints) - Queries with constraints (Pt. 1)**
 
-The lesson explains how to filter specific results from a SQL database table by using a WHERE clause in the SELECT statement. The WHERE clause applies to each row of data by checking specific column values to determine whether it should be included in the results or not. The lesson also provides examples of useful operators that can be used for numerical data, such as the standard numerical operators (=, !=, <, <=, >, >=) and the BETWEEN, NOT BETWEEN, IN, and NOT IN operators.
+The lesson explains how to filter specific results from a SQL database table by using a WHERE clause in the SELECT statement. 
+
+![imagem](https://user-images.githubusercontent.com/110473841/231309270-b02cf4a1-b809-46b4-ad16-383a8c4b7f8d.png)
+
+The WHERE clause applies to each row of data by checking specific column values to determine whether it should be included in the results or not. The lesson also provides examples of useful operators that can be used for numerical data, such as the standard numerical operators (=, !=, <, <=, >, >=) and the BETWEEN, NOT BETWEEN, IN, and NOT IN operators.
 
 ![imagem](https://user-images.githubusercontent.com/110473841/231274462-66f871ec-54f9-4fcc-8cdf-ec4913628710.png)
 
