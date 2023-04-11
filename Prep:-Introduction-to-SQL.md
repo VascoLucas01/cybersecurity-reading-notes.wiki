@@ -29,3 +29,16 @@ The lesson explains how to filter specific results from a SQL database table by 
 ![imagem](https://user-images.githubusercontent.com/110473841/231274462-66f871ec-54f9-4fcc-8cdf-ec4913628710.png)
 
 By using clauses to constrain the set of rows returned, the results become more manageable to understand, and the query runs faster due to the reduction in unnecessary data being returned. Additionally, while SQL doesn't require keywords to be capitalized, doing so is a convention that helps distinguish SQL keywords from column and table names, making queries easier to read.
+
+# **Lesson 3 - Queries with constraints (Pt. 2)**
+
+This lesson covers the different operators that can be used in WHERE clauses with text data in SQL. These operators include case-sensitive and case-insensitive string comparisons, string inequality comparisons, and wildcard pattern matching. 
+
+The lesson also notes that strings must be quoted in SQL queries. While database implementations can efficiently use these operators, full-text search is better handled by dedicated libraries such as Apache Lucene or Sphinx.
+
+![imagem](https://user-images.githubusercontent.com/110473841/231277248-a05d66b3-ed5e-4233-a2b4-c96e506ee8d8.png)
+
+# **Lesson 4 - Filtering and sorting Query results**
+
+In SQL, the DISTINCT keyword can be used to discard duplicate rows with the same column value. The ORDER BY clause can be used to sort the results of a query by a given column in ascending or descending order, and the LIMIT and OFFSET clauses can be used to specify a subset of the results to return. These clauses can improve query performance by processing and returning only the requested content. 
+
