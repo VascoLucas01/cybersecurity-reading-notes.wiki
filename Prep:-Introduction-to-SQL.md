@@ -73,3 +73,5 @@ In this lesson, it was talked about updating rows in a SQL database. The UPDATE 
 The UPDATE statement works by taking multiple column/value pairs and applying those changes to each and every row that satisfies the constraint in the WHERE clause. It's important to be careful when constructing UPDATE statements because mistakes can cause unintended changes to the database.
 
 One helpful tip is to always write the constraint first and test it in a SELECT query to make sure we are updating the right rows, and only then writing the column/value pairs to update. This can prevent mistakes such as updating the wrong set of rows in a production database or accidentally leaving out the WHERE clause, which would cause the update to apply to all rows.
+
+# **[Lesson 15](https://sqlbolt.com/lesson/deleting_rows): Deleting rows**
