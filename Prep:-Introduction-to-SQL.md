@@ -160,4 +160,4 @@ It is important to note that dropping a table removes all of its data and schema
 
 # **Conclusion**
 
-In fact, not all the classes on **Introduction to SQL** were taken, but these were considered the most important for those who are starting to learn SQL. 
+In fact, not all of the lessons on **Introduction to SQL** provided by SQLBolt were taken, but these were considered the most important for those who are starting to learn SQL. 
