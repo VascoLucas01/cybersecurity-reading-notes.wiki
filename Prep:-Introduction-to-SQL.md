@@ -14,7 +14,7 @@ At my university, I already developed a project where I implemented an informati
 
 After this introduction let's move into the Lesson 1.
 
-# **Lesson 1 - SELECT queries 101**
+# **[SQL Lesson 1](https://sqlbolt.com/lesson/select_queries_introduction) - SELECT queries 101**
 
 This lesson explains the basics of writing SQL SELECT statements or queries to retrieve data from a SQL database. It describes a query as a statement that specifies the data to be retrieved, the location of the data in the database, and any transformations to be applied before returning the data. It also introduces the concept of a table in SQL, which is considered a type of entity, with each row in the table being an instance of that entity. The columns in the table represent the common properties shared by all instances of the entity.
 
@@ -22,7 +22,7 @@ Additionally, it then illustrates the use of SELECT statements with some example
 
 It was introduced the use of the "*" shorthand, which is particularly useful for inspecting a table by returning all the data at once. An example as provided of this type of query as well.
 
-# **Lesson 2 - Queries with constraints (Pt. 1)**
+# **[SQL Lesson 2](https://sqlbolt.com/lesson/select_queries_with_constraints) - Queries with constraints (Pt. 1)**
 
 The lesson explains how to filter specific results from a SQL database table by using a WHERE clause in the SELECT statement. The WHERE clause applies to each row of data by checking specific column values to determine whether it should be included in the results or not. The lesson also provides examples of useful operators that can be used for numerical data, such as the standard numerical operators (=, !=, <, <=, >, >=) and the BETWEEN, NOT BETWEEN, IN, and NOT IN operators.
 
@@ -30,7 +30,7 @@ The lesson explains how to filter specific results from a SQL database table by 
 
 By using clauses to constrain the set of rows returned, the results become more manageable to understand, and the query runs faster due to the reduction in unnecessary data being returned. Additionally, while SQL doesn't require keywords to be capitalized, doing so is a convention that helps distinguish SQL keywords from column and table names, making queries easier to read.
 
-# **Lesson 3 - Queries with constraints (Pt. 2)**
+# **[SQL Lesson 3](https://sqlbolt.com/lesson/select_queries_with_constraints_pt_2) - Queries with constraints (Pt. 2)**
 
 This lesson covers the different operators that can be used in WHERE clauses with text data in SQL. These operators include case-sensitive and case-insensitive string comparisons, string inequality comparisons, and wildcard pattern matching. 
 
@@ -38,7 +38,7 @@ The lesson also notes that strings must be quoted in SQL queries. While database
 
 ![imagem](https://user-images.githubusercontent.com/110473841/231277248-a05d66b3-ed5e-4233-a2b4-c96e506ee8d8.png)
 
-# **Lesson 4 - Filtering and sorting Query results**
+# **[SQL Lesson 4](https://sqlbolt.com/lesson/filtering_sorting_query_results) - Filtering and sorting Query results**
 
 In SQL, the DISTINCT keyword can be used to discard duplicate rows with the same column value. 
 
@@ -46,11 +46,11 @@ The ORDER BY clause can be used to sort the results of a query by a given column
 
 These clauses can improve query performance by processing and returning only the requested content. 
 
-# **SQL Review: Simple SELECT Queries**
+# **[SQL Review](https://sqlbolt.com/lesson/select_queries_review) - Simple SELECT Queries**
 
 This **SQL Review** was design to practice a bit more SQL queries.
 
-# **Lesson 6 - Multi-table queries with JOINs**
+# **[SQL Lesson 6](https://sqlbolt.com/lesson/select_queries_with_joins) - Multi-table queries with JOINs**
 
 The lesson discuss the concept of database normalization, which involves breaking down entity data into multiple tables to minimize duplicate data and allow for independent growth. Multi-table queries are needed to retrieve information about an entity that is stored across multiple tables. 
 
@@ -58,7 +58,7 @@ Tables that share information about a single entity should have a primary key th
 
 The lesson also introduces the INNER JOIN clause, which matches rows from two separate tables that have the same key to create a result row with combined columns from both tables. The other clauses we learned previously are then applied to the joined tables. The term "INNER JOIN" and "JOIN" can be used interchangeably, but the former is used to make queries easier to read when other types of joins are introduced.
 
-# **Lesson 13 - Inserting rows**
+# **[SQL Lesson 13](https://sqlbolt.com/lesson/inserting_rows) - Inserting rows**
 
 In this lesson, it was talked about SQL schemas and how they describe the structure of each table in a database, including the data types that each column of the table can contain. The fixed structure of the schema allows the database to be efficient and consistent despite storing millions or even billions of rows.
 
@@ -66,7 +66,7 @@ When adding new data to a database, we need to use an INSERT statement, which de
 
 Furthermore, we can use mathematical and string expressions with the values that we are inserting, which can be useful to ensure that all data inserted is formatted in a certain way. Using INSERT statements in this way is forward compatible, which means that if we add a new column to the table with a default value, no hardcoded INSERT statements will have to change to accommodate that change.
 
-# **SQL Lesson 14: Updating rows**
+# **[SQL Lesson 14](https://sqlbolt.com/lesson/updating_rows): Updating rows**
 
 In this lesson, it was talked about updating rows in a SQL database. The UPDATE statement is used to modify existing data, and it requires us to specify the table, columns, and rows that we want to update. The values that we update have to match the data type of the columns in the table schema.
 
@@ -74,4 +74,31 @@ The UPDATE statement works by taking multiple column/value pairs and applying th
 
 One helpful tip is to always write the constraint first and test it in a SELECT query to make sure we are updating the right rows, and only then writing the column/value pairs to update. This can prevent mistakes such as updating the wrong set of rows in a production database or accidentally leaving out the WHERE clause, which would cause the update to apply to all rows.
 
-# **[Lesson 15](https://sqlbolt.com/lesson/deleting_rows): Deleting rows**
+# **[SQL Lesson 15](https://sqlbolt.com/lesson/deleting_rows): Deleting rows**
+
+In this lesson, you learn about deleting data from a database using the DELETE statement. The DELETE statement is used to delete one or more rows from a table based on a specified condition.
+
+To delete data from a table, you need to specify the name of the table and the condition that specifies which rows to delete. If you omit the WHERE clause, then all rows in the table are deleted.
+
+It's important to exercise caution when deleting data from a table since it's easy to accidentally delete data that you didn't intend to. To avoid this, you can use a SELECT statement with the same WHERE condition first to verify that you're selecting the correct rows before executing the DELETE statement.
+
+It's also recommended to have a backup of your database before executing any DELETE statements to ensure that you can recover your data if something goes wrong.
+
+# **[SQL Lesson 16](https://sqlbolt.com/lesson/creating_tables) - Creating tables**
+
+
+
+In this lesson, the topic covered is creating tables in a database. To create a new table, you can use the CREATE TABLE statement, which defines the table schema that consists of a series of columns. 
+
+![imagem](https://user-images.githubusercontent.com/110473841/231308403-ce1c8547-937b-4cbe-8df7-269a7f282059.png)
+
+Each column has a name, a data type, an optional table constraint, and an optional default value. If there's already a table with the same name, you can use the IF NOT EXISTS clause to suppress the error and skip creating a table if it already exists.
+
+Different databases support different data types, but the most common ones include numeric, string, date, boolean, and binary data types.
+
+![imagem](https://user-images.githubusercontent.com/110473841/231308607-a5b4e3f6-c1b2-4c0d-91e5-fd41c2e71ba2.png)
+
+
+Table constraints are additional constraints that you can add to each column to limit the values that can be inserted into that column. 
+
+![imagem](https://user-images.githubusercontent.com/110473841/231308674-1f5970f0-fa62-493b-9d0f-ca7539889e1f.png)
