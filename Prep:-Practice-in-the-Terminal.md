@@ -54,7 +54,46 @@ To view hidden files, the "ls" command can be used with the "-a" option, which s
 
 # **[Manual Pages](https://ryanstutorials.net/linuxtutorial/manual.php)**
 
-# **[File Manipulation]()**
+The manual page in Linux is an essential resource that provides users with a comprehensive guide on every command available on their system. With the vast array of commands that the Linux command line offers, it can be difficult to remember every detail. However, the manual pages offer an easy-to-use resource that can inform users about all the great things they can do on the command line.
 
-# **[Cheat Sheet]()**
+The manual pages consist of a set of pages that explain each command's specifics, including what it does, how to run it, and what command line arguments it accepts. Although some of the pages may be challenging to understand at first, they are fairly consistent in their structure. Once users get the hang of it, it becomes easier to navigate them.
+
+To access the manual pages, users need to use the "man" command followed by the command they wish to look up. For instance, if users want to look up the manual page for the "ls" command, they would type "man ls" in the command line.
+
+It is also possible to conduct a keyword search on the manual pages by using the "man -k" command. This can be helpful if users are unsure of the command they want to use but know what they want to achieve. However, conducting a keyword search may require several attempts since the search term may exist in multiple manual pages.
+
+Users can also search within a particular manual page by pressing the forward slash key followed by the term they want to search for and hitting "enter." If the term appears multiple times, users may cycle through them by pressing the "n" button for next.
+
+Being proficient at Linux entails knowing which command line options to use to modify the behavior of commands to suit users' needs. These options may have both a long hand and short hand version. For example, to list all directory entries, including hidden files, users can use the option "-a" or "--all." The long hand is simply a more human-readable form, while the short hand is easier to chain multiple options together.
+
+In summary, the manual page in Linux is a crucial resource that offers a comprehensive guide on every command available on the system.
+
+
+# **[File Manipulation](https://ryanstutorials.net/linuxtutorial/filemanipulation.php)**
+
+* **How to make a directory or file?**
+
+To create a directory named myDir, enter: mkdir myDir.
+
+To create a blank file named myFile, enter: touch myFile.
+
+* **How to remove a directory or file?**
+
+To remove a directory named myDir, enter: rm -r myDir.
+
+To remove a file named myFile, enter: rm myFile
+
+* **How to rename a directory or file?**
+
+To rename a directory named myDir to newDir, enter: mv myDir newDir
+
+To rename a file named myFile to newFile, enter: mv myFile newFile
+
+* **How to copy a directory or file?**
+
+To copy a directory named myDir to newDir, enter: cp -r myDir newDir
+
+To copy a file named myFile to newFile, enter: cp myFile newFile
+
+# **[Cheat Sheet](https://ryanstutorials.net/linuxtutorial/cheatsheet.php)**
 
