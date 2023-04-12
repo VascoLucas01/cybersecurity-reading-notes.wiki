@@ -81,6 +81,10 @@ CSA also developed the Security Guidance v4.0
 
 The Service Organization Control (SOC 2) framework evaluates the internal controls implemented by the service provider to ensure compliance with Trust Services Criteria (TSC) when storing and processing customer data.
 
+### **Artifact Portal**
+
+"It is a central resource for compliance-related information that matters to you".
+
 # **Reflection**
 
 ### **How do you think your prior life and professional experience will help you in this new endeavor?**
