@@ -4,7 +4,7 @@ Cloud security principles and frameworks are essential in today's digital age to
 
 Cloud security frameworks provide a structured approach to implementing cloud security principles in an organization, including cloud security principles in an organization, including risk management, compliance, and governance. Adopting cloud security principles and frameworks helps organizations to protect their sensitive data and intellectual property, ensure complaince, manage risks, build trust, and minimize the impact of security incidents.
 
-# **Shared Responsibility Model (AWS)**
+# **[Shared Responsibility Model (AWS)](https://aws.amazon.com/compliance/shared-responsibility-model/)**
 
 The responsibility for security and compliance is shared between AWS and the customer. AWS is responsible for managing the components from the host operating system to physical security, while the customer is responsible for managing the guest operating system, associated software, and AWS provided security group firewall. 
 
