@@ -9,3 +9,6 @@ A commit in a Git repository records a snapshot of all the files in your directo
 Git aims to keep commits as lightweight as possible, so it doesn't blindly copy the entire directory every time you commit. It can (when possible) compress a commit as a set of changes (or a "delta") between one version of your repository and the next.
 
 Git also keeps a record of when each commit occurred. Maintaining the history is great for everyone working on the project!
+
+> **Introduction To Git Commits**
+![imagem](https://user-images.githubusercontent.com/110473841/231325381-cbce1906-78c9-4bbf-bf36-7983ff8ad9eb.png)
