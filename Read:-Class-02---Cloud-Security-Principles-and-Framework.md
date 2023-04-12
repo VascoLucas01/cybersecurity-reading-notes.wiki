@@ -112,13 +112,13 @@ ECS has two launch types: EC2, where tasks are deployed on a customer-managed fl
 
 As explained above, AWS provide different layers of abstraction, such as:
 
-* **Function.** A code-based abstraction layer where a user can simply upload their code to AWS and the service takes care of running it as a function without the user having to worry about the underlying infrastructure. Example: AWS Lambda
+**Function.** A code-based abstraction layer where a user can simply upload their code to AWS and the service takes care of running it as a function without the user having to worry about the underlying infrastructure. Example: AWS Lambda
 
-* **Container.** A lightweight virtualization technology that allows a user to package their application and its dependencies into a single unit that can be deployed and run consistently across different environments. Example: Amazon Elastic Container Service (ECS)
+**Container.** A lightweight virtualization technology that allows a user to package their application and its dependencies into a single unit that can be deployed and run consistently across different environments. Example: Amazon Elastic Container Service (ECS)
 
-* **VM.** A virtualization technology that allows multiple virtual machines to run on a single physical server, each with its own operating system and software stack.
+**VM.** A virtualization technology that allows multiple virtual machines to run on a single physical server, each with its own operating system and software stack.
 
-* **Physical Server.** The most basic layer of abstraction where the user has direct access to the physical hardware resources.
+**Physical Server.** The most basic layer of abstraction where the user has direct access to the physical hardware resources.
 
 Having different levels of abstraction is important for users without a technical background as it allows them to focus on their applications and business needs without worrying about the underlying infrastructure. It also allows them to choose in which layer of abstration the company's needs best suits.
 
@@ -128,4 +128,6 @@ Having different levels of abstraction is important for users without a technica
 
 **Data Plane:** "is responsible for providing capacity (as in CPU/Memory/Network/Storage) so that those containers can actually run and connect to a network."
 
-* **Where does AWS Lambda fall in the layers of abstraction and what makes it so special?**
+* **Where does AWS Lambda fall in the layers of abstraction and what makes it so special?  [Source](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+
+AWS Lambda falls under the "function" layer. "Lambda is an execution environment that allows an AWS customer to run a single function. So instead of having to manage and run a full-blown OS instance to run your code, or having to track all software dependencies in a user-built container to run your code, Lambda allows you to upload your code and let AWS figure out how to run it at scale." 
