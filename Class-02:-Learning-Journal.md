@@ -1,5 +1,7 @@
 # **Introduction**
 
+[Date: 2023/04/12]
+
 In this **Class 02: Learning Journal**, I am going to talk about the main ideas/concepts covered in the cloud security lecture.
 
 After that, I am going to make a refletion based on the question referred at the end of this page.
