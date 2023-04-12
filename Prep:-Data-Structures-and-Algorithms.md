@@ -6,7 +6,7 @@ When deciding which data structure is best suited to solve a particular problem,
 
 Additionally, When comparing all of the data structures it is important to see and analyze all the strengths and weaknesses of each one and decide according to the requirements for that specific task or problem.
 
-Source: [Data Structures](https://www.youtube.com/watch?v=sVxBVvlnJsM)
+**Source:** [Data Structures](https://www.youtube.com/watch?v=sVxBVvlnJsM)
 
 * **How can we ensure that we’ll avoid an infinite recursive call stack? **
 
@@ -14,4 +14,4 @@ In computer programming, a base case is a condition that stops a recursive funct
 
 So, by using a base case we avoid that the function run forever by using a stop condition.
 
-Source: [Recursion](https://www.youtube.com/watch?v=vPEJSJMg4jY)
+**Source:** [Recursion](https://www.youtube.com/watch?v=vPEJSJMg4jY)
