@@ -81,5 +81,14 @@ The Service Organization Control (SOC 2) framework evaluates the internal contro
 
 # **Reflection**
 
-# **How do you think your prior life and professional experience will help you in this new endeavor?**
+### **How do you think your prior life and professional experience will help you in this new endeavor?**
 
+As a cybersecurity student with a background in electronics, telecommunications, and computer engineering, I am excited to leverage my prior experiences and skills to excel in the cybersecurity field. My engineering background has equipped me with a strong foundation in problem-solving, logical reasoning, and critical thinking, which are essential skills in the cybersecurity domain.
+
+Furthermore, I have a strong willingness to learn and a curious nature, which I believe will be instrumental in my journey as a cybersecurity student. The cybersecurity field is constantly evolving, and being open to learning new skills and technologies is essential to stay up-to-date with the latest threats and vulnerabilities.
+
+My expertise in electronics and computer engineering has given me a deep understanding of computer hardware and software, which are fundamental components of cybersecurity. I have worked on designing and implementing electronic circuits, including microcontrollers and digital signal processors, and developed software solutions using programming languages like C, Java, and Python. These experiences have given me an in-depth understanding of hardware components and their interaction with software, as well as the ability to identify vulnerabilities in code.
+
+Additionally, my experience in telecommunications has taught me about different communication protocols and network architectures, including routing and switching, and wireless communication technologies. I have a good understanding of how data is transmitted across networks, and I have worked with communication protocols like TCP/IP and Wi-Fi protocols, which will be valuable in securing communication networks.
+
+In conclusion, I am excited to apply my prior knowledge and experience to the cybersecurity field and learn new skills and technologies to excel in this domain. With my curiosity and willingness to learn, I am confident that I can make significant contributions to the cybersecurity field and help protect our digital world.
