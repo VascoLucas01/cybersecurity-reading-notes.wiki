@@ -4,7 +4,7 @@
 
 When deciding which data structure is best suited to solve a particular problem, one of the more important things to consider is the nature of the problem itself. This includes the type of data to be stored, the operations to be performed on the data, and the efficiency requirements of those operations.
 
-Additionally, When comparing all of the data structures it is important to see and analyze all the strengths and weaknesses of each one and decide according to the requirements for that specific task or problem.
+Additionally, when comparing all of the data structures it is important to see and analyze all the strengths and weaknesses of each one and decide according to the requirements for that specific task or problem.
 
 **Source:** [Data Structures](https://www.youtube.com/watch?v=sVxBVvlnJsM)
 
