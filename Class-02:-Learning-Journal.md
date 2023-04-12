@@ -77,7 +77,7 @@ Cloud Security Alliance is an industry organization focused on developing and pr
 
 CSA also developed the Security Guidance v4.0
 
-### **Service Organization Control (SOC 2)**
+### **System and Organization Control (SOC 2)**
 
 The Service Organization Control (SOC 2) framework evaluates the internal controls implemented by the service provider to ensure compliance with Trust Services Criteria (TSC) when storing and processing customer data.
 
