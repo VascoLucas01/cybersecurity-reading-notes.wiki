@@ -55,6 +55,77 @@ Overall, containers provide application-level virtualization. Instead of creatin
 
 # **[The function abstraction](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
 
-before summarizing what was addressed in the article regarding this topic, I will first talk about the main cloud service models.
+Before summarizing what was addressed in the article regarding this topic, I will first talk about the main cloud service models.
 
-### **ok**
+We categorize the types of services offered by cloud service providers into several buckets based upon the nature of the offering. The wide variety of services available in the cloud are often described as "anything as a service", or the acronym XaaS, where X indicates the nature of the specific service. Although there are many different types of cloud service, we often describe them using three major service models: **infrastruture as a service (IaaS)**, **software as a service (SaaS)**, and **platform as a service (PaaS)**.
+
+### **Infrastruture as a Service (IaaS)**
+
+Infrastruture as a Service (IaaS) offerings allow customers to purchase and interact with the basic building blocks of a technology infrastruture. These include computing, storage, and networks. Customers have the flexibility to configure and manage those services in any way they like to meet their own business needs. The customer doesn't need to worry about the management of the underlying hardware, but they do have the ability to costumize components to meet their needs.
+
+
+### **Software as a Service (SaaS)**
+
+Software as a Service (SaaS) offerings provide customers with access to a fully managed application running in the cloud. The provider is responsible for everything from the operation of the physical datacenters to the performance management of the application itself, although some of these tasks may be outsourced to other cloud service providers. In the SaaS model, the customer is only responsible for limited configuration of the application itself, the selection of what data they wish to use with the cloud solution, and the use of application-provided access controls to limit access to that data.
+
+### **Platform as a Service (PaaS)**
+
+Platform as a Service (PaaS) offerings fit into the middle of SaaS and IaaS solutions. In a PaaS offering, the provider offers a platform where customers may run application that they have developed themselves. The cloud service provider builds and manages the infrastrutucture and offers customers an execution environment, which may include code libraries, services, and tools that facilitate code execution.
+
+In addition to these 3 models, it is important so mention the function as a service (FaaS) platforms which are an example of PaaS computing. this approach allows customers to upload their own code functions to the provider and then the provider will execute those funtions on a schedule basis, in response to events, and/or on demand. The AWS Lambda service, is an example of FaaS/PaaS offering.
+
+Because FaaS environments do not expose customers to the actual server instances executing their code, they are often referred to as serverless computing environments. However, this is somewhat of a misnomer, since FaaS environments most certainly do have servers running the code, but they do so in a manner that is transparent to the FaaS customer.
+
+Following the author of the article, AWS Lambda is an execution environment that enables AWS customers to run a single function without managing and running a full-blown OS instance to run their code. Lambda is event-driven, allowing customers to trigger a Lambda function upon an event in another AWS service, such as an upload to Amazon S3 or a change in an Amazon DynamoDB table. Lambda's event-driven model allows customers to scale and execute their code without managing the underlying infrastructure. This abstraction layer removes the need to manage the physical hosts' status, fleet capacity, and OS patches, enabling customers to focus on their application code rather than infrastructure management.
+
+# **[The bare metal abstraction](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+
+Before getting into what the author says about it, let's introduce a bit a concept of virtualization with following explanation of hypervisors and their bare metal abstration.
+
+# **Virtualization**
+
+Cloud computing providers, as well as most other modern datacenter operators, make extensive use of virtualization technology to allow multiple guest systems to share the same underlying hardware. In a virtualized datacenter, the virtual host hardware runs a special OS known as hypervisor that mediates access to the underlying hardware resources.
+
+Virtual machines then run on top oh this virtual infrastructure provided by the hypervisor, running standard OS such as Windows and Linux variants. The virtual machines may not be aware that they are running in a virtualized environment because the hypervisor tricks them into thinking that they have normal access to the underlying hardware when, in rality, that hardware is shared with other systems.
+
+# **Hypervisors**
+
+The primary responsibility of the hypervisor is enforcing isolation between virtual machines. This means that the hypervisor must present each virtual machine with the illusion of a completely separate physical environment dedicated for use by that virtual machine.
+
+There are two primary types of hypervisors:
+
+* **Type I hypervisors, or bare metal hypervisors.** Operate directly on top of the underlying hardware. The hypervisor then supports guest OS for each virtual machine.
+
+* **Type II hypervisors.** Run as an application on top of an existing OS. It is less efficient than bare metal virtualization because the host OS introduces a layer of inneficiency that consumes resources.
+
+Returning to the author of the article,the introduction of Amazon EC2 bare metal instances, allows customers to have a direct access to hardware. This was introduced in response to customer demand for applications that require low-level hardware features and those that are intended to run directly on hardware or in non-virtualized environments. This service allows AWS users to provision bare metal instances, which provides greater flexibility compared to traditional EC2 instances.
+
+# **[The full container abstraction (for lack of a better term)](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+
+The article discusses AWS Fargate, a service that provides compute capacity to AWS containers control planes. It is a production-grade service that optimizes and manages the data plane abstractions underneath the container abstraction. 
+
+ECS has two launch types: EC2, where tasks are deployed on a customer-managed fleet of EC2 instances, and Fargate, where tasks are deployed on an AWS-managed fleet of EC2 instances. AWS Fargate allows users to get out of the undifferentiated heavy-lifting business of managing the lifecycle of that piece of infrastructure, providing a managed option for the data plane that can handle the compute unit transparently.
+
+# **Questions**
+
+* **Explain the levels of abstraction in AWS to someone without a technical background.**
+
+As explained above, AWS provide different layers of abstraction, such as:
+
+* **Function.** A code-based abstraction layer where a user can simply upload their code to AWS and the service takes care of running it as a function without the user having to worry about the underlying infrastructure. Example: AWS Lambda
+
+* **Container.** A lightweight virtualization technology that allows a user to package their application and its dependencies into a single unit that can be deployed and run consistently across different environments. Example: Amazon Elastic Container Service (ECS)
+
+* **VM.** A virtualization technology that allows multiple virtual machines to run on a single physical server, each with its own operating system and software stack.
+
+* **Physical Server.** The most basic layer of abstraction where the user has direct access to the physical hardware resources.
+
+Having different levels of abstraction is important for users without a technical background as it allows them to focus on their applications and business needs without worrying about the underlying infrastructure. It also allows them to choose in which layer of abstration the company's needs best suits.
+
+* **What are the control plane and data plane responsible for in container abstraction? [Source](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+
+**Control Plane:** "is responsible for exposing the API and interfaces to define, deploy, and lifecycle containers."
+
+**Data Plane:** "is responsible for providing capacity (as in CPU/Memory/Network/Storage) so that those containers can actually run and connect to a network."
+
+* **Where does AWS Lambda fall in the layers of abstraction and what makes it so special?**
