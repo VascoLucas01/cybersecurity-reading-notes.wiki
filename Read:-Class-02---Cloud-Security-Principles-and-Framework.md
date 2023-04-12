@@ -30,3 +30,31 @@ The customer/AWS shared responsibility model also extends to IT controls, where 
 **Customer Specific.** Controls which are solely the responsibility of the customer based on the application they are deploying within AWS services.
 
 
+# **[The different abstraction levels](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+
+The article discusses the importance of different compute abstraction levels in IT, as they have changed the way people consume CPU and memory resources over the past 20 years. The progression began with physical (x86) servers in the 1980s, and has since expanded to include hypervisors, containers, and functions.
+
+The higher the level of abstraction, the more value a cloud provider can add and the more they can offload non-strategic activities from consumers. These non-strategic activities, also known as "undifferentiated heavy lifting," are tasks that AWS customers must perform but that do not necessarily differentiate them from their competitors.
+
+To meet the diverse needs of millions of customers, AWS offers a range of flexible services that support different patterns, use cases, and requirements. AWS strives to give customers choices to enable them to achieve their goals in their respective industries.
+
+
+# **[The instance (or virtual machine) abstraction](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+
+The first abstraction was introduced on AWS in 2006. Amazon Elastic Compute Cloud (Amazon EC2) is the service that enables customers to launch instances in the cloud as an IaaS. Customers are responsible for the guest operating system and above (middleware, applications, etc.) and their lifecycle, while AWS is responsible for managing the hardware and hypervisor, including their lifecycle.
+
+At the same level of the stack, Amazon Lightsail is available, providing a simple virtual private server (VPS) solution for developers, small businesses, students, and other users who need an easy way to get started with AWS. Lightsail provides compute, storage, and networking capacity and capabilities to deploy and manage websites and web applications in the cloud.
+
+# **[The container abstraction](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+
+The article discusses the rise of containers, a new abstraction in the IT industry that allows for the virtualization of an operating system to run separated applications with different software dependencies. Containers are implemented in two logical pieces: a containers control plane responsible for defining, deploying, and managing containers, and a containers data plane responsible for providing capacity for containers to run and connect to a network. 
+
+Amazon launched Amazon Elastic Container Service (ECS) in 2014 and Amazon Elastic Container Service for Kubernetes (EKS) in 2017 to free AWS customers from managing a containers control plane. ECS is a highly scalable, high performance container management service that supports Docker, while EKS is based on Kubernetes. However, the containers data plane, typically a fleet of EC2 instances managed by the customer, is still not abstracted by ECS or EKS, which only abstract the control plane.
+
+Overall, containers provide application-level virtualization. Instead of creating complex virtual machines that require their own operating systems, containers package applications and allow them to be treated as units of virtualization that become portable across operating systems and hardware platforms. Indeed, organizations implementing containerization run containerization platforms, such as Docker, that provide standanrdized interfaces to operating system resources. Also, containerization platforms share many of the same security considerations as virtualization platforms. They must enforce isolation between containers to prevent operational and security issues that might occur if an application running in one container is able to accidentally or intentionally interact with resources assigned to another container.
+
+# **[The function abstraction](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+
+before summarizing what was addressed in the article regarding this topic, I will first talk about the main cloud service models.
+
+### **ok**
