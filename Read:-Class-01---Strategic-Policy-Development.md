@@ -81,17 +81,17 @@ Procedures should be meticulously written to describe how the business adheres t
 
 # **Questions**
 
-**How would you convince your future company to pursue SOC2 compliance?**
+### **How would you convince your future company to pursue SOC2 compliance?**
 
 In fact, convincing a company to pursue SOC 2 compliance can be approached from several directions. First of all, it is crucial to highlight the benefits or the four good reasons list above of SOC 2 compliance, such as improving overall security, bolstering company culture, providing documentation, and aiding with risk management. These benefits can lead to increased trust from customers and partners, which can result in new business opportunities and improved competitiveness. 
 
 Additionally, complying with SOC 2 requirements can prevent costly data breaches and regulatory penalties. It is also important to note that SOC 2 compliance is becoming increasingly important in many industries and may even be required to do business with certain clients. To ensure success, it is recommended to stat SOC 2 preparation early and utilize the SOC 2 Pyramid as a guide.
 
-**What are the five SOC2 Trust Principles?**
+### **What are the five SOC2 Trust Principles?**
 
 The five SOC2 Trust Principles are listed above in  **What is SOC 2?**'s section.
 
-**How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?**
+### **How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?**
 
 The SOC 2 Pyramid can be explained using the analogy of a football game. Policies can be thought of as the plan/preparation for the weekend game, outlining the strenghts and the weaknesses of the other team in order to exploit them. Procedures are like the players doing what it was planned to ensure that everything is done correctly. Finally, proof is like the end of the game, providing evidence that everything it was planned was achieved with success.
 
