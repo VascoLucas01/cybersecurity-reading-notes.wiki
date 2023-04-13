@@ -35,9 +35,9 @@ Confidentiality of information refers to protecting the information from disclos
 
 Key areas for maintaining confidentiality:
 
-* **Social engineering.** Training and awareness, defining separation of duties at the tactical level, enforcing policies and conducting vulnerability assessments
-* **Media reuse.** Proper sanitization strategies
-* **Eavesdropping.** Use of encryption and keeping sensitive information off the network with adequate access controls
+* Social engineering. Training and awareness, defining separation of duties at the tactical level, enforcing policies and conducting vulnerability assessments
+* Media reuse. Proper sanitization strategies
+* Eavesdropping. Use of encryption and keeping sensitive information off the network with adequate access controls
 
 ### **Integrity**
 
@@ -45,8 +45,8 @@ The integrity of information denotes protecting sensitive information from being
 
 Key areas for maintaining confidentiality:
 
-* **Implement encryption using integrity-based algorithms**
-* **Prevent intentional or malicious modification (message digest, MAC, digital signatures)**
+* Implement encryption using integrity-based algorithms
+* Prevent intentional or malicious modification (message digest, MAC, digital signatures)
 
 ### **Availability**
 
@@ -54,22 +54,22 @@ Availability of information signifies ensuring that all the required or intended
 
 Key areas for maintaining availability:
 
-* **Prevent single point of failure**
-* **Comprehensive fault tolerance (data, hard drives, servers, network links, etc.)**
+* Prevent single point of failure
+* Comprehensive fault tolerance (data, hard drives, servers, network links, etc.)
 
 ### **Best practices to support CIA**
 
-**Separation of duties.** Prevents any one person from becoming too powerful within an organization. This policy also provides singleness of focus. For instance, a network administrator who is concerned with providing users access to resources should never be the security administrator. This policy also helps prevent collusion as there are many individuals with discrete capabilities. Separation of duties is a preventative control.
+* Separation of duties. Prevents any one person from becoming too powerful within an organization. This policy also provides singleness of focus. For instance, a network administrator who is concerned with providing users access to resources should never be the security administrator. This policy also helps prevent collusion as there are many individuals with discrete capabilities. Separation of duties is a preventative control.
 
-**Mandatory vacations.** Prevents an operator from having exclusive use of a system.  Periodically, that individual is forced to take a vacation and relegate control of the system to someone else. This policy is a detective control.
+* Mandatory vacations. Prevents an operator from having exclusive use of a system.  Periodically, that individual is forced to take a vacation and relegate control of the system to someone else. This policy is a detective control.
 
-**Job rotation.** Similar in purpose to mandatory vacations, but with the added benefit of cross-training employees.
+* Job rotation. Similar in purpose to mandatory vacations, but with the added benefit of cross-training employees.
 
-**Least privilege.** Allowing users to have only the required access to do their jobs.
+* Least privilege. Allowing users to have only the required access to do their jobs.
 
-**Need to know.** In addition to clearance, users must also have a “need to know” to access classified data.
+* Need to know. In addition to clearance, users must also have a “need to know” to access classified data.
 
-**Dual control.** Requiring more than one user to perform a task.
+* Dual control. Requiring more than one user to perform a task.
 
 # ****
 ***
