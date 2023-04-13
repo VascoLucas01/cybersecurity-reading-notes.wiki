@@ -1,8 +1,10 @@
 # **Introduction**
+***
 
 Git is a version control system that allows developers to manage changes to their source code over time. Due to its importance I decided to practice some of the Git commands with further explanation of each one to serve as good documentation.
 
 # **Git Commit**
+***
 
 A commit in a Git repository records a snapshot of all the files in your directory. It's like a big copy & paste, but even better!
 
