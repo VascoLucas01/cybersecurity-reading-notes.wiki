@@ -1,14 +1,15 @@
 # **[The Command Line](https://ryanstutorials.net/linuxtutorial/commandline.php)**
+***
 
-* **What is it?**
+## **1. What is it?**
 
 A command line, or terminal, or even command prompt, is a text-based interface to a computer's operating system where users can enter commands by typing them on the keyboard and receive feedback in text form. It is an alternative way to interact with the system, distinct from the graphical user interface (GUI) commonly found on modern systems.
 
-* **How does it work?**
+# **2. How does it work?**
 
 The command line works by allowing users to enter text commands that are interpreted by the system's shell, which is a part of the operating system that defines how the terminal will behave and runs (or executes) commands for the user. The most common shell is called Bash, which stands for Bourne Again Shell. Users can also use keyboard shortcuts to make their interaction with the terminal more efficient.
 
-* **How do I get to one?**
+# **3. How do I get to one?**
 
 Opening a terminal depends on the operating system being used. 
 
@@ -19,6 +20,7 @@ On Linux, the terminal can usually be found in Applications -> System or Applica
 On Windows, an SSH client like Putty can be used to remotely log into another machine.
 
 # **[Basic Navigation](https://ryanstutorials.net/linuxtutorial/navigation.php)**
+***
 
 The Linux directory system is a hierarchical structure that is similar to a tree. At the top of the tree is the root directory, which is denoted by a single forward slash (/). All other directories and files are located below the root directory in subdirectories.
 
@@ -39,6 +41,7 @@ To make navigating the directory system easier, you can use shortcuts such as th
 Finally, the tab completion feature in the Linux command line can help you save time and avoid typos. When you start typing a path, you can hit the Tab key on your keyboard to have the system automatically complete the path for you. If there are multiple possibilities, hitting Tab again will show you a list of options to choose from.
 
 # **[More About Files](https://ryanstutorials.net/linuxtutorial/aboutfiles.php)**
+***
 
 Files and directories are essential components of a Linux system. In Linux, everything is a file, which means that all objects on the system, including directories, devices, and even input and output streams, are treated as files. Each file is uniquely identified by its name and location within the system's directory structure.
 
@@ -53,6 +56,7 @@ Linux has a mechanism for hiding files and directories. Any file or directory wh
 To view hidden files, the "ls" command can be used with the "-a" option, which shows all files, including hidden ones. To hide a file, simply rename it with a dot (.) at the beginning of its name. To unhide a file, remove the dot (.) from the beginning of its name.
 
 # **[Manual Pages](https://ryanstutorials.net/linuxtutorial/manual.php)**
+***
 
 The manual page in Linux is an essential resource that provides users with a comprehensive guide on every command available on their system. With the vast array of commands that the Linux command line offers, it can be difficult to remember every detail. However, the manual pages offer an easy-to-use resource that can inform users about all the great things they can do on the command line.
 
@@ -70,8 +74,9 @@ In summary, the manual page in Linux is a crucial resource that offers a compreh
 
 
 # **[File Manipulation](https://ryanstutorials.net/linuxtutorial/filemanipulation.php)**
+***
 
-* **How to make a directory or file?**
+## **1. How to make a directory or file?**
 
 To create a directory named myDir, enter: mkdir myDir.
 
@@ -83,17 +88,18 @@ To remove a directory named myDir, enter: rm -r myDir.
 
 To remove a file named myFile, enter: rm myFile
 
-* **How to rename a directory or file?**
+## **2. How to rename a directory or file?**
 
 To rename a directory named myDir to newDir, enter: mv myDir newDir
 
 To rename a file named myFile to newFile, enter: mv myFile newFile
 
-* **How to copy a directory or file?**
+## **3. How to copy a directory or file?**
 
 To copy a directory named myDir to newDir, enter: cp -r myDir newDir
 
 To copy a file named myFile to newFile, enter: cp myFile newFile
 
 # **[Cheat Sheet](https://ryanstutorials.net/linuxtutorial/cheatsheet.php)**
+***
 
