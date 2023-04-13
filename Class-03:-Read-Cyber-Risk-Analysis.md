@@ -282,10 +282,23 @@ The bank ATM can ensure confidentiality, integrity and availability by encryptio
 
 ## **2. Name three best practices that support the CIA triad.**
 
-* **Separation of duties**
-* **Job rotation**
-* **Least privilege** 
+* Separation of duties
+* Job rotation
+* Least privilege
 
 
 ## **3. What are the three stages of the risk management lifecycle? What is each stage’s main goal or objective?**
 
+The three stages of the risk management lifecycle are:
+
+1. Risk Identification
+2. Risk Calculation
+3. Risk Assessment
+
+
+
+The main objective of risk identification is to identify potential risks and vulnerabilities that could impact the organization, including external and internal risks, multiparty risks, legacy systems, intellectual property theft risks, and software compliance/licensing risks.
+
+The main goal of risk calculation is to evaluate the likelihood and impact of identified risks to determine their severity. The risk severity is calculated by combining the likelihood and impact of the risk, and the laws and regulations of the industry may also factor into the impact assessment.
+
+The main objective of risk assessment is to prioritize and manage the identified risks in a structured manner. This stage involves two analysis methodologies: quantitative and qualitative risk assessments. 
