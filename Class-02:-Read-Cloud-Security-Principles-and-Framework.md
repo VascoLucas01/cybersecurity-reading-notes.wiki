@@ -6,6 +6,7 @@ Cloud security principles and frameworks are essential in today's digital age to
 Cloud security frameworks provide a structured approach to implementing cloud security principles in an organization, including cloud security principles in an organization, including risk management, compliance, and governance. Adopting cloud security principles and frameworks helps organizations to protect their sensitive data and intellectual property, ensure complaince, manage risks, build trust, and minimize the impact of security incidents.
 
 # **[Shared Responsibility Model (AWS)](https://aws.amazon.com/compliance/shared-responsibility-model/)**
+***
 
 The responsibility for security and compliance is shared between AWS and the customer. AWS is responsible for managing the components from the host operating system to physical security, while the customer is responsible for managing the guest operating system, associated software, and AWS provided security group firewall. 
 
@@ -32,6 +33,7 @@ The customer/AWS shared responsibility model also extends to IT controls, where 
 
 
 # **[The different abstraction levels](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+***
 
 The article discusses the importance of different compute abstraction levels in IT, as they have changed the way people consume CPU and memory resources over the past 20 years. The progression began with physical (x86) servers in the 1980s, and has since expanded to include hypervisors, containers, and functions.
 
@@ -41,12 +43,14 @@ To meet the diverse needs of millions of customers, AWS offers a range of flexib
 
 
 # **[The instance (or virtual machine) abstraction](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+***
 
 The first abstraction was introduced on AWS in 2006. Amazon Elastic Compute Cloud (Amazon EC2) is the service that enables customers to launch instances in the cloud as an IaaS. Customers are responsible for the guest operating system and above (middleware, applications, etc.) and their lifecycle, while AWS is responsible for managing the hardware and hypervisor, including their lifecycle.
 
 At the same level of the stack, Amazon Lightsail is available, providing a simple virtual private server (VPS) solution for developers, small businesses, students, and other users who need an easy way to get started with AWS. Lightsail provides compute, storage, and networking capacity and capabilities to deploy and manage websites and web applications in the cloud.
 
 # **[The container abstraction](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+***
 
 The article discusses the rise of containers, a new abstraction in the IT industry that allows for the virtualization of an operating system to run separated applications with different software dependencies. Containers are implemented in two logical pieces: a containers control plane responsible for defining, deploying, and managing containers, and a containers data plane responsible for providing capacity for containers to run and connect to a network. 
 
@@ -55,6 +59,7 @@ Amazon launched Amazon Elastic Container Service (ECS) in 2014 and Amazon Elasti
 Overall, containers provide application-level virtualization. Instead of creating complex virtual machines that require their own operating systems, containers package applications and allow them to be treated as units of virtualization that become portable across operating systems and hardware platforms. Indeed, organizations implementing containerization run containerization platforms, such as Docker, that provide standanrdized interfaces to operating system resources. Also, containerization platforms share many of the same security considerations as virtualization platforms. They must enforce isolation between containers to prevent operational and security issues that might occur if an application running in one container is able to accidentally or intentionally interact with resources assigned to another container.
 
 # **[The function abstraction](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+***
 
 Before summarizing what was addressed in the article regarding this topic, I will first talk about the main cloud service models.
 
@@ -80,16 +85,19 @@ Because FaaS environments do not expose customers to the actual server instances
 Following the author of the article, AWS Lambda is an execution environment that enables AWS customers to run a single function without managing and running a full-blown OS instance to run their code. Lambda is event-driven, allowing customers to trigger a Lambda function upon an event in another AWS service, such as an upload to Amazon S3 or a change in an Amazon DynamoDB table. Lambda's event-driven model allows customers to scale and execute their code without managing the underlying infrastructure. This abstraction layer removes the need to manage the physical hosts' status, fleet capacity, and OS patches, enabling customers to focus on their application code rather than infrastructure management.
 
 # **[The bare metal abstraction](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+***
 
 Before getting into what the author says about it, let's introduce a bit a concept of virtualization with following explanation of hypervisors and their bare metal abstration.
 
 # **Virtualization**
+***
 
 Cloud computing providers, as well as most other modern datacenter operators, make extensive use of virtualization technology to allow multiple guest systems to share the same underlying hardware. In a virtualized datacenter, the virtual host hardware runs a special OS known as hypervisor that mediates access to the underlying hardware resources.
 
 Virtual machines then run on top oh this virtual infrastructure provided by the hypervisor, running standard OS such as Windows and Linux variants. The virtual machines may not be aware that they are running in a virtualized environment because the hypervisor tricks them into thinking that they have normal access to the underlying hardware when, in rality, that hardware is shared with other systems.
 
 # **Hypervisors**
+***
 
 The primary responsibility of the hypervisor is enforcing isolation between virtual machines. This means that the hypervisor must present each virtual machine with the illusion of a completely separate physical environment dedicated for use by that virtual machine.
 
@@ -102,12 +110,14 @@ There are two primary types of hypervisors:
 Returning to the author of the article,the introduction of Amazon EC2 bare metal instances, allows customers to have a direct access to hardware. This was introduced in response to customer demand for applications that require low-level hardware features and those that are intended to run directly on hardware or in non-virtualized environments. This service allows AWS users to provision bare metal instances, which provides greater flexibility compared to traditional EC2 instances.
 
 # **[The full container abstraction (for lack of a better term)](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+***
 
 The article discusses AWS Fargate, a service that provides compute capacity to AWS containers control planes. It is a production-grade service that optimizes and manages the data plane abstractions underneath the container abstraction. 
 
 ECS has two launch types: EC2, where tasks are deployed on a customer-managed fleet of EC2 instances, and Fargate, where tasks are deployed on an AWS-managed fleet of EC2 instances. AWS Fargate allows users to get out of the undifferentiated heavy-lifting business of managing the lifecycle of that piece of infrastructure, providing a managed option for the data plane that can handle the compute unit transparently.
 
 # **Questions**
+***
 
 ## **Explain the levels of abstraction in AWS to someone without a technical background.**
 
