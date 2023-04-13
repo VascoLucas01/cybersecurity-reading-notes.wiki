@@ -132,7 +132,7 @@ It's important to point out that this equation does not always have to be interp
 Additionally, the laws and regulations facing an industry may play a significant role in determining the imapct of a risk. For example, an organization subject to the EU's GDPR (European Union's General Data Protection Regulation) faces significant fines if they have a data breach affecting the personal information of EU residents. The size of these fines would factor significantly into the impact assessment of the risk of a privacy breach.
 
 ## **Risk Assessment**
-** 
+***
 
 Risk assessments are formalizedapproach to risk prioritization that allows organizations to conduct their reviews in a structured manner. Risk assessments follow two different analysis methodologies:
 
