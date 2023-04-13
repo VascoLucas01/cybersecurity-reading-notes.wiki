@@ -82,19 +82,19 @@ To create a directory named myDir, enter: mkdir myDir.
 
 To create a blank file named myFile, enter: touch myFile.
 
-* **How to remove a directory or file?**
+## **2. How to remove a directory or file?**
 
 To remove a directory named myDir, enter: rm -r myDir.
 
 To remove a file named myFile, enter: rm myFile
 
-## **2. How to rename a directory or file?**
+## **3. How to rename a directory or file?**
 
 To rename a directory named myDir to newDir, enter: mv myDir newDir
 
 To rename a file named myFile to newFile, enter: mv myFile newFile
 
-## **3. How to copy a directory or file?**
+## **4. How to copy a directory or file?**
 
 To copy a directory named myDir to newDir, enter: cp -r myDir newDir
 
