@@ -65,16 +65,16 @@ Before summarizing what was addressed in the article regarding this topic, I wil
 
 We categorize the types of services offered by cloud service providers into several buckets based upon the nature of the offering. The wide variety of services available in the cloud are often described as "anything as a service", or the acronym XaaS, where X indicates the nature of the specific service. Although there are many different types of cloud service, we often describe them using three major service models: **infrastruture as a service (IaaS)**, **software as a service (SaaS)**, and **platform as a service (PaaS)**.
 
-### **Infrastruture as a Service (IaaS)**
+## **Infrastruture as a Service (IaaS)**
 
 Infrastruture as a Service (IaaS) offerings allow customers to purchase and interact with the basic building blocks of a technology infrastruture. These include computing, storage, and networks. Customers have the flexibility to configure and manage those services in any way they like to meet their own business needs. The customer doesn't need to worry about the management of the underlying hardware, but they do have the ability to costumize components to meet their needs.
 
 
-### **Software as a Service (SaaS)**
+## **Software as a Service (SaaS)**
 
 Software as a Service (SaaS) offerings provide customers with access to a fully managed application running in the cloud. The provider is responsible for everything from the operation of the physical datacenters to the performance management of the application itself, although some of these tasks may be outsourced to other cloud service providers. In the SaaS model, the customer is only responsible for limited configuration of the application itself, the selection of what data they wish to use with the cloud solution, and the use of application-provided access controls to limit access to that data.
 
-### **Platform as a Service (PaaS)**
+## **Platform as a Service (PaaS)**
 
 Platform as a Service (PaaS) offerings fit into the middle of SaaS and IaaS solutions. In a PaaS offering, the provider offers a platform where customers may run application that they have developed themselves. The cloud service provider builds and manages the infrastrutucture and offers customers an execution environment, which may include code libraries, services, and tools that facilitate code execution.
 
@@ -119,7 +119,7 @@ ECS has two launch types: EC2, where tasks are deployed on a customer-managed fl
 # **Questions**
 ***
 
-## **Explain the levels of abstraction in AWS to someone without a technical background.**
+## **1. Explain the levels of abstraction in AWS to someone without a technical background.**
 
 As explained above, AWS provide different layers of abstraction, such as:
 
@@ -133,12 +133,12 @@ As explained above, AWS provide different layers of abstraction, such as:
 
 Having different levels of abstraction is important for users without a technical background as it allows them to focus on their applications and business needs without worrying about the underlying infrastructure. It also allows them to choose in which layer of abstration the company's needs best suits.
 
-## **What are the control plane and data plane responsible for in container abstraction? [Source](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+## **2. What are the control plane and data plane responsible for in container abstraction? [Source](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
 
 **Control Plane:** "is responsible for exposing the API and interfaces to define, deploy, and lifecycle containers."
 
 **Data Plane:** "is responsible for providing capacity (as in CPU/Memory/Network/Storage) so that those containers can actually run and connect to a network."
 
-## **Where does AWS Lambda fall in the layers of abstraction and what makes it so special?  [Source](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
+## **3. Where does AWS Lambda fall in the layers of abstraction and what makes it so special?  [Source](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)**
 
 AWS Lambda falls under the "function" layer. "Lambda is an execution environment that allows an AWS customer to run a single function. So instead of having to manage and run a full-blown OS instance to run your code, or having to track all software dependencies in a user-built container to run your code, Lambda allows you to upload your code and let AWS figure out how to run it at scale." 
