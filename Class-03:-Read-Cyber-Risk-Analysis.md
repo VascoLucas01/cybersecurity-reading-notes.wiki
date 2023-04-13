@@ -29,7 +29,7 @@ The article emphasizes that planning is critical for implementing changes in an 
 
 The CIA Triad is a typical security framework intended to guide policies for information security within an organization.
 
-# **Confidentiality**
+### **Confidentiality**
 
 Confidentiality of information refers to protecting the information from disclosure to unauthorized parties.
 
@@ -39,7 +39,7 @@ Key areas for maintaining confidentiality:
 **Media reuse.** Proper sanitization strategies
 **Eavesdropping.** Use of encryption and keeping sensitive information off the network with adequate access controls
 
-# **Integrity**
+### **Integrity**
 
 The integrity of information denotes protecting sensitive information from being modified or damaged by unauthorized parties.
 
@@ -48,7 +48,7 @@ Key areas for maintaining confidentiality:
 **Implement encryption using integrity-based algorithms**
 **Prevent intentional or malicious modification (message digest, MAC, digital signatures)**
 
-# **Availability**
+### **Availability**
 
 Availability of information signifies ensuring that all the required or intended parties are able to access the information when needed.
 
