@@ -57,7 +57,7 @@ Key areas for maintaining availability:
 **Prevent single point of failure**
 **Comprehensive fault tolerance (data, hard drives, servers, network links, etc.)**
 
-## **Best practices to support CIA**
+### **Best practices to support CIA**
 
 **Separation of duties.** Prevents any one person from becoming too powerful within an organization. This policy also provides singleness of focus. For instance, a network administrator who is concerned with providing users access to resources should never be the security administrator. This policy also helps prevent collusion as there are many individuals with discrete capabilities. Separation of duties is a preventative control.
 
@@ -71,5 +71,7 @@ Key areas for maintaining availability:
 
 **Dual control.** Requiring more than one user to perform a task.
 
+# ****
+***
 
 
