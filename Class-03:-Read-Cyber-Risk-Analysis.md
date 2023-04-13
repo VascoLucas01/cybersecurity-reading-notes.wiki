@@ -278,7 +278,14 @@ Organizations may also have a rsponsibility under national and regional laws to 
 
 ## **1. Consider a bank ATM that allows users to access bank account balances. What measures can the ATM incorporate to cover the principles of the CIA triad?**
 
+The bank ATM can ensure confidentiality, integrity and availability by encryption, digital signature and redundancy measures.
+
 ## **2. Name three best practices that support the CIA triad.**
+
+* **Separation of duties**
+* **Job rotation**
+* **Least privilege** 
+
 
 ## **3. What are the three stages of the risk management lifecycle? What is each stage’s main goal or objective?**
 
