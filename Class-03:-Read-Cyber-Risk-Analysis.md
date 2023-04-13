@@ -3,7 +3,7 @@
 
 Organizations face an almost dizzying array of cybersecurity risks, ranging from the reputational and financial damage associated with a breach of personal information to the operational issues caused by a natural disaster. The discipline of risk management seeks to bring order to the process of identifying and addressing these risks.
 
-In this page it will be addressed the security model, security fundamentals, best practices to support CIA, risk management and their best practices, etc.
+In this page it will be addressed the security model, security fundamentals, best practices to support CIA, risk management and their best practices.
 
 Let's start with the goals of a security model.
 
