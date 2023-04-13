@@ -1,6 +1,7 @@
 # **Discussion Questions**
+***
 
-* **What is 1 of the more important things you should consider when deciding which data structure is best suited to solve a particular problem?**
+## **1. What is 1 of the more important things you should consider when deciding which data structure is best suited to solve a particular problem?**
 
 When deciding which data structure is best suited to solve a particular problem, one of the more important things to consider is the nature of the problem itself. This includes the type of data to be stored, the operations to be performed on the data, and the efficiency requirements of those operations.
 
@@ -8,7 +9,7 @@ Additionally, when comparing all of the data structures it is important to see a
 
 **Source:** [Data Structures](https://www.youtube.com/watch?v=sVxBVvlnJsM)
 
-* **How can we ensure that we’ll avoid an infinite recursive call stack? **
+## **2. How can we ensure that we’ll avoid an infinite recursive call stack? **
 
 In computer programming, a base case is a condition that stops a recursive function from calling itself. Without it, we can run the code forever. 
 
