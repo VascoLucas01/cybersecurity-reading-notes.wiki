@@ -5,11 +5,11 @@
 
 A command line, or terminal, or even command prompt, is a text-based interface to a computer's operating system where users can enter commands by typing them on the keyboard and receive feedback in text form. It is an alternative way to interact with the system, distinct from the graphical user interface (GUI) commonly found on modern systems.
 
-# **2. How does it work?**
+## **2. How does it work?**
 
 The command line works by allowing users to enter text commands that are interpreted by the system's shell, which is a part of the operating system that defines how the terminal will behave and runs (or executes) commands for the user. The most common shell is called Bash, which stands for Bourne Again Shell. Users can also use keyboard shortcuts to make their interaction with the terminal more efficient.
 
-# **3. How do I get to one?**
+## **3. How do I get to one?**
 
 Opening a terminal depends on the operating system being used. 
 
