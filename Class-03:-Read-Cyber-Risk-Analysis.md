@@ -262,4 +262,14 @@ The de-identification process removes the ability to link data back to an indivi
 
 An alternative to de-identifying data is transforming it into a format where the original information can't be retrieved. This is a process called data obfuscation. 
 
+* **Hashing.** Uses a hash function to transform a value in our dataset to a corresponding hash value.
+* **Tokenization.** Replaces sensitive values with a unique identifier using a lookup table.
+* **Data Masking.** Redacts sensitive information by replacing some or all of sensitive fields with blank characters.
+
+# **Privacy and Data Breach Notification**
+***
+
+In the unfortunate event of a data breach, the organization should immediately activate its cybersecurity incident response plan.
+
+Organizations may also have a rsponsibility under national and regional laws to make public notifications and disclosures in the wake of a data breach.
 
