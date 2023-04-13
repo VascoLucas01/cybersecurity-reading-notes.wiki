@@ -9,7 +9,7 @@ Additionally, when comparing all of the data structures it is important to see a
 
 **Source:** [Data Structures](https://www.youtube.com/watch?v=sVxBVvlnJsM)
 
-## **2. How can we ensure that we’ll avoid an infinite recursive call stack? **
+## **2. How can we ensure that we’ll avoid an infinite recursive call stack?**
 
 In computer programming, a base case is a condition that stops a recursive function from calling itself. Without it, we can run the code forever. 
 
