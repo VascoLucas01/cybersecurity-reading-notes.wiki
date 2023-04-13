@@ -1,12 +1,13 @@
 # **Discussing Questions**
+***
 
-* **What’s the one thing I bring to this career (and a potential employer) that nobody else can?**
+## **1. What’s the one thing I bring to this career (and a potential employer) that nobody else can?**
 
 As an individual with a strong willingness to learn, I believe that my desire for continuous improvement sets me apart in my career. I am highly curious and enthusiastic, which drives me to explore new ideas and concepts. Additionally, I am perseverant and do not give up easily, which allows me to face challenges with a positive mindset and a determination to overcome them.
 
 These traits and characteristics make me a unique and valuable asset to any potential employer. My commitment to learning and open-mindedness enable me to stay adaptable and receptive to new ideas, making me a strong team player who can contribute to collaborative problem-solving efforts. Moreover, my positive attitude and growth mindset can help to motivate others and foster a supportive work environment.
 
-* **What are 3 things I’ll start doing to “un-stick” myself whenever I get stuck on tough piece of code, logic, or feature?**
+## **2. What are 3 things I’ll start doing to “un-stick” myself whenever I get stuck on tough piece of code, logic, or feature?**
 
 As a cybersecurity professional, encountering tough coding challenges or getting stuck on specific features is a common occurrence. In such situations, I rely on various strategies to un-stick myself and find effective solutions.
 
