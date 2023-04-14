@@ -127,7 +127,8 @@ Each CIS Benchmark includes multiple configuration recommendations based on one 
 There are seven core categories of CIS Benchmarks:
 
 * **Operating systems benchmarks.** They cover the security configurations of core operating systems like Windows, Linux, and Apple OSX. 
-* **Server software benchmarks.** They cover widely used server software, including Microsoft Windows Server, SQL Server, VMware, Docker, and Kubernetes.    * **Cloud provider benchmarks.** They address security configurations for popular public clouds, including Amazon Web Services (AWS), Microsoft Azure, Google, IBM, and others. 
+* **Server software benchmarks.** They cover widely used server software, including Microsoft Windows Server, SQL Server, VMware, Docker, and Kubernetes.
+* **Cloud provider benchmarks.** They address security configurations for popular public clouds, including Amazon Web Services (AWS), Microsoft Azure, Google, IBM, and others.
 * **Mobile device benchmarks.** They address mobile operating systems like iOS and Android. 
 * **Network device benchmarks.** They offer general and vendor-specific security configuration guidelines for network devices from various brands.
 * **Desktop software benchmarks.** They cover security configurations for commonly used desktop software applications, including Microsoft Office and Exchange Server, Google Chrome, Mozilla Firefox, and Safari Browser. 
