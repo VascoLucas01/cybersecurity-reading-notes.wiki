@@ -142,9 +142,13 @@ Risk assessments are formalizedapproach to risk prioritization that allows organ
 Most quantitative risk assessments processes follow a similar methodology that includes the following steps:
 
 **1. Determine the asset value (AV) of the asset affected by the risk.** The asset value is expressed in dollars, or other currency.
+
 **2. Determine the likelihood that the risk will occur.** This is expressed as the number of times the risk is expected each year and is described as annualized rate of occurrence (ARO).
+
 **3. Determine the amount of damage that will occur to the asset if the risk materializes.** This is known as the exposure factor (ER) and is expressed as the eprcentage of the asset expected to be damaged.
+
 **4. Calculate a single loss expectancy.** The single loss expectancy (SLE) is calculated by multiplying the AV by the EF.
+
 **5. Calculate the annualized loss expectancy.** The annualized loss expectancy (ALE) is calculated by multiplying the SLE and the ARO.
 
 It is important to note that these steps assess the quantitative scale of a single risk: that is one combination of a threat and a vulnerability.
