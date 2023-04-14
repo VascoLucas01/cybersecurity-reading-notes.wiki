@@ -136,3 +136,42 @@ There are seven core categories of CIS Benchmarks:
 
 ## **CIS Hardened Images**
 
+The Center for Internet Security (CIS) also provides pre-configured Hardened Images to enable companies to perform computing operations at a lower cost without additional hardware or software investments. Hardened Images are highly secure virtual images that significantly reduce the security vulnerabilities that can lead to a cyberattack. 
+
+CIS Hardened Images have been designed and configured to comply with CIS Benchmarks and Controls and are recognized as fully compliant with various regulatory compliance organizations. These images are available for deployment in nearly all major cloud computing platforms and are easy to manage.
+
+## **CIS Benchmarks and regulatory compliance**
+
+The CIS Benchmarks are mapped to various security and data privacy regulatory frameworks, such as NIST, PCI DSS, HIPAA, and ISO/EIC 2700. Organizations operating in regulated industries can achieve significant progress towards compliance by following the CIS Benchmarks. CIS Controls and CIS Hardened Images can also help support an organization's compliance with GDPR.
+
+# **Benefits of CIS Benchmarks**
+
+CIS Benchmarks provide enterprises with regularly updated guidance from a global community of IT and cybersecurity professionals for securing various areas of their IT infrastructure. The benchmarks also offer compliance management consistency, flexibility for adopting new cloud services and executing digital transformation strategies, and easy-to-deploy configurations to improve operational efficiency and sustainability. Enterprises are free to make their own choices regarding security configurations, but CIS Benchmarks provide a comprehensive resource for best practices in cybersecurity.
+
+# **Questions**
+***
+
+## **1. What are three benefits of following CIS Benchmarks?**
+
+* Regulatory compliance support
+* Flexibility for adopting new cloud services
+* Increased cybersecurity readiness
+
+## **2. What are the seven core categories of CIS Benchmarks?**
+
+* Operating systems benchmarks
+* Server software benchmarks
+* Cloud provider benchmarks
+* Mobile device benchmarks 
+* Network device benchmarks
+* Desktop software benchmarks
+* Multi-function print device benchmarks
+    
+## **3. How would you convince your manager that applying CIS Benchmarks could fast-track your organization’s compliance?**
+
+To convince my manager that applying CIS Benchmarks could fast-track your organization's compliance I probably would mention about the way CIS Benchmarks are capable of aligning with various security and data privacy regulatory frameworks, including the NIST Cybersecurity Framework, PCI DSS, HIPAA, and ISO/EIC 2700, their flexibility and operational efficiency.
+
+Additonally I could also highlight the great guidelines that CIS Benchmarks provide. By following these best practices, organizations can significantly reduce their cyber-attack surface and improve their overall cybersecurity readiness.
+
+    
+    
