@@ -29,7 +29,74 @@ The People, Process and Technology Framework "is used when making decisions abou
 
 The Risk Management Lifecycle pass through some important processes:
 
+* **Risk Assessment**
+* **Categorize, Classify and Value Assets**
+* **Know/Identify Threats and Vulnerabilities**
+
+![imagem](https://user-images.githubusercontent.com/110473841/232199352-033c51a1-b850-44fc-b32a-3d53b8318313.png)
+
 * **Identify.** It is here where an organization looks for any external events, new products or acquisitions.
-* **Assess.**
-* **Mitigate.**
-* **Monitor & Report.**
+* **Assess.** It is here where an organization measures the likelihood and impact of inherent and residual risks. 
+* **Mitigate.** It is here where an organization try to avoid, tranfer, mitigate by controls or even accept a specific risk.
+* **Monitor & Report.** It is here where professional analysts use tools like KRI's to monitor risk appetite.
+
+> **NOTE:** Risk Appetite is the amount of risk an organization is willing to take before choosing some way to mitigate it.
+
+## **Risk Assessment**
+
+* **Quantitative Risk Assessment**
+* **Qualitative Risk Assessment**
+
+Regarding **Quantitative Risk Assessment**, it is important to mention the process that most quantitative assessments follow:
+
+**1. Asset Value (AV).** How much is the asset worth?
+**2. Annual Rate of Ocorrence (ARO).** How often that risk will occur per year?
+**3. Exposure Factor (EF).** Percentage of AV lost?
+**4. Single Loss Expectancy (SLE).** What does it cost of it happens once?; It is calculated by multiplying AV x EF
+**5. Annualized Loss Expectancy (ALE).** What it cost per year if we do nothing?
+
+> **NOTE:** Total Cost of Ownership (TCO) is the mitigation cost. upfront + ongoing cost
+
+Regarding **Qualitative Risk Assessment**:
+
+* Softer approach, does not use data qualification
+* Rating system is used instead
+* Requires judgements, best practices, intuition and experience
+* Methods, such as brainstorming, delphi technique, questionnaires, focus groups, surveys, checklists, interviews, 1:1 meetings, etc
+
+
+## **Risk Response**
+
+* **Reduce**
+* **Avoid**
+* **Transfer**
+* **Accept/Reject**
+
+## **Quantitative Risk Analysis**
+
+* Vulnerability + Threat = Risk
+* Impact x Likelihood = Risk
+* This involves assigning monetary values to risk
+
+## **Risk Management Options**
+
+* **Risk Acceptance.** Level of risk is known and accept
+* **Risk Avoidance.** Remove opportunity for risk to cause loss
+* **Risk Mitigation.** Utilize security controls to reduce risk acceptance levels
+* **Risk Transference.** Pay an external party to accept the finance impact of a given risk
+
+## **What is cyber hygiene?**
+
+Cyber hygiene includes practices and precautions to facilitate keeping sensitive data organized, safe, and secure from exfiltration and attack.
+
+But how do security teams work to mitigate risk for their employees and clientele? In fact, they regularly evaluate for cyber hygiene, perform vulnerability scans and assessments, and thereby generate risk assessments which facilitate better organizational decision making.
+
+The principal question here for this particular topic of Risk Cyber Analysis is:
+
+* **Can risk be eliminated?**
+
+Cyber risk can't fully eliminated, but it can significantly mitigated.
+
+Residual risk consists of the risk remaining after security control have been put in place as a means of risk mitigation.
+
+RMF, or Risk Management Framework is a voluntary guidance, based on existing standards, guidelines, and practices for organizations to better manage and reduce cybersecurity risk.
