@@ -100,3 +100,13 @@ Cyber risk can't fully eliminated, but it can significantly mitigated.
 Residual risk consists of the risk remaining after security control have been put in place as a means of risk mitigation.
 
 RMF, or Risk Management Framework is a voluntary guidance, based on existing standards, guidelines, and practices for organizations to better manage and reduce cybersecurity risk.
+
+# **Reflection**
+***
+## **What are your motivations for learning?**
+
+As a cyber security enthusiast, I am motivated to learn and acquire knowledge in this field to make a positive impact on society. Today's learning has reinforced my passion for this field, as I have gained a deeper understanding of the current threats and risks in the digital world, as well as the methods and techniques used to mitigate them.
+
+I am driven by the desire to protect people and systems from external threats and risks, and I believe that through continuous learning and improvement, I can contribute to achieving this goal. This motivates me to stay up-to-date with the latest trends and technologies in the field of cyber security, and to seek out opportunities for hands-on experience and practical application.
+
+Actually, my motivation for learning in the field of cyber security stems from a desire to make a meaningful contribution to society by protecting individuals and organizations from the harm caused by cyber attacks.
