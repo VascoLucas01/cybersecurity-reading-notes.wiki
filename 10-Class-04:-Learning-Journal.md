@@ -64,4 +64,4 @@ Thirdly, I think that helping others is also an important motivator for me. As a
 
 Finally, I think that making a difference is also likely a driving force behind my why. In today's world, cybersecurity threats are pervasive and constantly evolving. By learning more about this field and contributing to the development of new tools, techniques, and approaches, I can help make a difference by safeguarding individuals and organizations from cyberattacks.
 
-Overall, my why for learning is likely multifaceted and driven by a combination of career aspirations, personal fulfillment, a desire to help others, and a passion for making a difference in the field of cybersecurity. By identifying and contemplating my why, I can stay motivated and focused as I continue to learn and grow in this exciting field.
+To sum up, my why for learning is likely multifaceted and driven by a combination of career aspirations, personal fulfillment, a desire to help others, and a passion for making a difference in the field of cybersecurity. By identifying and contemplating my why, I can stay motivated and focused as I continue to learn and grow in this exciting field.
