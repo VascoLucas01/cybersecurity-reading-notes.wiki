@@ -1,4 +1,4 @@
-# **Partner Power Hour - The 7 C’s of Cybersecurity & Coding**
+# **[Partner Power Hour - The 7 C’s of Cybersecurity & Coding](https://www.youtube.com/watch?v=GqRDGi4ta5U&feature=youtu.be)**
 ***
 
 ## **Share one or two ways the speaker’s information will change your approach to your career transition.**
