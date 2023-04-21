@@ -21,6 +21,7 @@ In AWS there is some few concepts that we should know about:
 * An **Amazon Machine Image (AMI)** provides the information required to launch an instance.
 
 > **1. Similar to OVAs in VirtualBox**
+
 > **2. Customizable**
 
 * AWS Marketplace
@@ -39,6 +40,7 @@ These are AMIs that have already been configured to meet CIS standards.
 * **AWS Config** is a "service that enables you to assess, audit, and evaluate the configurations of your resources"
 
 > **1. Must be enable in order to run CIS benchmark assessments in Security Hub**
+
 > **2. Pricing based on changes recorded**
 
 ## **Encryption**
