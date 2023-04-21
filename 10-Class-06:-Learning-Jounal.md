@@ -20,8 +20,8 @@ In AWS there is some few concepts that we should know about:
 
 * An **Amazon Machine Image (AMI)** provides the information required to launch an instance.
 
-1. Similar to OVAs in VirtualBox
-2. Customizable
+> **1. Similar to OVAs in VirtualBox**
+> **2. Customizable**
 
 * AWS Marketplace
 * Community AMIs
@@ -38,8 +38,40 @@ These are AMIs that have already been configured to meet CIS standards.
 
 * **AWS Config** is a "service that enables you to assess, audit, and evaluate the configurations of your resources"
 
-1. Must be enable in order to run CIS benchmark assessments in Security Hub
-2. Pricing based on changes recorded
+> **1. Must be enable in order to run CIS benchmark assessments in Security Hub**
+> **2. Pricing based on changes recorded**
+
+## **Encryption**
+
+Encryption can be used to protect data in all three of its states:
+
+* **Data at rest.** This state means that the data is in some sort of persistent storage media, such as pen drives, databases, etc.
+* **Data in transit (or data in motion).** The state when data is transmitted over a network. Examples include website traffic, remote access traffic, data being synchronized between cloud repositories.
+* **Data in use (or data in processing).** The state when data is present in volatile memory, such as system RAM or CPU registers and cache.
+
+Encryption is the act of transforming plaintext into ciphertext, so it ensures confidentiality.
+
+Encryption uses a cipher, or mathematical algorithm, to transform readable plaintext into unreadable ciphertext. 
+
+### **Ciphertext**
+Ciphertext is the altered form of a plaintext message, so as to be unreadable for anyone except the intended recipients. 
+
+* Something that has been turned into a secret
+* Ensures data confidentiality
+
+### **Plaintext**
+
+Plaintext is human readable.
+
+### **Decryption**
+
+Decryption is the reverse process from encryption.
+
+* Converts a ciphertext message back into plaintext through
+* Uses a cryptographic algorithm and the appropriate key that was used to do the original encryption
+
+
+
 
 
 
