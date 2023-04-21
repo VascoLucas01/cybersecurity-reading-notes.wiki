@@ -71,8 +71,22 @@ Decryption is the reverse process from encryption.
 * Uses a cryptographic algorithm and the appropriate key that was used to do the original encryption
 
 
+### **Hashing**
 
+Hashing is a process that generates a unique hash value for a given data.
 
+* Can tarhet a file or a string, for example.
+* Equal inputs -> Equal outputs
+* Different inputs -> Different outputs
+* Different lengths of input -> Equal lenghts of outputs
+
+A hash value is a unique value that corresponds to the content of the file. Examples:
+
+* Message Digest 5 (MD5)
+* Secure Hashing Algorithm 1 (SHA-1)
+* SHA-2
+* NTLM
+* LANMAN
 
 
 # **Reflection**
