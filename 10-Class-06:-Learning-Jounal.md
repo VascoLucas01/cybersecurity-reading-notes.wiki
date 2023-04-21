@@ -31,6 +31,8 @@ Community AMIs are important because it is possible to get images with preconfig
 
 * **AMI hardening** involves configuring AMIs to prioritize security over mere convenience
 
+> **NOTE:** when it comes to securing a system, the focus should always be on making it as secure as possible, rather than on making it easy to use or convenient
+
 Before moving forward, let's answer the following question:
 
 ### **What are pre-hardened CIS AMIs?** 
