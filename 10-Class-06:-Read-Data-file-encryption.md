@@ -4,6 +4,10 @@
 # **[How To Apply CIA Triad To Your Enterprise File Transfer?](https://www.jscape.com/blog/implementing-the-cia-triad-when-transferring-files-through-the-internet)**
 ***
 
+By applying the CIA Triad to enterprise file transfer, organizations can ensure that their data is secure, protected, and accessible to authorized parties. This helps to build trust with customers, partners, and other stakeholders, and reduces the risk of data breaches and other security incidents. 
+
+To understand better its importance, let's dive deep into some important concepts.
+
 ## **CIA Triad**
 
 The CIA Triad consists of three main goals that every cybersecurity must follow and understand, namely: confidentiality, integrity, and availability. Indeed, it's been proven that, in order to establish a secure system, you need to take into account and achieve these three goals.
@@ -32,5 +36,9 @@ Like confidentiality, integrity can likewise be compromised during data transfer
 Availability of a service, server, database, etc can be compromised by power interruptions, network disruptions, server failures, missing files, DDoS attacks, and natural disasters.
 
 Availability issues can be a serious problem, especially if they involve business-critical data. More so if the data is part of a supply chain, where several organizations or business units can suffer.
+
+## **Technical Solutions For Achieving Confidentiality In Enterprise File Transfers**
+
+
 
 
