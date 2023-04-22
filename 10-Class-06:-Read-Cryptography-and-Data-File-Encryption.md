@@ -18,8 +18,8 @@ Historical methods of cryptography predate predate the modern computer age. Thes
 
 The two primary types of nonmathematical cryptography, or ciphering methods, are substitution and transposition.
 
-# **Substitution Ciphers**
-***
+## **Substitution Ciphers**
+
 
 A substitution cipher is a type of coding of ciphering system that changes one character or symbol into another. 
 
@@ -27,29 +27,28 @@ For more information, see the method used in one of the oldest known substitutio
 
 Additionally, ROT13, or "rotate 13", is another simple substsitution cipher. The ROT13 cipher works the same way as the Caesar cipher but rotates every letter 13 places in the alphabet.
 
-# **Polyalphabetic Substitution**
-***
+## **Polyalphabetic Substitution**
+
 
 One of the problems with substitution ciphers is that they did not change the underlying letter and word frequency of the text. One way to combat this was to have multiple substitution alphabets for the same message. Ciphers using this approach are known as polyalphabetic substitution ciphers. For example, you might shift the first letter by three to the right, the second letter by two to the right, and the third letter by one to the left; then repeat this formula with the next three letters.
 
 For more information, see a most famous example of a polyalphabetic substitution from historical times called [Vigenere cipher](https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher).
 
-# **Transposition Ciphers**
-***
+## **Transposition Ciphers**
+
 
 A transposition cipher involves transposing or scrambling the letters in a certain manner. Typically, a message is broken into block of equal size, and each block is then scrambled.
 
 [Columnar transposition](https://www.geeksforgeeks.org/columnar-transposition-cipher/) is a classic example of a transposition cipher.
 
-# **The Enigma Machine**
-***
+## **The Enigma Machine**
+
 
 No discussion of the history of cryptography would be complete without discussing the Enigma machine. The Enigma machine was created by the German government during World War II to provide secure communication between military and political units.
 
 The operator was responsible for configuring the machine to use the code of the day by setting the rotary dials at the top of the machine and configuring the wires on the front of the machine. The ineer workings of the machine implemented a polyalphabetic substitution, changing the substitution for each character of the message.
 
-# **Steganography**
-***
+## **Steganography**
 
 Steganography is the art of using cryptography techniques to embed secret messages within another file. Steganographic algorithms works by making alterations to the least significant bits of the many bits that make up image files. This technique allows communicating parties to hide messages in plain sight.
 
@@ -98,6 +97,7 @@ Authentication verifies the claimed identity of system users and is major functi
 Nonrepudiation provides assurance to the recipient that the message was originated by the sender and not someone masquerading as the sender. Secret key, or symmetric key, cryptosystems do not provide this guarantee of nonrepudiation.
 
 # **Cryptographic Concepts**
+***
 
 Before a message is put into a coded form, it is known as a plaintext message and is represented by the letter P when encryption functions are described. The sender of a message uses cryptographic algorithm to encrypt the plaintext message and produce a ciphertext message, represented by C. The recipient then uses a predetermined algorithm to decrypt the ciphertext message and retrieve the plaintext version.
 
@@ -111,8 +111,7 @@ Different types of algorithms require different types of keys. In private key (o
 
 The art of creating and implementing secret codes and ciphers is known as cryptography. This practice is paralleled by the art of cryptanalysis - the study of methods to defeat codes and ciphers. Together, cryptography and cyptanalysis are commonly referred to as cryptology. Specific implementations of a code or cipher in hardware and software are known as cryptosystems.
 
-# **Ciphers**
-***
+## **Ciphers**
 
 Ciphers are the algorithms used to perform encryption and decryption operations. Cipher suites are the sets of ciphers and key lengths supported by a system. Modern ciphers fit into two major categories, describing their method of operation:
 
@@ -129,8 +128,7 @@ Modern cryptosystems use computationally complex algorithms and long cryptograph
 * Asymmetric key encryption algorithms
 * Hashing algorithms
 
-# **Cryptographic Secrecy**
-***
+## **Cryptographic Secrecy**
 
 In the early days of cryptography, one of the predominant principles was "security through obscurity". Some cryptographers though the best way to keep an encryption algorithm secure was to hide the details of the algorithm from outsiders. Old cryptosystems required communicating parties to keep the algorithm used to encrypt and decrypt messages secret from third parties. Any disclosure of the algorithm could lead to compromise of the entire system by an adversary.
 
