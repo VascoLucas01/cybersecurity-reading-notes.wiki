@@ -363,8 +363,164 @@ The Hashed Message Authentication Code (HMAC) algorithm implements a partial dig
 
 HMAC can be combined with any standard message digest generation algorithm, such as SHA-3, by using a shared secret key.
 
+Because HMAC relies on a shared secret key, it does not provide any nonrepudiation functionality.
+
 > **Which Key Should I Use?**
 
 > * If you want to encrypt a message, use the recipient's public key
 
-> * 
+> * If you want to decrypt a message sent to you, use your private key
+
+> * If you want to digitally sign a message you are sending to someone else, use your private key
+
+> * If you want to verify the signature on a message sent by someone else, use the sender's public key
+
+## **Digital Signature Standard**
+
+The National Institute of Standards and Technology specifies the digital signature algorithms acceptable for the federal governmnent use in Federal Informaiton Processing Standard (FIPS) 186-4, also known as the Digital Signature Standard (DSS). This document specifies that all federally approved digital signature algorithms must use the SHA-3 hashing functions.
+
+DSS also specifies the encryption algorithms that can be used to support a digital signature infrastructure. There are three currently approved standard encryption algorithms:
+
+* The Digital Signature Algorithm (DSA) as specified in FIPS 186-4
+* The Rivest, Shamir, Adleman (RSA) algorithm as specified in ANSI X9.31
+* The Elliptic Curve DSA (ECDSA) as specified in ANSI X9.62
+
+# **Public Key Infrastruture*
+***
+
+The major strength of public key encryption is its ability to facilitate communication between parties previously unknown to each other. This is made possible by the public key infrastructure (PKI) hierarchy of trust relationships. These trusts permit combining asymmetric cryptography with symmetric cryptography along with hashing and digital certificates, giving us a hybrid cryptography.
+
+## **Certificates**
+
+Digital certificates provide communicating parties with asssurance that the people they are communicating with truly are who they claim to be. Digital certificates are essentially endorsed copies of an individual's public key. When users verify that certificate was signed by a trusted certificate authority (CA), they know that the public key is legitimate.
+
+Certificates may be issued for a variety of purposes. These include providing assurance for the public keys of:
+
+* Computers/machines
+* Individual users
+* Email addresses
+* Developers
+
+## **Certificate Authorities**
+
+Certificate authorities (CAs) are the glue that binds the public key infrastructure together. These neutral organizations offer notarization services for digital certificates. To obtain a digital certificate from a reputable CA, you must prove your identity to the satisfaction of the CA.
+
+Registration authorities (RAs) assist CAs with the burden of verifying users' identities prior to issuing digital certificates. They do not directly issue certificates themselves, but they play an important role in the certification process, allowing CAs to remotely validate user identities.
+
+Certificate authorities must carefully protect their own private keys to preserve their trust relationships. To do this, they often use an offline CAS to protect their root certificate, the top-level certificate for their entire PKI. This offline CA is disconnected from networks and powered down until it is needed. The offline CA uses the root certificate to create subordinate intermediate CAs that serve as the online CAs used to issue certificates on a online basis.
+
+In the CA trust model, the use of a series of intermediate CAs is known as certificate chaining. To validate a certificate, the browser verifies the identity of the intermediate CA(s) first and then traces the path back to a known root CA, verifying the identity of each link in the chain of trust.
+
+Certificate authorities do not need to be third-party service providers. Many organizations operate internal CAs that provide self-signed certificates for use inside an organziation.
+
+## **Certificate Generation and Destruction**
+
+The technical concepts behind the public key infrastructure are relatively simple. In the following points, I'll cover the processes used by certificate authorities to create, validate, and revoke client certificates.
+
+### **Enrollment**
+
+When you want to obtain a digital certificate, you must first prove your identity to the CA in some manner; this process is called enrollment. As mentioned above in the previous point, this sometimes involves physically appearing before an agent of the certification authority with the appropriate identifications documents. Some certificate authorities provide other means of verification, including the use of credit report data and identity verification by trusted community leaders.
+
+Once you've satisfied the certificate authority regarding your identity, you provide them with your public key in the form of a Certificate Signing Request (CSR). The CA next creates an X.509 digital certificate containing your identifying information and a copy of your public key. The CA then digitally signs the certificate using the CA's private key and provides you with a copy of your signed digital certificate. You may then safely distribute this certificate to anyone with whom you want to communicate securely.
+
+Certificate authorities issue different types of certificates depending upon the level of identity verification that they perform. The simplest, and most common, certificates are Domain Validation (DV) certificates, where teh CA simply verifies that the certificate subject has control of the domain name. Extended Validation (EV) certificates provide a higher level of assurance and the CA takes steps to verify that the certificate owner is a legitimate business before issuing the certificate.
+
+### **Verification**
+
+When you receive a digital certificate from someone with whom you want to communicate, you verify the certificate by checking the CA's digital signature using the CA's public key. Next, you must check and ensure that the certificate was not revoked using certificate revocation list (CRL) or the Online Certificate Status Protocol (OCSP). At this point, you may assume that the public key listed in the certificate is authentic, provided that it satisfies the following requirements:
+
+* The digital signature of the CA is authentic
+* You trust the CA
+* The certificate is not listed on a CRL
+* The certificate actually contains the data you are trusting
+
+The last point is a subtle but extremely important item. Before you trust an identifying piece of information about someone, be sure that it is actually contained within the certificate.
+
+Certificate pinning approaches instruct browsers to attach a certificate to a subject for an extended period of time. When sites use certificate pinning, the browser associates that site with their public key. This allows users or administrators to notice and intervene if a certificate unexpectedly changes.
+
+### **Revocation**
+
+Occasionally, a certificate authority needs to revoke a certificate. This might occur for one of the following reasons:
+
+* The certificate was compromised
+* The certificate was erroneously issued
+* The details of the certificate changed
+* The security association changed
+
+> The revocation request grace period is the maximum response time within which the CA will perform any requested revocation. This is defined in the certificate practice statement (CPS). The CPS states the practices a CA employs when issuing or managing certificates.
+
+You can use three techniques to verify the authenticity of certificates and identify revoked certificates:
+
+* **Certificate Revocation Lists.** Certificate revocation lists (CRLs) are maintained by the various certificate authorities and contain the serial numbers of certificates that have been revoked along with the date and time the revocation went into effect.
+* **Online Certificate Status Protocol (OCSP).** This protocol eliminates the latency inherent in the use of certificate revocation lists by providing a means for real-time certificate verification.
+* **Certificate Stapling.** The primary issue with OCSP is that it places a significant burden on the OCSP servers operated by certificate authorities. It is an extension to the Online Certificate Status Protocol that relieves some of the burden placed upon certificate authorities by the original protocol. It is common to have stapled certificates with a validity period of 24 hours. That reduces the burden on a OCSP server from handling one request per user over the course of the day, which could be millions of requests, to handling one request per certificate per day.
+
+## **Certificate Formats**
+
+![imagem](https://user-images.githubusercontent.com/110473841/233810452-cd327509-ff2c-41fb-96c6-80ffc4d3f6f3.png)
+
+
+# **Asymmetric Key Management**
+
+When working with the public key infrastructure, it's important that you comply with several best practice requirements to maintain the security of your communications.
+
+First, choose your encryption system wisely. As you learned earlier, "security through obscurity" is not an appropriate approach. Choose an encryption system with an algorithm in the public domain that has thorughly vetted by industry experts.
+
+You must also select your keys in an appropriate manner. Use a key length that balances your security requirements with performance considerations. Also, ensure that your key is truly random, or, in cryptographic terms, that it has sufficient entropy. You shloud also understand the limitations of your cryptographic algorithm and avoid the use of any known weak keys.
+
+When using public key encryption, keep your private key secret!
+
+Retire keys when they've served a useful life. Many organizations have mandatory key rotation requirements to protect against undetected key compromise.
+
+Back up your key! If you loose the file containing your private key because of data corruption, disaster, or other circumstances, you'll certainly want to have a backup available. You may want to either create your own backup or use a jey escrow service that maintains the backup for you. In either case, ensure that the backup is handled in a secure manner.
+
+Hardware security modules (HSMs) also provide an effective way to manage encryption keys. These hardware devices store and manage encryption keys in a secure manner that prevents humans from ever needing to work directly with the keys. HSMs range in scope and complexity from very simple devices, such as YubiKey, that store encrypted keys on a USB drive for personal use, to more complex enterprise products that reside in a data center.
+
+# **Cryptographic Attacks**
+***
+
+If time has taught us anything, it is that people frequently do things that other people thought were impossible. Every time a new code or process is invented that is thought to be unbreakable, someone comes up with a metohd of breaking it.
+
+Let's look at some common code-breaking techniques.
+
+## **Brute Force**
+
+This method simply involves trying every single possible key. It is guaranteed to work, but it is likely to take so long that it is simply not usable.
+
+## **Frequency Analysis**
+
+Frequency analysis involves looking at the blocks of an encrypted message to determine if any common pattherns exists.
+
+## **Known Plain Text**
+
+This attack relies on the attacker having pairs of known plaintext along with the corresponding ciphertext.
+
+## **Chosen Plain Text**
+
+In this attack, the attacker obtains the ciphertexts corresponding to a set of plaintexts of their own choosing. This allows the attacker attempt to derive the key used and thus decrypt other messages encrypted with that key.
+
+## **Related Key Attack**
+
+This is like a chosen plaintext attack, except the attacker can obtain cupertexts encrypted under two different keys.
+
+## **Birthday Attack**
+
+This is an attack on cryptographic hashes, based on something called the birthday theorem.
+
+## **Downgrade Attack**
+
+A downgrade attack is sometimes used against secure communications such as TLS in an attempt to get the user or system to inadvertently shift to less secure cryptographic modes. The idea is to trick the user into shifting to a less secure version of the protocol, one that might be easier to break.
+
+## **Rainbow Tables, Hashing, and Salting**
+
+Rainbow table attacks attempt to reverse hashed password value by precomputing the hashes of common passwords. The attacker takes a list of common passwords and runs them through the hash function to generate the rainbow table. They then search trough lists of hashed values, looking for matches to the rainbow table. The most common approch to preventing these attacks is salting, which adds a randomly generated value to each password prior hashing.
+
+Key stretching is used to create encryption keys from passwords in a stronger manner. Key stretching algorithms, such as the Password Based Key Derivation Function v2 (PBKDF2), use thousands of iterations of salting and hashing to generate encryption keys that are resilient against attacks.
+
+## **Exploiting Weak Keys**
+
+There are also scenarios in which someone is using a good cryptographic algorithm (like AES) but it has implemented in a weak manner - for example, using weak generation. A classic example is the Wireless Equivalent Privacy (WEP) protocol. 
+
+## **Exploiting Human Error**
+
+Human error is one of the major causes of encryption vulnerabilites. If an email is sent using an encryption scheme, someone else may send it in the clear. If a cryptanalyst gets ahold of both messages, the process of decoding future messages will be considerably simplifies.
