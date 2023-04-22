@@ -18,7 +18,7 @@ Historical methods of cryptography predate predate the modern computer age. Thes
 
 The two primary types of nonmathematical cryptography, or ciphering methods, are substitution and transposition.
 
-# **Substituion Ciphers**
+# **Substitution Ciphers**
 ***
 
 A substitution cipher is a type of coding of ciphering system that changes one character or symbol into another. 
