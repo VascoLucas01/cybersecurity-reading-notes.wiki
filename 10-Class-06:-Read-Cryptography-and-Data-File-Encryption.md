@@ -3,7 +3,7 @@
 
 Cryptography is the practice of encoding information in a manner that it cannot be decoded without access to the required decryption key. Cryptography consists of two main operations:
 
-* **Encryption.** Transforms plain-text information into ciphertext using an encryption key
+* **Encryption.** Transforms plaintext information into ciphertext using an encryption key
 * **Decryption.** Transforms ciphertext back into plaintext using a decryption key
 
 Cryptography has several important goals. First among these is the goal of confidentiality, which corresponds to one of the three legs of the CIA triad. Organizations use encryption to protect sensitive information from prying eyes. The second goal, integrity, also corresponds to one of the three elements of the CIA triad. Organizations use cryptography to ensure that data is not maliciously or unintentionally altered. When we get to the third goal, authentication, the goals of cryptography begin to differ from the CIA triad. Although authentication begins with the letter A, remember that the A in the CIA triad is "availability". Authentication referes to uses of encryption to validate the identity of individuals. The fourth goal, nonrepudiation, ensures that individuals can prove to a third party that a message came from its purported sender.
@@ -107,6 +107,70 @@ All cryptographic algorithms rely on keys to maintain their security. Every algo
 
 > The Kerchoff principle is that a cryptographic system should be secure even if everything about the system, except the key, is public knowledge. Kerchoff's adherents retort that the opposite approach includes the dubious practice of "security through obscurity" and believe that publci exposure produces more activity and exposes more weaknesses more readily, leading to the abandonment of insufficiently strong algorithms and quicker adoption of suitable ones.
 
+Different types of algorithms require different types of keys. In private key (or secret key) cryptosystems, all participants use a single shared key. In public key cryptosystems, each participant has their own pair of keys. Cryptographic keys are sometimes referred to as cryptovariables.
+
+The art of creating and implementing secret codes and ciphers is known as cryptography. This practice is paralleled by the art of cryptanalysis - the study of methods to defeat codes and ciphers. Together, cryptography and cyptanalysis are commonly referred to as cryptology. Specific implementations of a code or cipher in hardware and software are known as cryptosystems.
+
+# **Ciphers**
+***
+
+Ciphers are the algorithms used to perform encryption and decryption operations. Cipher suites are the sets of ciphers and key lengths supported by a system. Modern ciphers fit into two major categories, describing their method of operation:
+
+* **Block ciphers** operate on "chunks", or blocks, of a message and apply the encryption algorithm to an entire message block at the same time.
+* **Stream ciphers** operate on one character or bit of a message at a time.The Caesar cipher is an example of a stream cipher.
+
+# **Modern Cryptography**
+***
+
+Modern cryptosystems use computationally complex algorithms and long cryptographic keys to meet the cryptographic goals of confidentiality, integrity, authentication, and nonrepudation. The following sections cover the roles of cryptographic keys play in the world of data security and examine three types of algorithms commonly used today:
+
+* Symmetric key
+* Encryption algorithms
+* Asymmetric key encryption algorithms
+* Hashing algorithms
+
+# **Cryptographic Secrecy**
+***
+
+In the early days of cryptography, one of the predominant principles was "security through obscurity". Some cryptographers though the best way to keep an encryption algorithm secure was to hide the details of the algorithm from outsiders. Old cryptosystems required communicating parties to keep the algorithm used to encrypt and decrypt messages secret from third parties. Any disclosure of the algorithm could lead to compromise of the entire system by an adversary.
+
+Modern cryptosystems do not rely on the secrecy of their algorithms. In fact, the algorithms for most cryptographic systems are widely available for public review in the accompanying literature and on the Internet. Opening algorithms to public scrutiny actually improves their security. Widespread analysis of algorithms by the computer security community allows practitioners to discover and correct potential security vulnerabilities and ensure that the algorithms they use to protect their communications are secure as possible.
+
+The lenght of a cryptographic key is an extremely important factor in determining the strength of the cryptosystem and the likelihood that the encryption will not be compromised through cryptanalytic techniques.
+
+## **Symmetric Key Algorithms**
+
+Symmetric key algorithms rely on a "shared key" encryption key that is distributed to all members who participate in the communications. This key is used by all parties to both encrypt and decrypt messages, so the sender and the receiver both possess a copy of the shared key.
+
+Symmetric key cryptography has several weaknesses:
+
+* Key distribution is a major problem
+* Symmetric key cryptography does not implement nonrepudiation
+* The algorithm is no scalable
+* Keys must be regenerated often
+
+![imagem](https://user-images.githubusercontent.com/110473841/233788780-1db5b2ec-5de7-466a-9d74-a3f3d1215958.png)
 
 
- 
+## **Asymmetric Key Algorithms**
+
+Asymmetric key algorithms, also known as public key algorithms, provide a solution to the weaknesses of symmetric key encryption. In these systems, each user has two keys: a public key, which is shared with all users, and a private key, which is kept secret and known only to the owner of the keypair.
+
+Asymmetric key algorithms also provide support for digital signature technology.
+
+The following is a list of the major strenghts of asymmetric key cryptography:
+
+* The addition of new users requires the generation of only one public-private key pair
+* Users can be removed far more easily from asymmetric systems
+* Key regeneration is required only when when a user's private key is compromised
+* Asymmetric key encryption can provide integrity, authentication, and nonrepudiation
+* Key distribution is a simple process
+* No preexisting communication link needs to exist
+
+The major weakness of public key cryptography is its slow speed of operation.
+
+![imagem](https://user-images.githubusercontent.com/110473841/233788789-6bfead1c-241a-463e-858b-4aa15eeef645.png)
+
+## **Hashing Algorithms**
+
+In the previous point, you learned that public key cryptosystems can provide digital signature capability when used in conjunction with a message digest. Message digests are summaries of a message's content produced by a hashing algorithm. It is extremely difficult, if not impossible, to derive a message from an ideal hash function, and it is very unlikely that two messages will produce the same hash value. Cases where a hash function produces the same value for two different methods are known as collisions, and the existence of collisions  typically leads to the deprecation of a hashing algorithm.
