@@ -1,7 +1,7 @@
 # **Introduction**
 ***
 
-[Date: 2023/04/21]
+[Date: 2023/04/21 && 2023/04/24]
 
 In this Class 06: Learning Journal, I am going to talk about the main ideas/concepts covered in the security control and data file encryption lecture.
 
@@ -92,6 +92,103 @@ A hash value is a unique value that corresponds to the content of the file. Exam
 * NTLM
 * LANMAN
 
+## **Data Transmission Security**
+
+Nowadays, it is important to know how to secure our data. Let's see some content about data in motion.
+
+### **Data in Motion**
+
+* **Data Confidentiality.** Examples: Personal Identifiable Information (PII), customer lists, key employee salaries, marketing strategies, source codes, etc
+* **Data Integrity.** Data remains unchanged, or if changed, you can be made aware
+* **Data source authenticity.** The data actually came from who it claimed to 
+
+Data confidentiality is achieved with encryption; Data integrity is achieved with hashing, digital signatures; Data source authenticity is achieved with certificates.
+
+### **MitM Attack**
+
+* **What is a man-in-the-middle (MitM) attack?**
+
+A MitM or on-path attack is where the threat actor gains a position between two hosts, and transparently captures, monitors, and relays all communication between the hosts.
+
+* **How is a Man-in-the-Middle attack performed?**
+
+Sniffing (Traffic Mirroring); Packet Traffic (Wireshark, tcpdump); Packet Alteration; MAC cloning.
+
+* **Examples:**
+
+Wi-Fi eavesdropping; Evil Twin; Email hojacking; IP spoofing
+
+## **Data Transmission Protocols**
+
+Data transmission security are security controls in order to mitigate or avoid security vulnerabilities.
+
+### **Transport Layer Security (TLS)**
+
+* Typically used with the HTTP application (reffered to as HTTPS or HTTP Secure).
+* Can also be used to secure other application protocols and as a virtual private networking (VPN) solution
+* Versions 1.3, 1.2, 1.1, 1.0
+
+### **Downgrade attack**
+
+* Man-in-the-middle tries to force the use of a weak cipher suite and SSL/TLS version
+* TLS 1.3 is imprevious to downgrade attack
+
+### **FTP vs SFTP**
+
+* **File Transfer Protocol (FTP)** facilitates the transfer of files between hosts.
+
+> Uses TCP/IP.
+
+> Username/password authentication. Credentials sent in cleartext.
+
+> Connection established on TCP port 21
+
+* **Secure File Transfer Protocol (SFTP)** facilitates the secure transfer of files between hosts.
+
+> Uses SSH.
+
+> Username/password authentication. Credentials encrypted.
+
+> Connection established on TCP port 22.
+
+### **FTPS**
+
+* Alternatively FTP can use TLS/SSL instead of SSH.
+
+**Explicit TLS (FPTES)** uses the AUTH TLS command to upgrade an unsecure connection established over port 21 to a secure one. This protects authentication credentials. The data connection for the actual file transfers can also be encrypted (using the PROT command).
+
+**Implicit TLS (FTPS)** negotiates an SSL/TLS tunnel before the exchange of any FTP commands. This mode uses the secure port 990 for the control connection.
+
+### **SCP**
+
+* **Secure Copy Protocol (SCP)** is a network protocol which supports file transfers between hosts on a network using SSH for data transfer.
+
+Uses the same mechanisms as SSH for authentication.
+
+Ensures the authenticity and confidentiality of the data in transit.
+
+### **Secure Email Protocols**
+
+* Email
+
+Secure SMPT (SMTPS) -> Uses implicit TLS
+
+Secure POP (POP3S) -> Secured version of POP; Uses TCP port 995
+
+Secure IMAP (IMAPS) -> IMAP4 supports permanent connections to server; Multiple concurrent connections
+
 
 # **Reflection**
 ***
+
+## **Adults are motivated by internal forces rather than by external expectations, and your learning journal provides an outlet for considering and noting those internal forces. Which of your internal forces for learning can you concretely identify?**
+
+As an adult with a busy schedule, finding time for learning can be challenging. However, many adults are motivated to continue their learning journey by intrinsic motivators, such as personal interests, passion, and a desire for self-improvement.
+
+For example, as a cybersecurity enthusiast and electronics, telecommunications, and computer engineer, I am likely driven by a strong personal interest in these fields, and a desire to deepen my knowledge and expertise. Additionally, participating in a cybersecurity bootcamp shows that I am passionate about this subject and want to pursue a career in this field.
+
+Other intrinsic motivators for adult learning may include a desire for personal growth, a sense of accomplishment, and a need for intellectual stimulation. These forces can push adults to carve out time for learning, despite their busy schedules.
+
+In my own learning journey, I am able to concretely identify some of these internal motivators. For example, I am driven by a desire to develop specific skills or knowledge that will help my in my future career. 
+
+By understanding my internal motivators, I can better prioritize my time and make room for learning, even in the midst of a busy schedule. My learning journal can serve as a helpful tool for reflecting on my motivations and tracking my progress as I continue on my learning journey.
