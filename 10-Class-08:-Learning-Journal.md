@@ -1,8 +1,14 @@
 # **Introduction**
 ***
 
+[Date: 2023/04/28]
+
+In this Class 08: Learning Journal, I am going to talk about the main ideas/concepts covered in the data loss prevention and data classification lecture.
+
 # **Today I Learned**
 ***
+
+It was a continuation of the previous lecture.
 
 ## **Rootkits**
 
@@ -30,3 +36,85 @@ Once a rootkit is discovered, removal can be challenging. Although some antimalw
 * Unified extensible firmware interface (UEFI)
 * Secure boot that validate digital signatures before running boot loader or OS kernel
 * Measured boot use TPM to measure hashes of boot files at each stage
+* Attestation report boot metrics and signatures to remote server
+
+## **USB and Flash Drive Security**
+
+* BadUSB
+
+Exposes potential of malicious firmware; Malicious USB cable; Malicious flash drive
+
+* Sheep dip
+
+Sandbox system for testing new/suspect devices; Isolated from production network/data
+
+## **Third-party Risk Management**
+
+Supply chain and vendors:
+
+* End-to-end process of supplying, manufacturing, distributing, and finally releasing goods and services to a customer
+* Could malicious actors within supply chain introduce backdoor access via hardware/firmware components?
+* Most companies must depend on governments/security services to ensure trustworthiness of market suppliers
+* Consider implications of using second-hand equipment
+
+## **Organizational Security Agreements**
+
+* Memorandum of understanding (MOU) -> Intent to work together
+* Business partnership agreement (BPA) -> Establish a formal partner relationship
+* Non-disclosure agreement (NDA) -> Govern use and storage of shared confidential and private information
+* Service level agreement (SLA) -> Establish metrics for service delivery and performance
+* Measurement systems analysis (MSA) -> Evaluate data collection and statistical methods used for quality management
+
+## **End of Life Systems and Lack of Vendor Support**
+
+* Support lifecycles
+* End of Life (EOL)
+* End of Service Life (EOSL)
+* Lack of vendor support
+
+## **Data Classification**
+
+* Public (unclassified): No confidentiality, but integrity and availability are important
+* Confidential (secret): Subject to administrative and/or technical access controls
+* Critical (top-secret)
+* Proprietary: Owned information of commercial value
+* Private/personal data: Data that can identify an individual
+* Sensitive: Special categories of persronal data, such as beliefs, ethnic origin, or sexual orientation
+
+### **Data Types**
+
+* Personally identifiable information (PII)
+* Customer data
+* Health information
+* Financial information
+* Government data
+
+### **Privacy Notices and Data Retention**
+
+* Legislation and regulations: GDPR and rights of data subjects
+* Privacy notices: Purpose of collecting personal information; consent to declared uses and storage
+* Impact assessments: Assess and mitigate risks from collecting personal data
+* Data retention: Keeping data securely to comply with policy/regulation/legislation; audit requirements versus privacy requirements
+
+### **Security**
+
+Confidentiality, integrity, and availability (CIA) attributes
+
+### **Privacy**
+
+Personal data about data subjects; Compliance with regulations; Rights of data subjects
+
+### **Information life cycle management**
+
+Creation/collection (classification); Distribution/use; Retention; Disposal
+
+## **Data Roles and Responsibilities**
+
+Oversight and management of a range of information assets within the organization.
+
+* Data owner
+* Data steward
+* Data custodian
+* Data privacy officer (DPO)
+* Organizational roles in privacy legislation
+
