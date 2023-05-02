@@ -118,3 +118,63 @@ Oversight and management of a range of information assets within the organizatio
 * Data privacy officer (DPO)
 * Organizational roles in privacy legislation
 
+## **Data Loss Prevention (DLP)**
+
+### **Why DLP?**
+
+Key drivers of DLP adoption:
+
+* Growth of CISO role
+* Compliance
+* Complexity of technologies/mobile devices
+* Data breaches
+* Stolen data sold on dark web
+
+### **Data Exfiltration**
+
+Data exfiltration methods:
+
+* Removable media
+* Transferring over the network
+* Communicating data over the network
+* Taking a picture or video of text data 
+
+Ordinary countermeasures:
+
+* Ensure that all sensitive data is encrypted at rest
+* Create and maintain offsite backups of data
+* Ensure that systems storing or transmitting sensitive data are implementing access controls 
+* Restrict the types of network channels that attackers can use
+* Train users about document confidentiality and the use of encryption to store and transmit data securely
+
+DLP products scan files for matched strings and prevent unauthorized copying or transfer:
+
+* Policy server
+* Endpoint agents
+* Network agents
+
+Cloud-based DLP
+
+Remediation:
+
+* Alert only
+* Block
+* Quarantine
+* Tombstone
+
+### **Detection Scenarios**
+
+* True positive occurs when an actual threat is detected
+* False positive occurs when a non-real threat is detected
+* True negative occurs when no threat was present, and no threat was detected
+* False negative occurs when an actual threat was present, but no threat was detected (most dangerous scenario)
+
+![imagem](https://user-images.githubusercontent.com/110473841/235781227-bb166bca-79ca-444c-8489-e2afc844ded0.png)
+
+### **DLP Concepts**
+
+* Detection: Positive match - Data scanned meets policy
+* Data Type: What data classification is associated (and therefore, compliance)
+* Pattern: Text patterns the DLP system is looking for
+* Policy
+* Confidence level: How confident is the pattern detection is a true positive
