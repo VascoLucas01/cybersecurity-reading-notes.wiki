@@ -72,6 +72,43 @@ In public key cryptosystems, a message encrypted by the public key is later decr
 
 ## **Public Key Cryptography Algorithms**
 
+RSA algorithm (Rivest, Shamir, Adleman)
+
+* Basis of many public key cryptography schemes
+* Trapdoor function
+* Easy to calculate with the public key, but difficult to reverse without the private key
+
+Elliptic curve cryptography (ECC)
+
+* Concerns about RSA being vulnerable to cryptoanalysis
+* Another type of trapdoor function
+* Can use smaller keys to obtain same security
+
+## **Public Key Infrastructure**
+
+Public Key Infrastructure (PKI) is a technology for authenticating users and devices in the digital world.
+
+* One or more trusted parties digitally sign documents certifying that a particular cryptographic key belongs to a particular user or device
+* Key used as an identity for the user in digital networks
+
+Advantage of PKI:
+
+* Scalable data and identity security
+* Credibility of keys validated by a third-party
+
+Basic functions of PKI:
+
+* Establish the identity of endpoints on a network
+* Encrypt the flow of data via the network's communication channels
+
+## **What is PKI used for?**
+
+* Secure Browsing (via SSL/TLS)
+* Securing Email (signing and encrypting messages)
+* Secure Code-Signing
+* Network Security
+* File Security (via Encrypted File Systems)
+
 
 # **Reflection**
 ***
