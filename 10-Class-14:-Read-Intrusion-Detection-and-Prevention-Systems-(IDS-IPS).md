@@ -18,7 +18,7 @@ IPS functions similarly to IDS as it monitors, logs, and reports activities. How
 
 NIDS monitors network traffic in real-time by analyzing packet headers, while HIDS monitors the system's audit logs and events, comparing new entries to attack signatures. NIDS does not require software loaded on the hosts in the network, making it easier and cheaper to implement than HIDS. NIDS can detect incidents in real-time, leaving evidence that an attacker may otherwise try to erase. On the other hand, HIDS is capable of identifying some attacks that NIDS may miss, such as unauthorized changes to the system files. However, it is resource-intensive and requires additional hardware. An NIDS can produce more false positives than HIDS because it operates in real-time. Hybrid NIDS and HIDS solutions are also available that combine aspects of both systems and can be useful in different scenarios.
 
-# **Pros of Network Intrusion Detection Systems:*
+# **Pros of Network Intrusion Detection Systems:**
 ***
 
 * They Can Be Tuned to Specific Content in Network Packets
@@ -27,7 +27,7 @@ NIDS monitors network traffic in real-time by analyzing packet headers, while HI
 * They Make It Easier to Keep Up With Regulation
 * They Can Boost Efficiency
 
-# **Cons of Network Intrusion Detection Systems:*
+# **Cons of Network Intrusion Detection Systems:**
 ***
 
 * They Will Not Prevent Incidents By Themselves
