@@ -109,6 +109,46 @@ Basic functions of PKI:
 * Network Security
 * File Security (via Encrypted File Systems)
 
+## **How is PKI used?**
+
+HTTPS:
+
+* Defends against MitM and session hijacking
+* Preferred over HTTP (cleartext)
+* Why no HTTPS
+
+Authenticating users and computers with SSH.
+
+Email signing and encryption using Pretty Good Privacy (PGP).
+
+## **Pretty Good Privacy (PGP)**
+
+Email signing and ecryption using Pretty Good Privacy (PGP).
+
+OpenPGP is the most current version.
+
+Original PGP developed in the 90s:
+
+* Backwards compatibility means possibility of downgrade attack
+* Original PGP considered an insecure encryption method
+
+## **GPG4Win**
+
+Gpg4win (GNU Guard for Windows) is encryption software for files and emails.
+
+* Securely transport emails and files with the help of encryption and digital signatures
+* Includes Kleopatra, a certificate manager
+* GnuPG is the backend that performs encryption processes
+
 
 # **Reflection**
 ***
+
+## **Consider the “learning pyramid as shown in the image below. Do you find that matches the way that you learn, or would you weight the activities differently? If so, how?**
+
+![imagem](https://user-images.githubusercontent.com/110473841/236832578-1120c44f-1f01-4dd7-8c6e-7987f40a029e.png)
+
+
+Being a cybersecurity enthusiast and electronics, telecommunications, and computer engineer, I might be more inclined towards hands-on learning and problem-solving, practice by doing and demonstration would likely be more effective than lectures and reading. Discussion groups and teaching others might also be useful for reinforcing and deepening their understanding of the material.
+
+So, in my case, the weight of the activities might be different from the figure above. However, it is important to keep in mind that it's also essential to use a variety of learning activities to ensure comprehensive learning and retention of information.
