@@ -75,6 +75,8 @@ Log aggregation:
 * Examples: Splunk; Elastic/ELK Stack (open source)
 * Performs: Event and log collection; Layered centric views or heterogeneous; Normalization; Correlation; Adaptability (scalable); Reporting and alerting
 
+## **SIEM Fundamentals**
+
 
 
 
