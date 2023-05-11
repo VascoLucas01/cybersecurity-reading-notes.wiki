@@ -77,6 +77,56 @@ Log aggregation:
 
 ## **SIEM Fundamentals**
 
+### **Splunk Concepts**
+
+"Splunk Enterprise is a (SIEM) software product that enables you to search, analyze, and visualize the data gathered from the components of your IT infrastructure or business."
+
+"Search Processing Language (SPL) is [the query language] designed by Splunk for use with Splunk software
+
+SPL encompassess all the search commands and their functions, arguments, and clauses
+
+* Syntax originally based on the Unix pipeline and SQL
+* SPL scope: data searching; filtering; modification; manipulation; insertion; deletion"
+
+Stages of the SIEM data pipeline in Splunk:
+
+* Stage 1: Data input -> Data accessed from the source and turned into 64k blocks
+* Stage 2: Data storage -> In the parsing place, the Splunk software examines, analyzes, and transforms the data; In the idexing phase, the Splunk software write parsed events to the idex queue. The main benefit of using this is to make sure the data is easily available for anyone at the time of the search; Individual indexes are created as objects in Splunk, and you define what scope of data gets monitored and goes into each index.
+* Stage 3: Data searching -> How data is accessed, used, and viewed is controlled
+
+### **Splunk Architecture**
+
+An index is a repository for data. Indexes reside in flat files on the indexer, which transforms raw data into searchable events.
+
+"In a distributed search environment, a [search head is a] Splunk Enterprise instance that handles search management functions, directing search requests to a set of search peers and then merging the results back to the user." 
+
+"Forwarders provide reliable, secure data collection from various sources and deliver the data to Splunk Enterprise or Splunk Cloud for indexing and analysis.
+
+Universal forwarders:
+
+* Forward data from remote systems securely in real time
+* Have minimal resource overhead and impact on endpoint performance
+* Support thousands of machine data formats"
+
+
+What data sources does Splunk support?
+
+* Many! Includes old-fashioned syslog
+
+What data sources will Splunk typically be setup with?
+
+* Enterprise with multiple Windows Servers will forward their logs to Splunk
+
+What ingestion techniques does Splunk support?
+
+* Syslog via Sysmon
+* Splunk Universal Data Forwarder
+
+What are some common challenges/problems encountered with ingesting logs from many sources?
+
+* Inconsistent time/date formatting
+* Syntax issues
+
 
 
 
