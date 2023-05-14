@@ -76,5 +76,16 @@ Community databases of useful security information:
 * Threatminer is a threat intelligence portal designed to enable analysts to research under a single interface.
 * VirusTotal is a community database of malware IOCs and has an API
 * Hybrid Analysis is "a free malware analysis service for the community that detects and analyzes unknown threats using a unique Hybrid Analysis technology."
+
+## **Brute Force Attack**
+
+A brute force attack involves using automated authentication attempts to expedite the process of "guessing" the credentials to an account.
+
+* Preventable with lockout (set maximum authentication attempts)
+
+## **Dynamic DNS**
+
+Dynamic DNS (DDNS) is a service that automatically updates a DNS with a web property's correct IP, even if that IP address changes.
+
 # **Reflection**
 ***
