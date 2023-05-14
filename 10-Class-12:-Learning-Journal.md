@@ -59,6 +59,22 @@ Management and communication established from attacker to malware infection.
 
 ### **Stage 7: 
 
-Mission-specific actions are finally taken to achieve original objectives
+Mission-specific actions are finally taken to achieve original objectives.
+
+## **Web Vulnerability Scanners**
+
+Web vulnerability scanners are automated tools that scan web applications to look for security vulnerabilities such as cross-site scripting (XSS), SQL injection, and cross-site request forgery (CSRF).
+
+* Example product: Burp Suite by Portswigger; Nessus
+
+## **OSINT (Open Source Intelligence)**
+
+Open Source Intelligence (OSINT) includes information that can legally be gathered from free, public sources about individual or organization.
+
+Community databases of useful security information:
+
+* Threatminer is a threat intelligence portal designed to enable analysts to research under a single interface.
+* VirusTotal is a community database of malware IOCs and has an API
+* Hybrid Analysis is "a free malware analysis service for the community that detects and analyzes unknown threats using a unique Hybrid Analysis technology."
 # **Reflection**
 ***
