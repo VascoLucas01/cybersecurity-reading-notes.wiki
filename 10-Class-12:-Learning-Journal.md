@@ -4,7 +4,6 @@
 
 In this Class 12: Learning Journal, I am going to talk about the main ideas/concepts covered in the log analysis lecture.
 
-After that, I am going to make a refletion based on the question referred at the end of this page.
 
 # **Today I Learned**
 ***
@@ -86,6 +85,3 @@ A brute force attack involves using automated authentication attempts to expedit
 ## **Dynamic DNS**
 
 Dynamic DNS (DDNS) is a service that automatically updates a DNS with a web property's correct IP, even if that IP address changes.
-
-# **Reflection**
-***
