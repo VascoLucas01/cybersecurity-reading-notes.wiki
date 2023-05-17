@@ -71,6 +71,23 @@ Splunk can be integrated with OSSEC using Splunkbase.
 
 Exaple Product: OSSEC
 
+How does Snort work?
+
+* Detects network baseline traffic
+* Uses rules to detect network anomalies
+
+Network topology
+
+* Snort requires a span port (traffic mirroring) for its sniffer interface
+* PfSense supports traffic mirroring, as implemented in Ops 301
+
+Setting up Snort:
+
+* First test if Snort is installed with snort -V
+* Once Snort is installed, configure it by editing the snort.conf file in /etc/snort/snort.conf
+* Basic settings are in snort.conf; Set your network address first
+* Rules are found in /etc/snort/rules/local.rules
+
 
 
 
