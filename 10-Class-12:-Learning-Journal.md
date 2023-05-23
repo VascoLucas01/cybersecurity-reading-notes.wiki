@@ -56,7 +56,7 @@ Additional malware components downloaded.
 
 Management and communication established from attacker to malware infection.
 
-### **Stage 7: 
+### **Stage 7:** 
 
 Mission-specific actions are finally taken to achieve original objectives.
 
