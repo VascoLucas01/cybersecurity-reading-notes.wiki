@@ -69,6 +69,35 @@ Identity and Access Management *IAM( according to ISC2:
 
 # **AWS IAM**
 
+Why should we practice AWS IAM controls?
+
+* IAM users, roles and policies determine what user accounts are allowed to do
+* Administrator clearances are the primary targets of threat actors (privilege escalation) 
+
+Example: Capital One data breach
+
+* Metadata service had a server side request forgery (SSRF) vulnerability
+* IAM admin role a major part of this
+
+The AWS Identity and Access Management (IAM) service handles authentication and authorization within your AWS account.
+
+* Authentication: Logging in as an identity to access private resources
+* Authorization: What people and processes are allowed to do
+* How? USers, groups, roles and federated identities
+
+# **AWS IAM Objects**
+
+IAM objects include:
+
+* Users
+* Groups
+* Roles
+
+
+
+
+
+
 
 # **Important Notes**
 ***
