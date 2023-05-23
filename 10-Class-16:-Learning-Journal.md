@@ -1,6 +1,10 @@
 # **Introduction**
 ***
+[Date: 2023/05/23]
 
+In this Class 16: Learning Journal, I am going to talk about the main ideas/concepts covered in the cloud IAM lecture.
+
+After that, I am going to make a refletion based on the question referred at the end of this page.
 
 # **Today I Learned**
 ***
@@ -23,4 +27,6 @@ How can I detect threats in the cloud?
 # **Important Notes**
 ***
 
-Certifications to consider: Cloud Practitioner AWS, Security Expertise Cloud
+* **Certifications to consider:**
+
+Cloud Practitioner AWS, Security Expertise Cloud
