@@ -61,3 +61,6 @@ A dictionary attack is a kind of brute force attack that attempts to guess the p
 * **Certifications to consider:**
 
 Cloud Practitioner AWS, Security Expertise Cloud
+
+# **Reflections**
+***
