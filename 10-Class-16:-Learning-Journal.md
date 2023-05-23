@@ -64,6 +64,10 @@ Identity and Access Management *IAM( according to ISC2:
 * 5.1 Control physical and logical access to assets
 * 5.2 Manage identification and authentication of people, devices, and services
 * 5.3 Integrate identity as a third-party service
+* 5.4 Implement and manage authorization mechanisms
+* 5.5 Manage the identity and access provisioning lifecycle (1. Provisioning; 2. Review; 3. Revocation)
+
+# **AWS IAM**
 
 
 # **Important Notes**
