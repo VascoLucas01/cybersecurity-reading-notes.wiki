@@ -53,6 +53,17 @@ A dictionary attack is a kind of brute force attack that attempts to guess the p
 
 ## **Cloud IAM with AWS**
 
+Identification, authentication and authorization management.
+
+First line of defense when defending our assets.
+
+### **IAM: A High Level View**
+
+Identity and Access Management *IAM( according to ISC2:
+
+* 5.1 Control physical and logical access to assets
+* 5.2 Manage identification and authentication of people, devices, and services
+* 5.3 Integrate identity as a third-party service
 
 
 # **Important Notes**
