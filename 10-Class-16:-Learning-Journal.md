@@ -34,6 +34,8 @@ A rainbow table is "a precomputed table for caching the output of cryptographic 
 
 ## **Salting**
 
+[Salt pepper](https://en.wikipedia.org/wiki/Pepper_(cryptography))
+
 Salting is a cryptographic technique that protects passwords against rainbow tables by adding a randow characters to the plaintext prior to hashing.
 
 * Generates a totally different hash
@@ -48,6 +50,10 @@ Salting is a cryptographic technique that protects passwords against rainbow tab
 A dictionary attack is a kind of brute force attack that attempts to guess the password by using a wordlist, such as a dictionary or list of common passwords.
 
 * Increase odds of success by playing towards human tendencies in password creation
+
+## **Cloud IAM with AWS**
+
+
 
 # **Important Notes**
 ***
