@@ -57,4 +57,90 @@ Internet-based system often rely on a number of core technologies to accomplish 
 
 ## **Single Sign-On**
 
-Single Sign-On (SSO)
+Single Sign-On (SSO) systems allow a user to log in with a single identity and then use multiple systems or services without reauthenticating. SSO systems provide significant advantages because they simplify user interactions with authentication and authorization systems, but they require a trade-off in the number of identity-based security boundaries that are in place.
+
+Single Sign-On is commonly implemented using LDAP and Kerberos such as Windows domains and Linux infrastructures, or via a SAML implementation for web applications and federated services.
+
+## **Federation**
+
+In many organizations, identity information is handled by an identity provider (IdP). Identity providers manage the life cycle of digital identities from creation through maintainance to eventual retirement of the identity in the systems and services it supports. Identity providers are often part of federated identity deployments, where they are paired with relying parties, which trust the identity provider to handle authentication and then rely on the authentication to grant access to services.
+
+Here are some of terms commonly used in federated environments that you should be aware of:
+
+* The principle, typically a user
+* Identity providers (IdPs), who provide identity and authentication services via an attestation process in which the IdP validates that the user is who they claim to be
+* Service providers (SPs), who provide services to users who identities have been attested to by an identity provider.
+
+In addition, the term relying party (RP) is sometimes used, with a similar meaning to a service party. An RP will require authentication and identity claims from an IdP.
+
+## **Directory Services**
+
+Directory services are used in networks to provide information about systems, users, and other information about an organization. Directory services like the Lightweight Directory Access Protocol (LDAP) are commonly deployed as part of an identity management infrastructure and offer hierarchically organized information about the organization.
+
+Since directories contain significant cant amounts of organizational data and may be used to support a range of services, including directory-based authentication, they must be well protected. The same set of needs often means that directory servers need to be publicly exposed to provide services to systems or business partners who need to acces the directory information.
+
+## **Authentication Methods**
+
+Once you've claimed an identity by providing a username or some other means, your next step is to prove that the identity belongs to you. That process is the core of the authentication process.
+
+Using a password that remains the most common means of authentication, but passwords have a number of flaws. The first, and most important, is that passwords can be stolen and used by third-parties with relative ease. Unless the owner of the passwod changes it, the password will remain usable by attackers. Passwords are also susceptible to brute-force attacks, allowing a determined attacker who can spend enough time freely using them to eventually break into a system. This has led to the use of multiple factors, preventing a lost or stolen password from allowing easy account compromise.
+
+## **Multifactor Authentication**
+
+One way to ensure that a single compromised factor like a password does not create undue risk is to use multifactor authentication (MFA). Multifactor authentication is becoming broadly available and in fact is increasingly a default option for more security-conscious organizations.
+
+There are three major type of factors:
+
+* Something you know
+* Something you have
+* Something you are
+* Somewhere you are
+* Something you can do
+* Something you exhibit
+* Someone you know
+
+As with all security technologies, it is only a matter of time until new attacks against multifactor authentication compromise our MFA systems.
+
+## **One-time passwords**
+
+A common implementation of a second factor is the use of one-time passwords. One-time passwords are an important way to combat password theft and other password-based attacks. As its name implies, a one-time password is usable only once. An attacker can obtain a one-time password but cannot continue using it, and it means that brute-force attacks will be constantly attempting to identify a constantly changing target.
+
+There are two primary models for generation of one-time passwords. The first is time-based one-time passwords (TOTPs), which use an algorithm to derive a one-time password using the current time as part of the code-generation process. Authentication applications like Google Authenticator use TOTP. The code is valid for a set period of time and then moves on to the next time-based code, meaning that even if a code is compromised it will be valid for only a relatively short period of time.
+
+The another one-time password generation model is HMAC-based one-time password (HOTP). HMAC stands for hash-based message authentication codes. HOTP uses a seed value that both the token or HOTP code-generation application and the validation server use, as well as a moving factor. 
+
+In addition to application and hardware tokens, a third common implementation of a one-time password system is the use of codes based on the short message service (SMS), or text message. In this model, when a user attempts to authenticate, an SMS message is sent to their phone, and they then input that code as an additional factor for the authentication process.
+
+In situations where hardware and software tokens as well as SMS aren't suitable, some organizations will implement a phone call - based push notification. Push notification are messages sent to a user to inform them of an event, in this case an authentication attempt. If users respond to the phone call with the requested validation, typically by pushing a specific button on the keypad - the authentication can proceed.
+
+Although one-time passwords that are dynamically generated as they are needed are more common, at times there is a need for a one-time password that does not require device or connectivity. In those cases, static codes remain a useful option. Static codes are also algorithmically generated like other one-time passwords but are pre-generated and often printed or stored in a secure location. This creates a new risk model, which is that the paper they are printed on could be stolen, or if they are stored electronically the file they're stored in could be loss or accessed. This would be equivalent to losing a button-press activated token or an unlocked smatphone, so static codes can be dangerous if they are not properly secured.
+
+## **Biometrics**
+
+Biometric factors are an example of the "something you are" factor, and they rely on the unique physiology of the user to validate their identity.
+
+* Fingerprints
+* Retina scanning
+* Iris recognition
+* Facial recognition
+* Voice recognition
+* Vein recognition
+* Gait analysis
+
+Biometric technologies are assessed based on four major measures. The first is Type I errors, or false rejection rate (FRR). False rejection errors mean that a legitimate biometric measure was presented and the system rejected it. Type II errors, or false acceptance errors, are measured as the false acceptance rate (FAR). These occur when a biometric factor is presented and is accepted when it shouldn't be. These are compared using a measure called the relative operating characteristic (ROC). The ROC compares the FRR against the FAR of the system. For most system, as you decrease the likelihood of false rejection, you will increase the rate of false acceptance, and determining where the accuracy of a system should be set to minimize false acceptance and prevent false rejection is an important element in the configuration of biometric systems.
+
+The place on the chart where FAR and FRR cross over is called the crossover error rate.
+
+## **Knowledge-Based Authentication**
+
+KBA is frequently used for password resets in the form of security questions. In any KBA implementation, it is important that others cannot easily discover the answer, that the answer is unique, and that the answer is something that the user should be able to remember easily or will likely know. Allowing users to set their own questions or asking about more obscure information is a more secure option.
+
+## **Managing Authentication**
+
+For individuals, one option that provides a high level of security is a password key (often called a security key). These are hardware devices that support things like one-time password, public key cryptography for security certificates, and various security protocols like FIDO and Universal 2nd Factor (U2F).
+
+Password vaults (often called password managers) are another common solution for authentication management. They are software solutions that store, manage, and secure passwords and other information, allowing users to use strong passwords without memorizing dozens, or even hundreds, of individual complex passwords. Enterprise password manager applications are widely deployed in organizations to help with management of servers, applications, and devices, and they have additional features like logging and auditing as well as management tools to ensure that passwords are properly rotated and monitored for use and abuse.
+
+Computers also have the ability to have built in or add-on security modules like the Trusted Platform Module (TPM) standard. TPM modules or chips have a built-in cryptoprocessor used to store RSA key pairs protected by a password set by the system owner. TPM modules can help prevent unauthorized changes to firmware and software as part of a trusted or secure boot process, and they are supported by operating systems allowing drive encryption and other cryptographic-based security features.
+
+Hardware security modules (HSMs), which are most often found as either an independent physical device or a plug-in expansion card for a computer, integrate cryptoprocessors to securely create, store, and manage encryption jeys; provide encryption and decryption services; and perform cryptogaphic processing in a secure way. Cloud providers now provide HSMs as a service, allowing a secure way to add HSMs to cloud infrastructure.
