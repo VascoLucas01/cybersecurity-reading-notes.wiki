@@ -1,6 +1,8 @@
 # **Introduction**
 ***
 
+All of this Class 17: Read Cloud Network Security is based on an article from IBM that can be seen [here](https://www.ibm.com/topics/vpc).
+
 # **What is a virtual private cloud (VPC)?**
 ***
 
