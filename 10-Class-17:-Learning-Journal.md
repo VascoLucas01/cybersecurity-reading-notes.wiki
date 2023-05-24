@@ -65,6 +65,10 @@ Example:
 
 ### **VPC - Public, Private Subnet**
 
+A network address translation (NAT) gateway enables instances in a private subnet to connect to the internet or other AWS services, but prevents the internet from initiating a connection with those instances.
 
+NAT gateways charge for use; be sure to delete yours at end of lab time.
+
+Traffic can be monitored with CloudWatch
 # **Reflection**
 ***
