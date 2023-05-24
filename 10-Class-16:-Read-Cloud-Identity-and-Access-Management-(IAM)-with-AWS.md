@@ -144,3 +144,66 @@ Password vaults (often called password managers) are another common solution for
 Computers also have the ability to have built in or add-on security modules like the Trusted Platform Module (TPM) standard. TPM modules or chips have a built-in cryptoprocessor used to store RSA key pairs protected by a password set by the system owner. TPM modules can help prevent unauthorized changes to firmware and software as part of a trusted or secure boot process, and they are supported by operating systems allowing drive encryption and other cryptographic-based security features.
 
 Hardware security modules (HSMs), which are most often found as either an independent physical device or a plug-in expansion card for a computer, integrate cryptoprocessors to securely create, store, and manage encryption jeys; provide encryption and decryption services; and perform cryptogaphic processing in a secure way. Cloud providers now provide HSMs as a service, allowing a secure way to add HSMs to cloud infrastructure.
+
+## **Accounts**
+
+Claiming an identity and being authorized to access a system or service requires an account. Accounts contain the information about a user, including things like rights and permissions that are associated with the account.
+
+### **Account Types**
+
+* User accounts
+* Privileged or administrative accounts
+* Shared and generic accounts or credentials
+* Guest accounts
+* Service accounts
+
+### **Account Policies and Controls**
+
+Account policies are set to provide controls about how and when accounts can be used, to control password complexity, lifespan, and other details.
+
+In addition to controls related to passwords, account controls can leverage other information from the login process. Common controls include the following:
+
+* The time of day, which can prevent employees from accessing systems after their shift, potentially reducing the opportunities for attackers to use the accounts when the account owner won't notice or for insiders to abuse their privileges. Time-based logins are more common for shift-based or hourly workers.
+* The network location of the system that is being authenticated to.
+* Geotagging is also sometimes used with this to tag specific data or systems with locations they can be used in.
+
+### **Privilege Access Management (PAM)**
+
+Privilege access management (PAM) tools can be used to handle the administrative and privileged accounts you read about earlier in this section. PAM tools focus on ensuring that the concept of leat privilege is maintained by helping administrators specify only the minimum set of privileges needed for a role or task. PAM tools often provide more detailed, granular controls; increased audit capabilities; and additional visibility and reporting on the state of privileged accounts.
+
+## **Access Control Schemes**
+
+User accounts and account controls are important, but system also implement access controls schemes to determine which users, services, and programs can access various files or other objects that they host.
+
+Attribute-based access control (ABAC) relies on policies that are driven by attributes of the users. This allows for complex rulesets based on combinations of attibutes that provide users with specific rights that match the attributes they have. The downside of ABAC policies is that they can also be complex to manage well due to their flexibility.
+
+Role-based access control (RBAC) systems rely on roles that are then matched with privileges that are assigned to those roles. This makes RBAC a popular option for enterprises that can quickly categorize employees with the roles like "cashier" or "database administrator" and provide users with the appropriate access to systems and data based on those roles. RBAC systems boil down to three primary rules:
+
+* Role assignment
+* Role authorization
+* Permission authorization
+
+Rule-based access control, also sometimes called RBAC (and RuRBAC to help differentiate it from role-based access control) is applied using a set of rules, or access control lists (ACLs), that apply to various objects or resources.
+
+Mandatory access control (MAC) systems rely on the operating system to enforce control as set by a security policy administrator.
+
+Discretionary access control (DAC) is an access control scheme that many people are used to from their own home Pcs. The owner of a file (or directory) can set permissions that apply to the owner, the group, or the world, and they can choose to allow the file to be read, modified, or executed.
+
+Privileged access management is a set of controls, tools, and processes used to handle privileges for elevated accounts and rights.
+
+* Conditional access describes the process of testing the security state of devices and users before allowing access to data, networks, or other resources. The advantage of conditional access is that it does not simply look for permissions to provide access control. Instead, you need to have both permissions or rights to access an object and a system or device that is sufficiently secure or trusted to access the object as well.
+
+### **Filesystem Permissions**
+
+Filesystem controls determine which accounts, users, groups, or services can perform actions like reading, writing, and executing (runnning) files.
+
+# **Questions**
+***
+
+[Source](https://www.zscaler.com/resources/white-papers/capital-one-data-breach.pdf)
+
+## **1. What were the three commands used for the attack?**
+
+## **2. What misconfiguration of AWS components allowed the attacker to access sensitive data?**
+
+## **3. What are two of the AWS Governance practices that could have prevented such attack?**
