@@ -4,5 +4,67 @@
 # **Today I Learned**
 ***
 
+## **Cloud Network Security**
+
+### **Regions and Zones**
+
+The AWS cloud is hosted across three categories:
+* Regions
+* Availability Zones
+* Local Zones
+
+The AWS Region is a geographic area that contains Availability Zones:
+* Example: us-west-2
+* Lookup with aws ec2 describe-regions
+
+An Availability Zone is an individual data center or set of data centers within a region represented by adding a letter identifier to the region code.
+
+* Example: us-west-2a
+* Lookup with aws ec2 describe-availability-zones --region region-name
+* Launching instances in separate Availability Zones can protect hosted applications against single point of failure scenarios
+
+A Local Zone is an extension of an AWS Region that is geographically close to your users.
+
+* Extend any VPC from the parent AWS Region into Local Zones by creating a new subnet and assigning it to the AWS Local Zone.
+* A Local Zone is represented by an AWS Region code followed by an identifier that indicates the location, for example us-west-2-lax-la
+
+### **VPC Basics**
+
+A virtual private cloud (VPC) is a virtual network dedicated to your AWS account.
+
+* Logicaly isolated from other virtual netowrks in the AWS cloud
+* Uses familiar networking concepts such as subnets and IP addresses
+
+Next, let's take a look at some example use cases of a VPC:
+
+* Public subnet
+* Public and private subnet
+* Public and private subnet connected to corporate LAN
+
+### **VPC Concepts**
+
+A subnet is a range of IP addresses in your VPC, much like a traditional LAN subnet.
+
+* Must fit within the scope of your VPC
+
+A public subnet hosts public-facing services like a web site or file server.
+
+A private subnet does not allow access to resources from outside the VPC, and is instead meant for internal resources.
+
+Reminder; An instance in AWS jargon is a virtual machine ("a virtual server in the cloud")
+
+### **VPC - Public Subnet**
+
+A company hosting only public services, such as a web app, might only need a single public subnet in its VPC.
+
+Example:
+
+* Code 401 student project
+* Web application server
+* Public file transfer
+
+### **VPC - Public, Private Subnet**
+
+
 # **Reflection**
 ***
