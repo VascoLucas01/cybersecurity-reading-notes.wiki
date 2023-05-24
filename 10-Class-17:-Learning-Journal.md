@@ -69,6 +69,23 @@ A network address translation (NAT) gateway enables instances in a private subne
 
 NAT gateways charge for use; be sure to delete yours at end of lab time.
 
-Traffic can be monitored with CloudWatch
+Traffic can be monitored with CloudWatch.
+
+### **Hybrid Cloud via VPN**
+
+On-prem corporate networks can extend into the cloud using an IPsec VPM tunnel.
+
+The VPC can still have a private and public subnet:
+
+* Put web servers in the public subnet front end
+* Put private systems in the private subnet backend
+
+Private AWS resource may include:
+
+* ERP software
+* Databases
+* Internal web servers
+
+
 # **Reflection**
 ***
