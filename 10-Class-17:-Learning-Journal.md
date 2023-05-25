@@ -85,6 +85,36 @@ Private AWS resource may include:
 * ERP software
 * Databases
 * Internal web servers
+* File server
+
+### **VPC Security Controls**
+
+Security groups acts as a virtual firewall for your instance to control inbound and outbound traffic.
+
+* Act at the instance level, not the subnet level
+* A VPC will have a default security group that is assigned to newly launched instances
+
+A Network Access Controls List (ACL) is an optional layer of security for your VPC that acts as a firewall for controlling traffic in and out of one or more subnets.
+
+### **VPC Security Best Practices**
+
+Restrict access to your subnets using security groups for your VPC.
+
+Leverage security groups as the primary mechanism for controlling network access to VPCs.
+
+Use private subnets for your instances that don't host public-facing services.
+
+Configure Amazon VPC subnet route tables with the minimal required network routes.
+
+Remote networks should connect to VPCs using either:
+
+* AWS Virtual Private Network (VPN)
+* AWS Direct Connect
+
+Use VPC Flow Logs to monitor the traffic that reaches your instances.
+
+Use AWS Security Hub to check for unintended network accessibility from your instances.
+
 
 
 # **Reflection**
