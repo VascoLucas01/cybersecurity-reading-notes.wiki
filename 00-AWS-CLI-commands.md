@@ -13,6 +13,9 @@
 * aws iam attach-group-policy --policy-arn <ARN>
 * [Create VPC](https://docs.aws.amazon.com/cli/latest/reference/ec2/create-vpc.html)
 * [Create subnet](https://docs.aws.amazon.com/cli/latest/reference/ec2/create-subnet.html)
+* [Modify subnet attributes](https://docs.aws.amazon.com/cli/latest/reference/ec2/modify-subnet-attribute.html)
+* [Create Internet Gateway](https://docs.aws.amazon.com/cli/latest/reference/ec2/create-internet-gateway.html)
+* [Attach Internet Gateway](https://docs.aws.amazon.com/cli/latest/reference/ec2/attach-internet-gateway.html)
 
 
 
