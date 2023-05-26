@@ -70,7 +70,18 @@ Logs from the same source are organized into a single log stream.
 
 Retention can be as short as 1 day or as long as 10 years.
 
+Archivable to S3 bucket.
 
+* Metric filters
+* Events
+
+### **VPC Flow Logs**
+
+VPC Flow Logs is a feature that enables you capture information about the IP traffic going to and from network interfaces in your VPC.
+
+Flow log data can be published to Amazon CloudWatch Logs or Amazon S3.
+
+After you've created a flow log, you can retrieve and view its data in the chosen destination.
 
 
 
