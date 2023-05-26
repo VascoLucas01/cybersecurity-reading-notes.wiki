@@ -92,7 +92,74 @@ IAM objects include:
 * Users
 * Groups
 * Roles
+* Policies: ARN; Principal; Actions; Conditions
 
+Users: Usually a physical person.
+
+Groups: Functions (Admins, devops); Teams (eninnering, design...); Contains users!
+
+Roles: Internal usage within AWS resources.
+
+Policies (JSON Documents): Defines what each of the above can and cannot do.
+
+# **AWS IAM Users**
+***
+
+In an AWS account, the root user can perform all operations (It is a good practice to create another user with administrative privileges; DO NOT use the root user).
+
+* Must be protected using complex passwords and MFA
+* Not ideal for long term use
+* IAM users with appropriate clearances should be used for most day to day activities
+
+IAM users sign into the AWS Management concole using a special URL: hhtps://My_AWS_Account_ID.signin.aws.amazon.com/console/
+
+# **AWS IAM Groups**
+***
+
+An IAM user group is a collection of IAM users.
+
+* Example: Group called "Admins" with permissions that administrators need
+* Can contain many users, and a user can belong to multiple user groups
+* Can't be nested (no groups inside groups)
+* Can't be identified as a "Principal"
+
+![imagem](https://github.com/VascoLucas01/cybersecurity-reading-notes/assets/110473841/0760c49b-fede-4cae-a510-898567a97e8a)
+
+# **AWS IAM Roles**
+***
+
+An IAM role is creatable object containing specific permissions.
+
+Unlike users, roles can be assumed by anyone who needs it.
+
+Example: Role access between production and development environments
+
+
+# **AWS IAM Policies**
+***
+
+An inline policy is a policy that's embedded in an IAM identity (a user, group, or role).
+
+* Policy is an inherent part of the identity
+* Create policy and embed into identity
+
+An AWS managed policy is a standalone policy that is created and administrered by AWS.
+
+* Standalone policy means that the policy has its own Amazon Resource Name (ARN), that includes the policy name. For example, arn:aws:iam:policy/IAMReadOnlyAccess is an AWS managed policy.
+
+IAM policy objects are stored in JSON.
+
+* Note the elements of a policy: Sid; Effect; Action; Resource
+
+The Principal element specifies the user, account, service, or other entity that is allowed or denied access to a resource.
+
+* Example: "Principal":{"AWS":"arn:aws:iam:AccountNumber-WithoutHyphens:root"}
+
+Actions are keyword permissions that indicate what the user is allowed to do according to this policy.
+
+Conditions use boolean operators to match your condition against values in the request.
+
+Resource-level permissions can be specified in the resource types column.
 
 
 
@@ -108,3 +175,7 @@ Cloud Practitioner AWS, Security Expertise Cloud
 
 # **Reflections**
 ***
+
+# **THINGS THAT I WANT TO KNOW MORE ABOUT**
+
+Is it a good practice to assign a unique account to the workers who have the same roles and permissions? 
