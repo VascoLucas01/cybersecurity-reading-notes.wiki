@@ -1,7 +1,7 @@
 * aws configure
 * aws s3 mb s3://<BUCKET_NAME> --region  (mb -> make bucket)
 
-> **mb.** make bucket
+> **mb:** make bucket
 
 > The <BUCKET_NAME> should be unique
 
