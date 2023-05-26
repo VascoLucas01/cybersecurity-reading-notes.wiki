@@ -11,4 +11,8 @@
 * aws iam create-group --group-name <GROUP_NAME>
 * aws iam list-groups
 * aws iam attach-group-policy --policy-arn <ARN>
+* [Create VPC](https://docs.aws.amazon.com/cli/latest/reference/ec2/create-vpc.html)
+* [Create subnet](https://docs.aws.amazon.com/cli/latest/reference/ec2/create-subnet.html)
+
+
 
