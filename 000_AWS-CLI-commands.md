@@ -1,0 +1,14 @@
+* aws configure
+* aws s3 mb s3://<BUCKET_NAME> --region  (mb -> make bucket)
+
+> **mb.** make bucket
+
+> The <BUCKET_NAME> should be unique
+
+* aws s3 ls 
+* aws s3 cp file s3://<BUCKET_NAME>
+* aws iam create-user --user-name <USER_NAME>
+* aws iam create-group --group-name <GROUP_NAME>
+* aws iam list-groups
+* aws iam attach-group-policy --policy-arn <ARN>
+
