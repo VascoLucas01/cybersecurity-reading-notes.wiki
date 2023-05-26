@@ -42,6 +42,34 @@ CloudTrail logs perform the following:
 * Important part of AWS cloud threat detection: 1. Pricing ("You can view, filter, and download the most recent 90 days of your account activity for all management events in supported AWS services free of charge."
 * What types of events are handled by AWS CloudTrail? API vs Non-API; Management vs Data Events
 
+### **[CloudWatch](https://aws.amazon.com/pt/cloudwatch/)**
+
+Amazon CloudWatch is a monitoring and obervability service built for DevOps engineers, developers, site reliability engineers (SREs), and IT managers.
+
+Key functions include:
+
+* Infrastructure monitoring and troubleshooting
+* Resource optimization
+* Application monitoring
+* Log analytics
+
+Amazon CloudWatch enables you to set alarms and automate actions based on either predefined thresholds, or on machine learning algorithms that identify anomalous behavior in your metrics.
+
+Key components include:
+
+* Alarms
+* Dashboards
+* Logs
+
+CloudWatch Logs is a log aggregation service that supports ingestion of both AWS and non-AWS sources.
+
+* Route 53 DNS query logs
+* VPC flow logs (store ingress and egress traffic)
+
+Logs from the same source are organized into a single log stream.
+
+Retention can be as short as 1 day or as long as 10 years.
+
 
 
 
