@@ -34,6 +34,14 @@ Each CloudTrail log includes the following parameters:
 
 Who made the request? What services are being used? etc.. everything that it is going on in the infrastructure.
 
+It is possible to configure CloudTrail to save the logs to a S3 bucket. After storing those logs it is possible to take actions.
+
+CloudTrail logs perform the following:
+
+* Maintains event history of account activity, including CLI
+* Important part of AWS cloud threat detection: 1. Pricing ("You can view, filter, and download the most recent 90 days of your account activity for all management events in supported AWS services free of charge."
+* What types of events are handled by AWS CloudTrail? API vs Non-API; Management vs Data Events
+
 
 
 
