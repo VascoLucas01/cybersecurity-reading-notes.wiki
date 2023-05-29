@@ -49,7 +49,18 @@ Getting started with AWS Lambda
 
 ### **Threat Detection**
 
+Amazon GuardDuty is a continuous security monitoring service that analyzes and processes the following data sources:
 
+* VPC Flow Logs
+* AWS CloudTrail management event logs
+* CloudTrail S3 data event logs
+* DNS logs
+
+Comes integrated with up-to-date threat intelligence feeds from:
+
+* AWS
+* CrowdStrike
+* Proofpoint
 
 
 # **Reflection**
