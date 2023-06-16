@@ -58,3 +58,30 @@ Cyber threat modeling is a structured process used to determine potential securi
 
 ![imagem](https://github.com/VascoLucas01/cybersecurity-reading-notes/assets/110473841/a4bfc778-b043-431d-8a21-359ca6882756)
 
+## **Remote Code Execution**
+
+### **T1059.001**
+
+Adversaries may abuse PowerShell commands and scripts for execution
+
+* Executing commands
+* Leveraging enconded commands
+* Obfuscation (with or without encoding)
+* Downloading additional payloads
+* Launching additional processes
+* Examples: Start-Process cmdlet; Invoke-Command cmdlet
+* Required: Administrator permissions to connect
+
+MS15-011: Vulnerability in Group Policy could allow remote code execution (February 10, 2015)
+
+"PowerShell represents one of the most interesting and powerful languages for a pentesting purpose."
+
+XXXXXXXXXXXXXXXXXXXXXXXXx
+"... for us, as pentesters, PowerShell represent a powerful shell and scripting language which is present on our pentest targets and provide to us specially a powerful post-exploitation "tool/language" that can give us so much power and a very big attack surface/possibility." - Infosec Institute
+
+
+Remote code execution (RCE) is a class of a security vulnerabilities that allows a malicious actor to execute any code of their choice on a remote machine over LAN, WAN, or internet
+
+Post-exploitation includes the phases of operation once a victim's system has been compromised by the attacker.
+
+Examples of post-exploitation framworks: PowerShell Empire; Metasploit
