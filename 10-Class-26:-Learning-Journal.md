@@ -1,5 +1,9 @@
 # **Introduction**
 
+[Date: 2023/06/16]
+
+In this Class 26: Learning Journal, I am going to talk about the main ideas/concepts covered in the threat analysis lecture.
+
 # **Today I Learned**
 
 ## **Threat Analysis**
