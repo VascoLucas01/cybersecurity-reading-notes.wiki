@@ -85,3 +85,25 @@ Remote code execution (RCE) is a class of a security vulnerabilities that allows
 Post-exploitation includes the phases of operation once a victim's system has been compromised by the attacker.
 
 Examples of post-exploitation framworks: PowerShell Empire; Metasploit
+
+### **PowerShell Empire**
+
+PowerShell Empire is a pure PowerShell post-exploitation agent built on cryptoligically-secure communications and a flexible architecture.
+
+Empire implements the ability to run PowerShell agents without needing powershell.exe
+
+Includes rapidly deployable post-exploitation modules ranging from key loggers to Mimikatz
+
+Supports adaptable communications to evade network detection.
+
+Presented in an accessible framework.
+
+### **Invoke-PsExec**
+
+Invoke-PsExec is acmdlet that lets you execute PowerShell and batch/cmd.exe code asynchronously on target Windows computers, using PsWxwc.exe
+
+PsExec can be downloaded from the SysInternals suite on Microsoft's site.
+
+Remember,  a batch file ends in.bat and contains non-PowerShell Windows commands only in the form of a script.
+
+How can we defend against RCE threats?
