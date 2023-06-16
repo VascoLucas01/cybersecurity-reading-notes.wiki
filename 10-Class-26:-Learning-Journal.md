@@ -32,3 +32,23 @@ Threat analysis aims to answer:
 * How do we go about problems that occur?
 * Did we do a good job?
 
+### **Threat Modeling**
+
+Cyber threat modeling is a structured process used to determine potential security threats and weaknesses, assess risk levels per threat and implement mitigations against specific threats.
+
+* Optimally conducted during development of the app or system
+
+### **Threat Modeling Methodologies**
+
+* STRIDE
+* DREAD
+* PASTA
+* Trike
+* VAST
+* Attack Tree
+* CVSS
+* T-MAP
+* OCTAVE
+* Quantitative Threat Modeling Method
+
+[APT's](https://www.mandiant.com/)
