@@ -52,3 +52,9 @@ Cyber threat modeling is a structured process used to determine potential securi
 * Quantitative Threat Modeling Method
 
 [APT's](https://www.mandiant.com/)
+
+
+### **Stages of Exploitation**
+
+![imagem](https://github.com/VascoLucas01/cybersecurity-reading-notes/assets/110473841/a4bfc778-b043-431d-8a21-359ca6882756)
+
