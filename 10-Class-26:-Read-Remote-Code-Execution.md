@@ -89,6 +89,16 @@ The MITRE ATT&CK framework is widely used in cybersecurity research to analyze a
 
 ## **1. You just got a new job as a Cyber Threat Analyst, how would you explain your role to a family member?**
 
+"As a Cyber Threat Analyst, my role is to protect organizations from cyber threats and help ensure their information and systems are secure. I analyze potential risks and vulnerabilities, investigate security incidents, and develop strategies to prevent and respond to attacks. I work closely with IT teams to identify and mitigate threats, conduct security assessments, and stay updated on the latest cybersecurity trends. Ultimately, my goal is to safeguard sensitive data and maintain the organization's resilience against cyber threats."
+
 ## **2. Explain what makes PowerShell such an effective attack vector.**
 
+PowerShell is a powerful scripting language and automation framework primarily used in Windows environments. Its effectiveness as an attack vector stems from several factors. First, PowerShell is pre-installed on Windows systems, providing attackers with a readily available tool without raising suspicion. Second, it allows for direct access to various system functions and administrative privileges, enabling attackers to execute malicious commands and scripts. Additionally, PowerShell can execute commands in memory, making it difficult for traditional antivirus solutions to detect malicious activity. Its flexibility and extensive capabilities make it an attractive choice for attackers to carry out various stages of an attack, such as reconnaissance, lateral movement, and data exfiltration.
+
 ## **3. What are two things you can do to mitigate attacks that leverage PowerShell?**
+
+To mitigate attacks that leverage PowerShell, two important steps can be taken. Firstly, implementing strong security controls and access management is crucial. This includes applying the principle of least privilege, ensuring that users have only the necessary permissions to execute PowerShell commands. By restricting unnecessary access, the potential impact of an attack can be significantly reduced. Secondly, continuous monitoring and detection of suspicious PowerShell activity is vital. Deploying advanced endpoint detection and response (EDR) solutions that specialize in detecting and blocking malicious PowerShell usage can help identify and respond to attacks effectively. Regularly updating PowerShell versions, applying security patches, and educating users about safe PowerShell practices are additional measures to enhance security.
+
+# **Things That I Want To Know More About**
+
+What does "PowerShell can execute commands in memory" means? Examples?
