@@ -2,12 +2,10 @@
 
 Remote code execution refers to the ability to run code or execute commands on a remote system or device over a network. It is a crucial concept in the realm of cybersecurity, often associated with vulnerabilities and exploits. Remote code execution vulnerabilities pose significant risks as they allow attackers to gain unauthorized access and control over a target system. By exploiting such vulnerabilities, malicious actors can remotely execute arbitrary code, enabling them to manipulate or compromise the system, steal sensitive data, or launch further attacks. Defending against remote code execution requires robust security measures, such as regular software updates, code reviews, and the implementation of secure coding practices, to mitigate the risk of exploitation and maintain the integrity and confidentiality of systems and data.
 
-The following information is based on two different articles mentioned below:
+The following information is based on the article mentioned below:
 
 * [Article of Raj Roy](https://www.spiceworks.com/it-security/vulnerability-management/articles/cyber-threat-analyst-key-jobs-and-salary/)
-* XXXX
 
-Let's start with the article of Raj Roy.
 
 # **Who Is a Cyber Threat Analyst: Role Definition**
 
