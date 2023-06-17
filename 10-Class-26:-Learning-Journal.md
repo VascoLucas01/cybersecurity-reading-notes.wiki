@@ -8,7 +8,7 @@ In this Class 26: Learning Journal, I am going to talk about the main ideas/conc
 
 ## **Threat Analysis**
 
-### **Carreers in Threat Analysis**
+### **Careers in Threat Analysis**
 
 Cyber threat analysts leverage skills and expertise of network engineering to mitigate and avoid cyberattacks on the organization or its employees.
 
@@ -76,9 +76,7 @@ MS15-011: Vulnerability in Group Policy could allow remote code execution (Febru
 
 "PowerShell represents one of the most interesting and powerful languages for a pentesting purpose."
 
-XXXXXXXXXXXXXXXXXXXXXXXXx
 "... for us, as pentesters, PowerShell represent a powerful shell and scripting language which is present on our pentest targets and provide to us specially a powerful post-exploitation "tool/language" that can give us so much power and a very big attack surface/possibility." - Infosec Institute
-
 
 Remote code execution (RCE) is a class of a security vulnerabilities that allows a malicious actor to execute any code of their choice on a remote machine over LAN, WAN, or internet
 
@@ -100,10 +98,8 @@ Presented in an accessible framework.
 
 ### **Invoke-PsExec**
 
-Invoke-PsExec is acmdlet that lets you execute PowerShell and batch/cmd.exe code asynchronously on target Windows computers, using PsWxwc.exe
+Invoke-PsExec is acmdlet that lets you execute PowerShell and batch/cmd.exe code asynchronously on target Windows computers, using PsExec.exe
 
 PsExec can be downloaded from the SysInternals suite on Microsoft's site.
 
-Remember,  a batch file ends in.bat and contains non-PowerShell Windows commands only in the form of a script.
-
-How can we defend against RCE threats?
+Remember,  a batch file ends in .bat and contains non-PowerShell Windows commands only in the form of a script.
