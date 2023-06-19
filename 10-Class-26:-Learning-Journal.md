@@ -58,6 +58,11 @@ Cyber threat modeling is a structured process used to determine potential securi
 
 ![imagem](https://github.com/VascoLucas01/cybersecurity-reading-notes/assets/110473841/a4bfc778-b043-431d-8a21-359ca6882756)
 
+Post-exploitation: 
+
+* Privilege Escalation
+* Lateral movement
+
 ## **Remote Code Execution**
 
 ### **T1059.001**
