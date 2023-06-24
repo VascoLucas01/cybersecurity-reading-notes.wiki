@@ -52,8 +52,35 @@ Threat modeling helps build DevSecOps culture
 * DevSecOps stands for development, security, and operations. It automates the integration of security at every phase of the SDLC.
 * Development team and the operations team should: Share skill sets; Establish a common goal; Function as a unit.
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+### **Threat Modeling**
 
+* **1. Design:** Capture all requirements for your system and create a data-flow diagram.
+* **2. Break:** Apply a threat modeling framework to the data-flow diagram and find potential security issues.
+* **3. Fix:** Decide how to approach each issue with the right combination of security controls.
+* **4. Verify:** Verify requirements are met, issues are found, and secuirty controls are implemented.
+
+Limitations of a network topology diagram:
+
+* Nature of the traffic not defined
+* Processes and interactions not defined
+* Monoholic depiction of network hosts and not what the hosts do
+* Threats not depicted
+* Concepts such as user profiles not depicted
+
+A **Data Flow Diagram (DFD)**, as the name indicates, shows the flow of data through the system:
+
+* External entities
+* Processes
+* Data stores
+* Data flows
+
+Larger systems usually have composite processes, which expand into their own DFD.
+
+Microsoft Threat Modeling Tool is a data flow diagram (DFD) design software that helps teams:
+
+* Communicate about the security design of their systems
+* Analyze those designs to potential security issues using a proven methodology
+* Suggest and manage mitigations for security issues
 
 ## **STRIDE**
 
