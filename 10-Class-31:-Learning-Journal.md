@@ -33,3 +33,52 @@ Indicator of compromise (IoC) is a forensic term that refers to the evidence on 
 
 The Pyramid of Pain depicts how much pain it will cause the adversary when you are able to deny IoCs to them.
 
+## **YARA**
+
+YARA is a boolean logic pattern matching system used in:
+
+* Digital forensics
+* Incident response
+* Reverse engineering
+* Threat hunting
+
+Open source.
+
+Works on many OS.
+
+Targets files.
+
+Used in many tools you might not expected.
+
+* SIEM
+* IDS
+* Antimalware/Antivirus
+
+A YARA rule checks whether the target file meets the rule or not.
+
+Syntax:
+
+* Text strings
+* Hexadecimal
+* Regular expressions (regex)
+
+## **Portable Executables**
+
+The Portable Executable (PE) format is a file format for executables, object code, DLLs and others used in 32-bit and 64-bit versions of Windows OS.
+
+* Example: notepad.exe; cmd.exe
+
+Based on your friday challenge activity, what is the significance of a .exe file in the security context?
+
+## **ClamAV**
+
+How can YARA rules be practically applied to defensive SecOps?
+
+Clam AntiVirus (ClamAV) is an open source antimalware toolkit:
+
+* Design to scan files quickly
+* Great for email gateway scanning
+* Maintains a signed malware signatures database
+* Supports the YARA engine: YARA rules can either complement or replace the ClamAV signatures database; ClamAV can decompress an archived file and run the YARA engine on it.
+
+
