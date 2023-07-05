@@ -52,6 +52,17 @@ In Linux, DD utility uses the following command to create a dd image file:
 * dd if=/dev/hdr of=mydisk.dd
 * mydisk.dd is a name of the destination file
 
+In Windows, DD utility uses the following command to create a dd disk image:
+
+* dd.exe if=\\.\PhysicalDrive0 of=d:\images\PhysicalDrive0.dd
+
+## **File Types**
+
+A file with the DAT file extension is usually a generic data file that stores information specific to the application it referes to
+
+* Sometimes you'll find them by themselves but often they're with other configuration files like DLL files
+
+A file with the JPG file extension is an image file
 
 
 
