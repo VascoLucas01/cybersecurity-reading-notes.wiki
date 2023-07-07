@@ -62,7 +62,29 @@ A file with the DAT file extension is usually a generic data file that stores in
 
 * Sometimes you'll find them by themselves but often they're with other configuration files like DLL files
 
-A file with the JPG file extension is an image file
+A file with the JPG file extension is an image file.
+
+## **Autopsy**
+
+Autopsy is an open source forensics platform that comes bundled in FLARE VM.
+
+* Analyze mobile devices and digital media
+* Used in law enforcement, national security, litigation support, and corporate investigation
+
+Why use Autopsy over manual file navigation?
+
+* Multi-user cases, timeline analysis, registry analysis, keyword search, email analysis, media playback, EXIF analysis, malicious file detection.
+
+## **Continued Study**
+
+The Computer Hacking Forensic Investigator (CHFI) from EC-Council is a digital forensics certification.
+
+* Vendor-neutral
+* Crime investigation process, emphasizing on proper collection, handling, and preservation of digital evidence
+
+GIAC Certified Forensic Analyst (GCFA) is an advanced digital forensics certification that certifies cyber incident responders and threat hunters in advanced skills needed to hunt, identify, counter, and recover from a wide range of threats within networks.
+
+
 
 
 
