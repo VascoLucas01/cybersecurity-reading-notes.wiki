@@ -77,5 +77,7 @@ Cookies come in many flavors:
 * Secure cookie
 * HTTP-only cookie
 * Same-site cookie
-
+* Third-party cookie
+* Supercookie
+* Zombie cookie
 
