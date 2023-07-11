@@ -61,6 +61,21 @@ OWASP Top 10 Web Application Security Risks (November 2021).
 * 9. Security Logging and Monitoring Failures
 * 10. Server-Side Request Forgery (SSRF)
 
+### **Cross-Site Scripting**
+
+Hyper Text Markup Language (HTML) is the standard markup language for creating Web pages.
+
+"An HTTP cookie (also called web cookie, Internet cookie, browser cookie, or simply cookie) is a small piece of data stored on the user's computer by the web browser while browsing a website".
+
+* Authentication cookies are the most common method used by web servers to know wether the user is logged in or not
+* Tracking cookies, and specially third-party tracking XXXXXXXXXXXX
+
+Cookies come in many flavors:
+
+* Session cookie
+* Persistent cookie
+* Secure cookie
+* HTTP-only cookie
 
 
 
