@@ -76,6 +76,6 @@ Cookies come in many flavors:
 * Persistent cookie
 * Secure cookie
 * HTTP-only cookie
-
+* Same-site cookie
 
 
