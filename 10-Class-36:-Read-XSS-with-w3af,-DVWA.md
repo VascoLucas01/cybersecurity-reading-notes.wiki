@@ -134,10 +134,23 @@ Content security policy ([CSP](https://portswigger.net/web-security/cross-site-s
 
 Dangling markup injection is a technique that can be used to capture data cross-domain in situations where a full cross-site scripting exploit is not possible, due to input filters or other defenses. It can often be exploited to capture sensitive information that is visible to other users, including CSRF tokens that can be used to perform unauthorized actions on behalf of the user. 
 
+> **EXTRA INFORMATION from a different source**
+
+> **Request forgery** attacks exploit trust relationships and attempt to have users unwittingly execute commands against a remote server. They come in two forms: cross-site request forgery and server-side request forgery.
+
+> **Cross-site request forgery** attacks, abbreviated as CSRF or XSRF attacks, are similar to cross-site scripting attacks but exploit a different trust relationship. XSS attacks exploit the trust that a user has in a website to execute code on the user's computer. XSRF attacks exploit the trust that remote sites have in a user's system to execute commands on the user's behalf.
+
+> XSRF attacks work by making the reasoanable assumption that users are often logged into many different websites at the same time. Attackers then embed code in one website that sends a command to a second website. When the user clicks the link on the first site, they are unknowingly sending a command to a   second website. If the user happens to be logged into that second website, the command may succeed.
+
+> Consider, for example, an online baking site. An attacker who wants to steal funds from user accounts might go to an online forum and post a message containing a link. That link actually goes directly into the money transfer site that issues a commmand to transfer funds to the attacker's account. The attacker then leaves the link posted on the forum and waits for an unsuspecting user to come along and click the link. If the user happens to be logged into the banking site, the transfer succeeds.
+
+> Developers should protect their web applications against XSRF attacks. One way to do this is to create web applications that use secure tokens that the attacker would not know to embed in the links. Another safeguard is for sites to check the referring URL in requests received from end users and only accept requests that originated from their own site.
+
+> **Server-side request forgery** (SSRF) attacks exploit a similar vulnerability but instead of tricking a user's browser into visiting a URL, they trick a server into visiting a URL based on user-supplied input. SSRF attacks are possible when a web application accepts URLs from a user as input and then retrieves information from that URL. If the server has access to nonpublic URLs, an SSRF attack can unintentionally disclose that information to an attacker. 
+
 # **How to prevent XSS attacks**
 
 Preventing cross-site scripting (XSS) vulnerabilities involves filtering user input, encoding output data, using appropriate response headers, and implementing Content Security Policy (CSP). These measures collectively mitigate the risk of XSS attacks in different stages of application processing and help protect against malicious script injection.
-
 
 
 # **Questions**
