@@ -81,3 +81,36 @@ Cookies come in many flavors:
 * Supercookie
 * Zombie cookie
 
+
+Cross-site scripting (XSS) is malicious code injection performed on client side of a web app, typically using Javascript and HTML.
+
+* Some XSS attacks save a malicious script on the web server which can be executed in the victim's browser
+
+The main purpose of this attack is to steal the other user's identity data - cookies, session tokens and other information.
+
+* In most of the cases, this attack is being used to steal the other person's cookie
+* Cookies help us to login automatically
+* Therefore with stolen cookies, we can login with the other identities. And this is one of the reasons, why this attack is considered one of the riskiest attacks
+
+Reflected cross-site scripting arises when an application receives data in an HTTP request and includes that data within the immediate response in an unsafe way.
+
+### **Web Security Dojo**
+
+"Web Security Dojo is a free open-source self-contained training environment for Web Application Security penetration testing"
+
+For learning and practicing web app secuirty testing techniques.
+
+Self-teaching and skill assessment in self-contained environment.
+
+* Tools, targets, and documentation
+
+### **DVWA**
+
+Damn Vulnerable Web App (DVWA) is a web application deliberately designed for training purposes.
+
+* DVWA comes preinstalled on Web Security Dojo
+
+W3AF is a web Application Attack and Audit Framework.
+
+* The project's goal is to create a framework to help you secure your web applications by finfing and exploiting all web application vulnerabilities
+* W3AF comes preinstalled on Web Security Dojo
