@@ -41,3 +41,76 @@ WebSocket is a computer communications protocol, providing full-duplex communica
 
 ## **Zed Attack Proxy**
 
+OWASP Zed Attack Proxy (ZAP) is a web application security test tool that acts as a MITM proxy.
+
+* Features include: Intercepting Proxy; Active and Passive Scanners; Traditional and Ajax Spiders; Brute Force Scanner; Port Scanner; Web sockets
+
+### **Proxy Server**
+
+Traditionally, a proxy server acts as a gateway between your PC and the internet.
+
+* A separate computer with its own IP
+* Historically, on-prem enterprises used proxies to secure traffic into and out of the company LAN
+
+We can setup ZAP as a "proxy" to Mozilla Firefox.
+
+Why use ZAP to perform web app security assessments?
+
+* Automated CI/CD testing via ZAP API
+* More "experimental" than the traditional go-to Burp
+* Free and open source flagship active OWASP project
+* No rate throttling brute force attacks; simpler to use, don't have to pass to Hydra
+* Automatic scanning
+* Drawbacks VS Burp: Less "mature"; Somewhat less popular
+
+### **Exploration**
+
+How do I use ZAP?
+
+First, perform web app exploration procedures
+
+* The Traditional Spider (Crawler) discovers the HTML resources (hyperlinks etc) in the web application
+* The Ajax Spider works better if the application heavily relies with Ajax calls
+* Proxy Regression / Unit Tests are good for security regression testing: Use if you already have a test suite or unit tests in place
+* OpenAPI/SOAP Definition works if you have a well defined OpenAPI definition.
+
+### **Performing Scans**
+
+Next, scan for vulnerabilities.
+
+In a passive scan, all requests proxied through ZAP or initialized by Spider are passively scanned.
+
+* Passive scanning does not change or modify requests
+
+Active scans are attacks against the target URL.
+
+* View status
+* View results
+* Stop active scanning
+
+Getting results.
+
+* Security vulnerabilities are displayed as alerts.
+
+### **Authenticated Scans**
+
+ZAP is able to perform authenticated scans against the target.
+
+* Form-based authentication
+* Script-based authentication
+* JSON-based authentication
+* HTTP/NTML-based authentication
+
+General steps
+
+* Step 1. Define a context
+* Step 2. Set the authentication mechanism
+* Step 3. Define your auth parameters
+* Step 4. Set relevant logged in/out indicators
+* Step 5. Add a valid user and password
+* Step 6. Enable forced user mode (optional)
+
+
+
+
+
