@@ -26,6 +26,20 @@ In the given example, an insecure website has a vulnerability where it includes 
 
 In summary, reflected XSS is a security vulnerability that allows attackers to inject and execute malicious scripts in a user's browser, potentially compromising their session and allowing unauthorized access to sensitive information.
 
+> **EXTRA INFORMATION from a different source**
+
+> XSS attacks commonly occur when an application allows reflected input. For example, consider a simple web application that contains a single text box asking a user to enter their name. When the user clicks 'Submit', the web application loads a new page that says, "Hello, name".
+
+> Under normal circumstances, this web application functions as designed. However, a malicious individual coud take advantage of this web application to trick an unsuspecting third party. As you may know, you can embed scripts in web pages by using the HTML tags <SCRIPT> and </SCRIPT>. Suppose that, instead of entering Mike in the 'Name' field, you enter the following text:
+
+> Mike<SCRIPT>alert('hello')</SCRIPT>
+
+> When the web application "reflects" this input in the form of a web page, your browser processes it as it would any other web page, it displays the text portions of the web page and executes the script portions. In this case, the script simply opens a pop-up window that says "hello" in it. However, you could be more malicious and include a more sophisticated script that asks the user to provide a password and then transmits it to a malicious third party.
+
+> At this point, you're probably asking yourself how anyone would fall victim to this type of attack. After all, you're not going to attack yourself by embedding scripts in the input that you provide to a web application that performs reflection. The key to this type of attack is that it's possible to embed form input in a link. A malicious individual could create a web page with a link titled "Check your account at First Bank" and encode form input as a link. When the user visits the link, the web page appears to be an authentic First Bank website (because it is!) with the proper address in the toolbar and a valid digital certificate. However, the website would then execute the script included in the input by the malicious user, which appears to be part of the valid web page.
+
+> What's the answer to cross-site scripting? When creating web applications that allow any type of user input, developers must be sure to perform input validation. At the most basic level, applications should never allow a user to include the <SCRIPT> tag in a reflected input field. However, this doesn't solve the problem completely; there are many clever alternatives available to an industrious web application attacker. The best solution is to determine the type of input that the application will allow and then validate the input to ensure that it matches that pattern. For example, if an application has a text box that allows users to enter their age, it should accept only one to three digits as input. The application should reject any other input as invalid.
+
 # **Stored cross-site scripting**
 
 Stored XSS, also known as persistent or second-order XSS, occurs when an application takes data from an untrusted source and incorporates it into subsequent HTTP responses without proper security measures. The untrusted data can come from various sources such as user-submitted comments, chat room nicknames, customer order details, or external sources like SMTP messages, social media posts, or network traffic.
@@ -33,6 +47,45 @@ Stored XSS, also known as persistent or second-order XSS, occurs when an applica
 In the given example, a message board application accepts user-submitted messages and displays them to other users. However, the application fails to adequately process the data, leaving it vulnerable to exploitation. An attacker can submit a malicious message containing a script that will be stored and displayed to other users. When other users view the message, the script will execute in their browsers, potentially compromising their sessions or accessing sensitive information.
 
 In summary, stored XSS is a type of cross-site scripting vulnerability where an application includes untrusted data from various sources in its subsequent HTTP responses without proper security measures. This allows attackers to inject and execute malicious scripts that impact other users who view the compromised content, potentially leading to session hijacking or unauthorized data access.
+
+> **EXTRA INFORMATION from a different source**
+
+> Cross-site scripting attacks often exploit reflected input, but this isn't the only way that the attacks might take place. Another common technique is to store cross-site scripting code on a remote web server in an approach known as stored XSS. These attacks are described as persistent, because they remain on the server even when the attacker isn't actively waging an attack.
+
+> As an example, consider a message board that allows users to post messages that contain HTML code. This is very common, because users may want to use HTML to add emphasis to their posts. For example, a user might use this HTML code in a message board posting:
+
+> <p>Hello everyone,</p>
+
+> <p>I am planning an upcoming trip to <A HREF=
+
+> 'https://www.mlb.com/mets/ballpark'>Citi Field</A> to see the Mets take on the Yankees in the Subway Series.</p>
+
+> <p>Does anyone have suggestions for transportation? I am staying in Manhattan and am only interested in <B>public transportation</B> options.</p>
+
+> <p>Thanks!</p>
+
+> <p>Mike</p>
+
+> When displayed in a browser, the HTML tags would alter the appearance of the message.
+
+> An attacker seeking to conduct a cross-site scripting attack could try to insert an HTML script in this code. For example, they might enter this code:
+
+> <p>Hello everyone,</p>
+
+> <p>I am planning an upcoming trip to <A HREF=
+
+> 'https://www.mlb.com/mets/ballpark'>Citi Field</A> to see the Mets take on the Yankees in the Subway Series.</p>
+
+> <p>Does anyone have suggestions for transportation? I am staying in Manhattan and am only interested in <B>public transportation</B> options.</p>
+
+> <p>Thanks!</p>
+
+> <p>Mike</p>
+
+> <SCRIPT>alert('Cross-site scripting!')</SCRIPT>
+
+> When future users load this message, they would then see the alert pop-up. This is fairly innocuous, but an XSS attack could also be used to redirect users to a phising site, request sensitive information, or perform another attack.
+
 
 # **DOM-based cross-site scripting**
 
