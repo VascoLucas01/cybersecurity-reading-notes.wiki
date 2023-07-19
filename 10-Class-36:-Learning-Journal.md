@@ -45,21 +45,49 @@ Open Web Application Secuirty Project (OWASP) is an international non-profit org
 
 The OWASP Top 10 is a regularly-updated report outlining security concerns for web application security including the 10 most critical risks.
 
-* Extremely common in secuirty interviews!
+* Extremely common in security interviews!
 * Memorize and be able to explain how they work
 
 OWASP Top 10 Web Application Security Risks (November 2021).
 
 * 1. Broken Access Control
+
+> Login and authentication failures
+
 * 2. Cryptographic Failures
+
+> Usage of non-updated cryptographic algorithms
+
 * 3. Injection
+
+> Injection of malicious code
+
 * 4. Insecure Design
+
+> Weakness in app design that compromises security
+
 * 5. Security Misconfiguration
+
+> Misconfiguration (in security controls) that can lead to unauthorized access 
+
 * 6. Vulnerable and Outdated Components
+
+> Outdated OS, etc...
+
 * 7. Identification and Authentication Failures
+
+> Although, the least priviledge is well-designed, here we are talking about mechanisms that deny brute force attacks, for example
+
 * 8. Software and Data Integrity Failures
+
+> Plugins from untruted sources that have different hashes 
+ 
 * 9. Security Logging and Monitoring Failures
+
+> No visibility 
+
 * 10. Server-Side Request Forgery (SSRF)
+
 
 ### **Cross-Site Scripting**
 
