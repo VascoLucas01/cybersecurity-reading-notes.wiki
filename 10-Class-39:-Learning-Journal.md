@@ -65,8 +65,13 @@ These are normal SQL commands used every day by DBAs all the way down to your ju
 
 ## **Injection**
 
+Structured Query Language (SQL) Injection is a code injection technique used to modify or retrieve data from SQL databases by inserting specialized SQL statements into a typable field on the front end of a web application.
 
+How can organizations protect themselves against SQL injection attacks?
 
+* Web application firewall (WAFs) configured to detect SQLi
+* Improving database access controls
+* On the web dev side, input sanitization is the process of checking data input by users before processing it on the backend
 
 
 
