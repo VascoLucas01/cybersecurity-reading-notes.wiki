@@ -87,7 +87,7 @@ Pentest stages (Imperva version):
 
 * Compile results of testing into reports: Vulnerabilities discovered and exploited; Sensitive data/systems accessed
 
-## **Phase 1: Plan & Recon
+## **Phase 1: Plan & Recon**
 
 ### **Planning**
 
