@@ -120,3 +120,18 @@ Desired intelligence and outcomes.
 * Penetration test objectives and scope
 * Objectives: List exactly what will be tested; Mutually agreed boundaries; Exclusions and constraints; Downtime and affected parties; Approach and documentation; Key findings; Business metrics and impact
 
+## **Maltego**
+
+How can we perform target investigation to learn more about a company and its web footprint?
+
+"Maltego is an open source intelligence (OSINT) and graphical link analysis tool for gathering and connecting information for investigative tasks."
+
+* Desktop client
+* Supports data integration
+
+A Maltego object/entity is either:
+
+* A person, company, domain, IP address, etc
+* An artifact of online activity
+
+A Maltego transform helps the user discover relationships to existing entities.
