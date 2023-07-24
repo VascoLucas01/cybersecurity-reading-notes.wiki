@@ -112,7 +112,7 @@ Threat hunting is a proactive approach where we assume that the threat already e
 
 # **Module 08: Web Application Security**
 
-** This module is entirely dedicated to protecting web applications.**
+**This module is entirely dedicated to protecting web applications.**
 
 * OWASP Top 10 
 
