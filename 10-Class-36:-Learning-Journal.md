@@ -34,9 +34,9 @@ Web applications are programs allowing better communiation between businesses an
 
 ### **Careers in web application security**
 
-Application Secuirty Engineer.
+Application Security Engineer.
 
-* "The jobs and recruiting site Glassdoor puts the national average salary for an application security engineer XXXXXXXXXXXXXXXXXXXXXXXXXX
+* "The jobs and recruiting site Glassdoor puts the national average salary for an application security engineer at $98,040. That's higher than what a tech pro could earn on average as an IT security analyst ($67,056), network engineer ($73,165), or developer ($75,441)"
 
 
 ### **OWASP Top 10**
@@ -96,7 +96,7 @@ Hyper Text Markup Language (HTML) is the standard markup language for creating W
 "An HTTP cookie (also called web cookie, Internet cookie, browser cookie, or simply cookie) is a small piece of data stored on the user's computer by the web browser while browsing a website".
 
 * Authentication cookies are the most common method used by web servers to know wether the user is logged in or not
-* Tracking cookies, and specially third-party tracking XXXXXXXXXXXX
+* Tracking cookies, and specially third-party tracking cookies, are commonly used as ways to compile long-term records of individuals' browsing histories
 
 Cookies come in many flavors:
 
