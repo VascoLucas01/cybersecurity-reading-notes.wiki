@@ -1,5 +1,10 @@
 # **Introduction**
 
+# **What is Sniffing Attack in System Hacking?**
+
+In system hacking, a sniffing attack is a denial-of-service attack that involves capturing network packets and then either repeatedly sending them to a victim machine or replaying them back to the sender with modifications. Sniffers are utilized as tools for analyzing traffic patterns without causing more intrusive or damaging attacks. They help attackers gain insights into network behavior without directly compromising the system.
+
+
 # **Questions**
 
 ## **1. Explain a Sniffing attack using non-technical terms.**
