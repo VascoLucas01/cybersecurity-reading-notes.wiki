@@ -85,6 +85,48 @@ Secret keys used by Kerberos workflow:
 * TGS secret key
 * Server secret key
 
+## **Lateral Movement**
+
+TA0008: Lateral Movement is a post-exploitation tactic used to maneuver deeper into a network in search of sensistive data or high-value assets
+
+* In T1550: Use Alternative Authentication Material, adversaries use alternate authentication material, such as password hashes, Kerberos tickets, and application access tokens, in order to move laterally within an environment
+
+### **Pass the Hash**
+
+Mimikatz is a post-exploitation tool used to perform lateral movement on Windows systems.
+
+A pass the hash attack is a lateral movement technique where the password hash from one computer is used to authenticate into another.
+
+Mimikatz exploits a vulnerability in the WDigest feature
+
+* Mimikatz goes into Windows' debugging mode and abuses a loohole using WDigest to authenticate into another computer
+
+### **WDigest Vulnerability**
+
+"HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\SecurityProviders\WDigest
+
+* If the UseLogonCredential value is set to 0, WDigest will not store credentials in memory
+* If the Use  XXXXXXXX
+
+### **Mimikatz**
+
+C:\Tools\mimikatz\x64\mimikatz.exe runs Mimikatz
+
+sekurlsa::logonPasswords
+
+Mimikatz does not require a successful crack, but can pass the hash to another computer instead.
+
+What else can Mimikatz do?
+
+* Pass-the-Hash
+* Over-Pass the Hash (Pass the Key)
+* Kerberos Golden Ticket
+* Kerberos Silver Ticket
+* Pass-the-Cache
+
+
+
+
 
 
 
