@@ -8,3 +8,22 @@ After that, I am going to make a refletion based on the question referred at the
 
 # **Today I Learned**
 
+## **Linux Passwords**
+
+Security professionals should always know how popular operating systems store user credentials.
+
+The etc/passws directory contains information necessary for user login.
+
+cat /etc/passwd reveals:
+
+* Username
+* Password
+* User ID (UID)
+* Group ID (GID)
+* Information about User ID
+* Home directory
+* Command/shell
+
+## **Windows Passwords**
+
+
