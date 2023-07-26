@@ -1,5 +1,17 @@
 # **Introduction**
 
+In this Class 43: Read Sniffing and Evasion will cover several points:
+
+* What is Sniffing?
+* What is a Network Packet Sniffer?
+* Purpose of Sniffing
+* Type of Sniffing
+* Recommendations
+* What is Sniffing Attack in System Hacking?
+* Sniffing Attack
+
+All of the topics above were based on an article that can be viewed [here](https://www.geeksforgeeks.org/what-is-sniffing-attack-in-system-hacking/).
+
 # **What is Sniffing?**
 
 Sniffing is a process of monitoring and capturing data packets passing through given network by employing a Network Packet Sniffer/Analyzer.
