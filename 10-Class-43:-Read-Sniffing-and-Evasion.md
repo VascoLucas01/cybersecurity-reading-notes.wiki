@@ -1,6 +1,6 @@
 # **Introduction**
 
-In this Class 43: Read Sniffing and Evasion will cover several points:
+This Class 43: Read Sniffing and Evasion will cover several points:
 
 * What is Sniffing?
 * What is a Network Packet Sniffer?
