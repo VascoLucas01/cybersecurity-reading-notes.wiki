@@ -26,4 +26,70 @@ cat /etc/passwd reveals:
 
 ## **Windows Passwords**
 
+### **Windows Users**
+
+Windows user privileges
+
+* Typically, user accounts can be assigned into the administrators group to receive those privileges. Remember RBAC (Role Based Access Control)?
+* Windows maintains a hidden Administrator account that is the final authority and has even higher privileges than a administrator-classed user
+
+### **Windows Authentication**
+
+Windows authenticates its users via Local Security Authority (LSA) which performs a negotiation process during authentication.
+
+* Out of the box, LSA will use NTLM (New Technology LAN Manager)
+* Id DC is properly configured, LSA prefers to use Kerberos when available
+
+### **NTLM**
+
+NT (New Technology) LAN Manager (NTLM) uses a challenge-response protocol to avoid sending user passwords in plaintext.
+
+* Released with Windows NT 4.0
+* NTLM credential: Domain name; User name; One-way hash of the user's password
+
+### **SAM**
+
+The Security Account Manager (SAM) is a database file in Windows that stores user passwords as NTLM Hashes.
+
+* SAM registry entry located in registry hive HKEY_LOCAL_MACHINE
+* SAM file located in C:\Windows\System32\config
+
+SAM file targeted by hash dumping tools
+
+* Old logic: Who cares if my password hashes get stolen?
+* New logic: Rainbow tables
+
+### **Ophcrack**
+
+Ophcrack is a Windows password cracking tool that can hash dump from encrypted SAM and attempt to crack the dumped hashes using rainbow tables.
+
+## **Kerberos**
+
+Windows prefers to use kerberos when it's available for authentication processes.
+
+Originally developed by MIT in the late 80s, Kerberos is a computer network security protocol that authenticates service requests between two or more trusted hosts across an untrusted network.
+
+* Uses secret-key cryptography and a trsuted third party for authenticating client-server applications and verifying users' identities
+
+Components of the Kerberos workflow:
+
+* Client
+* Server
+* Authentication Server (AS)
+* Key Distribution Center (KDC)
+* Ticket Granting Server (TGS)
+
+Secret keys used by Kerberos workflow:
+
+* Client/user
+* TGS secret key
+* Server secret key
+
+
+
+
+
+
+
+
 
